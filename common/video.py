@@ -71,13 +71,13 @@ def write_wav(path, samples):
         w.writeframes((samples * 32767).astype("<i2").tobytes())
 
 
-def music(total, voice):
-    """柔和的和弦铺底加轻拨音；旁白出现时自动压低。"""
+def music(total, voice, bar=4.0, mood="calm"):
+    """和弦铺底加轻拨音；旁白出现时自动压低。bar 是每小节秒数，越小越轻快；mood 可选 calm / bright。"""
     n = int(total * RATE)
     out = np.zeros(n + RATE * 4, dtype=np.float32)
-    chords = [(57, 60, 64, 67), (53, 57, 60, 64), (48, 55, 60, 64), (55, 59, 62, 67)]  # Am7 F C G
+    chords = {"calm": [(57, 60, 64, 67), (53, 57, 60, 64), (48, 55, 60, 64), (55, 59, 62, 67)],  # Am7 F C G
+              "bright": [(60, 64, 67, 71), (55, 59, 62, 67), (57, 60, 64, 67), (53, 57, 60, 65)]}[mood]  # Cmaj7 G Am7 F
     hz = lambda m: 440 * 2 ** ((m - 69) / 12)
-    bar = 4.0
     for b in range(int(total / bar) + 1):
         notes = chords[b % 4]
         t = np.arange(int((bar + 1.5) * RATE)) / RATE
@@ -230,4 +230,10 @@ def mux(cache, audio, out):
     tmp = out.with_suffix(".tmp.mp4")
     subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(cache / "video.mp4"), "-i", str(audio), "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(tmp)], check=True)
-    tmp.replace(out)
+    try:
+        tmp.replace(out)
+    except PermissionError:  # 成片正在被播放器打开
+        out = out.with_name(out.stem + "-new.mp4")
+        tmp.replace(out)
+        print(f"提醒：原成片正被其他程序占用，新版另存为 {out.name}")
+    return out

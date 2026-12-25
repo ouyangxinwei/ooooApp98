@@ -1,0 +1,39 @@
+<style>
+.paper{background:#fff;color:#27324a;border-radius:16px;padding:32px 44px;font-size:28px;line-height:1.7;white-space:pre-wrap;height:690px;overflow:hidden}
+.paper b{background:#fff0b8;border-radius:5px;padding:0 5px}
+#handoff .row{display:flex;align-items:center;gap:34px;margin-top:8px}
+#handoff .doc{width:900px;height:640px;font-size:21px;line-height:1.6}
+#arrow{font-size:80px;color:#7fb0ff;width:120px;text-align:center}
+#ai{flex:1;height:360px;border-radius:26px;border:2px solid #5c7cc8;background:#ffffff12;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:44px;font-weight:700}
+#ai small{font-size:25px;font-weight:400;color:#b6c7ee;margin-top:16px;line-height:1.7;text-align:center}
+#json .row{display:flex;gap:44px}
+#code{width:1080px;height:700px;overflow:hidden;background:#0a1226;border-radius:16px;padding:22px 32px;font:27px/45px Consolas,"Microsoft YaHei",monospace;color:#9fb0d4;white-space:pre}
+#code div{border-radius:8px;padding:0 12px}#code .on{background:#ff8a2b33;color:#fff;box-shadow:inset 5px 0 #ff8a2b}
+#chips{flex:1;display:flex;flex-direction:column;gap:20px;padding-top:6px}
+.chip{height:120px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff22;padding:16px 24px;font-size:23px;color:#a9bce6}
+.chip b{display:block;font-size:33px;color:#fff;margin-top:5px;white-space:nowrap}
+#end{position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:170px}
+#end h1{font-size:112px;margin:0}#end h2{font-size:40px;font-weight:400;color:#9fc0ff;margin:12px 0 54px;font-family:Consolas,monospace}#end p{font-size:48px;font-weight:700;margin:0}
+</style>
+<div class="panel" id="hook">学习会议太多，整理起来很麻烦？<small>让 AI 帮你整理学习会议，只需一分钟</small></div>
+<div class="panel" id="source"><div class="tag">网页 / 邮件里的活动信息 · 演示样例</div><div class="paper" id="mail"></div></div>
+<div class="panel" id="handoff"><div class="tag">由你复制并发送，应用不会自动调用 AI</div><div class="row"><div class="paper doc" id="prompt" data-crop></div><div id="arrow">➜</div><div id="ai">外部 AI 助手<small>Claude 等<br>粘贴提示词并发送</small></div></div></div>
+<div class="panel" id="json"><div class="tag">外部 AI 助手返回的 JSON · 演示样例</div><div class="row"><div id="code" data-crop></div><div id="chips"></div></div></div>
+<!--OUTSIDE-->
+<div class="panel" id="end"><h1></h1><h2></h2><p>让 AI 帮助整理，让时间用在更重要的事情上。</p></div>
+<script>
+window.hooks={
+  prepare(){
+  document.querySelector('#end h1').textContent=D.product; document.querySelector('#end h2').textContent=D.repo;
+    $('mail').innerHTML=D.source.replace(/</g,'&lt;'); D.result.forEach(m=>{$('mail').innerHTML=$('mail').innerHTML.replace(m.title,'<b>$&</b>')});
+    JSON.stringify(D.result,null,2).split('\n').forEach(l=>{const d=document.createElement('div');d.textContent=l;$('code').append(d)});
+    D.fields.forEach(f=>{f.line=[...$('code').children].find(l=>l.textContent.includes('"'+f.key+'"'));const c=document.createElement('div');c.className='chip';c.textContent=f.name;const b=document.createElement('b');b.textContent=f.line.textContent.split(': ')[1].replace(/[",]/g,'');c.append(b);$('chips').append(c);f.chip=c});
+  },
+  copied(text){$('prompt').textContent=text},
+  render(t){
+    if(+$('handoff').style.opacity)$('arrow').style.transform=`translateX(${Math.sin(t*4)*12}px)`;
+    D.fields.forEach((f,i)=>{const on=t>=f.at,now=on&&(i===D.fields.length-1||t<D.fields[i+1].at);f.line.className=now?'on':'';f.chip.style.opacity=ease((t-f.at)/.4);f.chip.style.borderColor=now?'#ff8a2b':'#ffffff22'});
+  },
+  verify(){const a=meetings().map(m=>m.title).join(),b=D.result.map(m=>m.title).join();return a===b?[]:['应用里实际导入的会议不对：'+a]}
+};
+</script>

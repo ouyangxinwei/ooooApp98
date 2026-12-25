@@ -5,33 +5,11 @@
 ## 生成
 
 ```powershell
-python demo-planner-ai/make.py
+python common/app_demo.py demo-planner-ai --check    # 只检查，约 5 秒
+python common/app_demo.py demo-planner-ai            # 生成成片
 ```
 
-- 先激活 `.venv`；`daily_weekly_planner` 仓库要放在本仓库旁边（或用 `--app` 指定位置），脚本只读取它。
-- 只检查、不录制（约 5 秒）：`python demo-planner-ai/make.py --check`。
-- 只看某几秒的画面：`python demo-planner-ai/make.py --still 9 25 46 --out 目录`。
-- 重新生成不花 token；旁白改了文字才需要联网配音。
-- 只会重新截取变化的画面，缓存在 `.cache/`（约 200 MB，可随时删除，删后下次完整录制）。
-
-## 改内容只改 demo.json
-
-| 字段 | 作用 |
-|---|---|
-| `source` / `result` | 粘贴进应用的活动信息、AI 返回的 JSON（都是虚构样例） |
-| `narration` | 旁白和开始时间；上一句没说完会自动顺延 |
-| `steps` | 对应用的操作：`click` 点击、`fill` 填入、`zoom` 镜头、`ring` 框选 |
-| `panels` / `fields` | 片头、邮件、外部 AI、JSON、片尾各画面的时间，以及高亮字段 |
-
-`target` 可写 CSS 选择器、`text=按钮文字` 或 `text^=按钮文字开头`。应用里找不到目标，或最终导入的会议与 `result` 不一致，脚本会报错停止，不会生成错误的视频。
-
-要演示应用的其他功能，可复制本目录后改 `demo.json`；邮件、JSON 等说明画面在 `stage.html` 里。
-
-## 自动检查
-
-录制前会快速走一遍全部操作，有问题就停止并指出是第几秒：按钮或框选区超出画面、点击时被说明画面挡住、镜头没停稳就进入下一步、文字放不下、字幕超过一行、应用里找不到目标。
-
-检查不了配音是否自然、画面是否好看；镜头特写时旁边的文字被裁掉属于正常，不会提示。
+写法见 [app_demo 说明](../common/README.md)。`demo.json` 里的 `source` 是粘贴进应用的活动信息，`result` 是 AI 返回的 JSON，`fields` 是要高亮的字段，都是虚构样例。
 
 ## 哪些是真的，哪些是示意
 

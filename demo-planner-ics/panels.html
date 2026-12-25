@@ -1,0 +1,70 @@
+<style>
+#saved{background:#0b1430b0;display:flex;align-items:center;justify-content:center}
+#saved .card{width:1080px;background:#fff;color:#27324a;border-radius:22px;padding:38px 48px;box-shadow:0 30px 80px #0009}
+#saved small{font-size:24px;color:#6b7894}
+#saved .f{display:flex;align-items:center;gap:30px;margin-top:22px}
+.ico{width:110px;height:126px;border-radius:14px;background:#e8f0ff;border:3px solid #5b8def;color:#2f62c4;font-size:32px;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+#saved b{font-size:38px;font-family:Consolas,"Microsoft YaHei",monospace}#saved p{font-size:27px;margin:10px 0 0;color:#2c8a57}
+#file .row{display:flex;gap:44px}
+#ics{width:1060px;height:700px;overflow:hidden;background:#0a1226;border-radius:16px;padding:22px 32px;font:25px/41px Consolas,"Microsoft YaHei",monospace;color:#9fb0d4;white-space:pre}
+#ics div{border-radius:8px;padding:0 12px}#ics .on{background:#ff8a2b33;color:#fff;box-shadow:inset 5px 0 #ff8a2b}
+.chips{flex:1;display:flex;flex-direction:column;gap:22px}
+.chip{border-radius:16px;background:#ffffff14;border:1px solid #ffffff22;padding:20px 26px;font-size:24px;color:#a9bce6}
+.chip b{display:block;font-size:32px;color:#fff;margin-top:6px}
+#import .steps{display:flex;gap:36px;margin-top:70px}
+#import .s{flex:1;height:400px;border-radius:24px;background:#ffffff12;border:2px solid #ffffff22;padding:40px 34px;font-size:34px;font-weight:700;line-height:1.4}
+#import .s i{display:flex;width:70px;height:70px;border-radius:50%;background:#ff8a2b;color:#fff;font-style:normal;align-items:center;justify-content:center;margin-bottom:34px;font-size:38px}
+#import .s small{display:block;font-size:24px;font-weight:400;color:#b6c7ee;margin-top:20px;line-height:1.6}
+#import p{font-size:30px;color:#ffd1a6;margin:46px 0 0;text-align:center}
+.cal{background:#fff;color:#27324a;border-radius:18px;padding:22px 26px 26px;width:1580px;height:716px}
+.cal h3{margin:0 0 12px;font-size:32px}.cal .g{display:grid;grid-template-columns:repeat(7,1fr);border:1px solid #d9e0ee;border-width:1px 0 0 1px}
+.cal .w,.cal .d{border:1px solid #d9e0ee;border-width:0 1px 1px 0;font-size:20px;color:#6b7894;padding:5px 10px}
+.cal .d{height:112px;font-size:22px;overflow:hidden}.cal .out{background:#f5f7fb;color:#b5bed0}
+.ev{background:#dfeaff;border-left:6px solid #3b78e7;color:#1c3f85;border-radius:7px;padding:4px 8px;margin-top:3px;font-size:18px;line-height:1.35;font-weight:700}
+.ev.k1{background:#efe4ff;border-color:#8a55d8;color:#4f2b8a}.ev.k2{background:#dff5e8;border-color:#2f9c62;color:#1d6440}.ev.k3{background:#ffedd9;border-color:#e98526;color:#874708}
+#combo{left:0;top:0;width:1920px;height:1080px;right:auto;bottom:auto;padding:0;background:none}
+#combo h1{position:absolute;left:0;right:0;top:70px;margin:0;text-align:center;font-size:72px}
+#combo h2{position:absolute;left:0;right:0;top:176px;margin:0;text-align:center;font-size:30px;font-weight:400;color:#9fc0ff;font-family:Consolas,monospace}
+#combo .cal{position:absolute;left:1010px;top:330px;transform:scale(.5316);transform-origin:0 0;height:846px}#combo .cal .d{height:138px}
+#combo .l{position:absolute;top:274px;font-size:28px;color:#cfdcff}
+</style>
+<div class="panel" id="hook">让学习安排更加清晰<small>慢慢计划 · 学习会议一键导出日历</small></div>
+<div class="panel" id="saved"><div class="card"><small>浏览器下载（示意）</small><div class="f"><div class="ico">.ics</div><div><b id="fname"></b><p id="fsize"></p></div></div></div></div>
+<div class="panel" id="file"><div class="tag">应用实际导出的内容 · 时间为世界标准时间（UTC）</div><div class="row"><div id="ics" data-crop></div><div class="chips"></div></div></div>
+<div class="panel" id="import"><div class="tag">操作示意 · 不同日历应用的界面会有差异</div><div class="steps"><div class="s"><i>1</i>打开日历应用的导入功能<small>例如 Google 日历：设置 → 导入和导出</small></div><div class="s"><i>2</i>选择刚才下载的 .ics 文件<small id="fname2"></small></div><div class="s"><i>3</i>点击导入<small>会议会添加到你选择的日历中</small></div></div><p>由你手动导入文件，慢慢计划不会自动同步日历</p></div>
+<div class="panel" id="calendar"><div class="tag">导入结果示意 · 根据导出的 .ics 文件绘制</div><div class="cal"></div></div>
+<!--OUTSIDE-->
+<div class="panel" id="combo"><h1>慢慢计划——让计划真正落地</h1><h2>daily_weekly_planner</h2><div class="l" style="left:80px">慢慢计划 · 学习会议列表</div><div class="l" style="left:1010px">导入后的日历（示意）</div><div class="cal"></div></div>
+<script>
+let ics='',events=[];
+const jst=v=>{const m=/^(\d{4})(\d\d)(\d\d)(?:T(\d\d)(\d\d))?/.exec(v),d=new Date(Date.UTC(m[1],m[2]-1,m[3],(m[4]===undefined?0:+m[4]+9),m[5]||0));return{day:d.toISOString().slice(0,10),time:m[4]===undefined?'':d.toISOString().slice(11,16)}};
+function exported(text,size){
+  ics=text; $('fsize').textContent=`✓ 下载完成 · ${size.toLocaleString()} 字节`;
+  const lines=text.replace(/\r\n /g,'').trim().split('\r\n'); let e=null; events=[];
+  for(const l of lines){const i=l.indexOf(':'),k=l.slice(0,i).split(';')[0],v=l.slice(i+1).replace(/\\n/g,' ').replace(/\\([,;\\])/g,'$1');if(l==='BEGIN:VEVENT')events.push(e={});else if(e&&k!=='DESCRIPTION')e[k]=v}
+  $('ics').replaceChildren(...lines.map(l=>{const d=document.createElement('div');d.textContent=l;return d}));
+  const f=events[0],s=jst(f.DTSTART),q=jst(f.DTEND);
+  document.querySelector('.chips').innerHTML=[['会议数量',events.length+' 条'],['第一条会议',f.SUMMARY],['换算成日本时间',`${s.day}<br>${s.time}–${q.time}`],['地点',f.LOCATION]].map(([a,b])=>`<div class="chip">${a}<b>${b}</b></div>`).join('');
+  for(const c of document.querySelectorAll('.cal')){
+    let g='<h3>2027 年 1 月</h3><div class="g">'+'一二三四五六日'.split('').map(w=>`<div class="w">${w}</div>`).join('');
+    for(let i=0;i<35;i++){const d=new Date(Date.UTC(2026,11,28+i)),day=d.toISOString().slice(0,10);g+=`<div class="d${d.getUTCMonth()?' out':''}">${d.getUTCDate()}`+events.map((v,n)=>jst(v.DTSTART).day===day?`<div class="ev k${n}">${jst(v.DTSTART).time||'全天'} ${v.SUMMARY}</div>`:'').join('')+'</div>'}
+    c.innerHTML=g+'</div>';
+  }
+}
+window.hooks={
+  seed(){
+    localStorage.setItem('planner:learning_meetings',JSON.stringify(D.meetings.map(m=>win.PlannerLearningMeetings.normalize({...m,createdAt:'2026-12-20T00:00:00Z',updatedAt:'2026-12-20T00:00:00Z'}))));
+    const make=win.URL.createObjectURL.bind(win.URL),click=win.HTMLAnchorElement.prototype.click;
+    win.URL.createObjectURL=b=>{b.text().then(t=>exported(t,b.size));return make(b)};
+    win.HTMLAnchorElement.prototype.click=function(){if(!this.download)return click.call(this);$('fname').textContent=$('fname2').textContent=this.download};
+  },
+  render(t){
+    const k=ease((t-52.9)/.8);
+    $('win').style.transform=k?`translate(${-20*k}px,${294*k}px) scale(${1-.5116*k})`:'';$('win').style.transformOrigin='0 0';
+    document.querySelectorAll('#ics div').forEach(l=>l.className=t>36.4&&/^(SUMMARY|DTSTART|DTEND|LOCATION)/.test(l.textContent)?'on':'');
+    document.querySelectorAll('#calendar .ev').forEach((e,i)=>{const o=ease((t-46-i*.5)/.4);e.style.opacity=o;e.style.transform=`translateY(${(1-o)*14}px)`});
+    document.querySelectorAll('#import .s').forEach((e,i)=>e.style.borderColor=t>40.8+i*1.4?'#ff8a2b':'#ffffff22');
+  },
+  verify(){const a=events.map(e=>e.SUMMARY).join(),b=D.meetings.map(m=>m.title).join();return a===b?[]:['导出的 .ics 与会议列表不一致：'+a]}
+};
+</script>

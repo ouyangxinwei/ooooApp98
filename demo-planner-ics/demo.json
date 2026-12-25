@@ -1,0 +1,57 @@
+{
+  "total": 60,
+  "today": "2026-12-25",
+  "product": "慢慢计划",
+  "repo": "daily_weekly_planner",
+  "music": {"bar": 2.8, "mood": "bright"},
+  "meetings": [
+    {"id": "lm-demo-1", "title": "东京 AI 技术交流会", "startDate": "2027-01-16", "startTime": "14:00", "endTime": "17:00", "location": "东京演示会场 A 厅", "cost": "免费", "description": "交流大模型在业务中的落地经验，设有自由讨论时间。", "url": "https://example.com/ai-meetup", "region": "tokyo", "format": "offline", "reminderMinutes": 30},
+    {"id": "lm-demo-2", "title": "Python 自动化开发讲座", "startDate": "2027-01-20", "startTime": "19:30", "endTime": "21:00", "location": "线上会议室", "cost": "1,000円", "description": "用 Python 处理表格、文件和网页的实例讲解。", "url": "https://example.com/python", "region": "online", "format": "live"},
+    {"id": "lm-demo-3", "title": "人工智能应用实践研讨会", "startDate": "2027-01-28", "startTime": "10:00", "endTime": "17:00", "location": "横滨演示中心", "cost": "3,000円", "description": "行业案例分享，会场与线上同步举行。", "url": "https://example.com/practice", "region": "yokohama", "format": "hybrid"},
+    {"id": "lm-demo-4", "title": "开源软件开发者交流活动", "startDate": "2027-01-30", "location": "东京演示广场", "cost": "免费", "description": "全天开放的项目展示与交流。", "url": "https://example.com/oss", "region": "tokyo", "format": "offline"}
+  ],
+  "narration": [
+    {"at": 0.5, "zh": "学习活动越来越多，如何避免错过重要的讲座和技术交流？"},
+    {"at": 7.0, "zh": "在慢慢计划中，可以集中记录想参加的学习会议、技术讲座和展会。"},
+    {"at": 17.6, "zh": "每条会议记录都可以保存时间、地点、活动形式以及相关信息。"},
+    {"at": 27.6, "zh": "整理完成后，只需要点击导出全部日历文件，就可以生成标准的 ICS 文件。"},
+    {"at": 40.6, "zh": "将文件导入 Google 日历或其他支持 ICS 的日历应用，"},
+    {"at": 45.0, "zh": "就能把学习活动整合到自己的日程中。"},
+    {"at": 54.0, "zh": "慢慢计划，让每一次学习安排都更有条理。"}
+  ],
+  "captions": [
+    {"at": 6.6, "to": 10.2, "zh": "统一管理学习活动"},
+    {"at": 17.8, "to": 20.9, "zh": "会议资料集中整理"},
+    {"at": 27.4, "to": 31.0, "zh": "一键导出 .ics"},
+    {"at": 47.0, "to": 51.6, "zh": "让学习安排融入日常日程"}
+  ],
+  "panels": [
+    {"id": "hook", "from": 0, "to": 3.4},
+    {"id": "saved", "from": 32.0, "to": 35.4},
+    {"id": "file", "bar": "导出的 .ics 文件内容", "from": 35.2, "to": 40.4},
+    {"id": "import", "bar": "日历应用（操作示意）", "from": 40.2, "to": 45.4},
+    {"id": "calendar", "bar": "日历应用（操作示意）", "from": 45.2, "to": 53.2},
+    {"id": "combo", "from": 53.6, "to": 61}
+  ],
+  "steps": [
+    {"at": 3.1, "do": "zoom", "target": "#open-learning-meetings", "z": 1.35, "dur": 1.2},
+    {"at": 5.2, "do": "click", "target": "#open-learning-meetings"},
+    {"at": 5.4, "do": "zoom", "target": "#learning-meetings-workspace", "z": 1.25, "dur": 1.0},
+    {"at": 7.6, "do": "zoom", "target": "[data-meeting-id=lm-demo-1]", "z": 1.35, "dur": 1.6},
+    {"at": 10.6, "do": "zoom", "target": "[data-meeting-id=lm-demo-3]", "z": 1.35, "dur": 2.4},
+    {"at": 14.4, "do": "zoom", "target": "[data-meeting-id=lm-demo-1]", "z": 1.35, "dur": 1.4},
+    {"at": 16.9, "do": "click", "target": "[data-meeting-id=lm-demo-1] .lm-actions button:nth-of-type(2)"},
+    {"at": 17.0, "do": "zoom", "target": ".lm-form", "z": 1.18, "dur": 0.9},
+    {"at": 18.8, "do": "ring", "target": ".lm-grid", "dur": 2.0},
+    {"at": 21.0, "do": "ring", "target": ".lm-form [name=location]", "dur": 1.4},
+    {"at": 22.4, "do": "zoom", "target": ".lm-form [name=cost]", "z": 1.05, "dur": 0.6},
+    {"at": 23.0, "do": "ring", "target": ".lm-form [name=cost]", "dur": 1.1},
+    {"at": 24.2, "do": "ring", "target": ".lm-form [name=description]", "dur": 1.2},
+    {"at": 25.5, "do": "zoom", "target": "text=取消", "z": 1.18, "dur": 0.5},
+    {"at": 26.2, "do": "click", "target": "text=取消"},
+    {"at": 26.3, "do": "zoom", "target": "text=导出全部 .ics", "z": 1.6, "dur": 1.1},
+    {"at": 29.0, "do": "ring", "target": "text=导出全部 .ics", "dur": 1.6},
+    {"at": 31.5, "do": "click", "target": "text=导出全部 .ics"},
+    {"at": 45.8, "do": "zoom", "target": ".lm-section", "z": 1.35, "dur": 0.5}
+  ]
+}

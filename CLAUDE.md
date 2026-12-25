@@ -11,7 +11,7 @@
 
 ## 产品功能演示视频
 
-- 做新的演示先读 `demo-planner-ai/README.md`，尽量只改 `demo.json`；先跑 `--check`，通过后再录制。
+- 做新的演示先读 `common/README.md`，复制现有目录改 `demo.json` 和 `panels.html`；先跑 `--check`，通过后再录制。
 
 ## 开销记录
 

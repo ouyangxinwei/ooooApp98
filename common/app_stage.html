@@ -16,35 +16,19 @@ body{margin:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradi
 .tag{display:inline-block;font-size:22px;color:#a9bce6;border:1px solid #4a62a0;border-radius:99px;padding:5px 18px;margin-bottom:18px}
 #hook{background:#0b1430d9;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:82px;font-weight:800}
 #hook small{font-size:34px;color:#9fc0ff;margin-top:26px;font-weight:400}
-.paper{background:#fff;color:#27324a;border-radius:16px;padding:32px 44px;font-size:28px;line-height:1.7;white-space:pre-wrap;height:690px;overflow:hidden}
-.paper b{background:#fff0b8;border-radius:5px;padding:0 5px}
-#handoff .row{display:flex;align-items:center;gap:34px;margin-top:8px}
-#handoff .doc{width:900px;height:640px;font-size:21px;line-height:1.6}
-#arrow{font-size:80px;color:#7fb0ff;width:120px;text-align:center}
-#ai{flex:1;height:360px;border-radius:26px;border:2px solid #5c7cc8;background:#ffffff12;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:44px;font-weight:700}
-#ai small{font-size:25px;font-weight:400;color:#b6c7ee;margin-top:16px;line-height:1.7;text-align:center}
-#json .row{display:flex;gap:44px}
-#code{width:1080px;height:700px;overflow:hidden;background:#0a1226;border-radius:16px;padding:22px 32px;font:27px/45px Consolas,"Microsoft YaHei",monospace;color:#9fb0d4;white-space:pre}
-#code div{border-radius:8px;padding:0 12px}#code .on{background:#ff8a2b33;color:#fff;box-shadow:inset 5px 0 #ff8a2b}
-#chips{flex:1;display:flex;flex-direction:column;gap:20px;padding-top:6px}
-.chip{height:120px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff22;padding:16px 24px;font-size:23px;color:#a9bce6}
-.chip b{display:block;font-size:33px;color:#fff;margin-top:5px;white-space:nowrap}
-#end{position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:170px}
-#end h1{font-size:112px;margin:0}#end h2{font-size:40px;font-weight:400;color:#9fc0ff;margin:12px 0 54px;font-family:Consolas,monospace}#end p{font-size:48px;font-weight:700;margin:0}
+#cap{position:absolute;left:44px;bottom:40px;background:#0b1430e6;border-left:10px solid #ff8a2b;border-radius:12px;padding:16px 34px;font-size:44px;font-weight:800;opacity:0}
 </style></head><body>
 <div id="win"><div id="bar"><i></i><i></i><i></i><span id="name"></span></div><div id="view">
 <iframe id="app"></iframe><div id="ring"></div><div id="ripple"></div>
 <svg id="cursor" viewBox="0 0 22 26"><path d="M2 1v19l5-4.5 3.4 8 3.6-1.6-3.4-7.7H18z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
-<div class="panel" id="hook">学习会议太多，整理起来很麻烦？<small>让 AI 帮你整理学习会议，只需一分钟</small></div>
-<div class="panel" id="source"><div class="tag">网页 / 邮件里的活动信息 · 演示样例</div><div class="paper" id="mail"></div></div>
-<div class="panel" id="handoff"><div class="tag">由你复制并发送，应用不会自动调用 AI</div><div class="row"><div class="paper doc" id="prompt" data-crop></div><div id="arrow">➜</div><div id="ai">外部 AI 助手<small>Claude 等<br>粘贴提示词并发送</small></div></div></div>
-<div class="panel" id="json"><div class="tag">外部 AI 助手返回的 JSON · 演示样例</div><div class="row"><div id="code" data-crop></div><div id="chips"></div></div></div>
+<!--PANELS-->
+<div id="cap"></div>
 </div></div>
-<div class="panel" id="end"><h1></h1><h2></h2><p>让 AI 帮助整理，让时间用在更重要的事情上。</p></div>
+<!--PANELS_OUTSIDE-->
 <div id="sub"></div>
 <script>
 const $=id=>document.getElementById(id), app=$('app'), VW=1720, VH=854, BASE=1.5, PH=1800;
-let D, win, doc, prompt='', next=0, cam={from:{x:573,y:0,z:1},to:{x:573,y:0,z:1},t0:0,dur:1}, cur={x:800,y:480}, rings=[], clickT=-9;
+let D, H={}, win, doc, prompt='', next=0, cam={from:{x:573,y:0,z:1},to:{x:573,y:0,z:1},t0:0,dur:1}, cur={x:800,y:480}, rings=[], clickT=-9;
 const wait=ms=>new Promise(r=>setTimeout(r,ms)), ease=p=>{p=Math.max(0,Math.min(1,p));return p*p*(3-2*p)};
 async function until(f,what){for(let i=0;i<150;i++){try{const v=f();if(v)return v}catch(e){}await wait(80)}throw Error('等待超时：'+what)}
 function find(s){
@@ -56,10 +40,7 @@ const box=s=>find(s).getBoundingClientRect(), mid=r=>({x:r.x+r.width/2,y:r.y+r.h
 function setValue(e,v){e.focus({preventScroll:true});Object.getOwnPropertyDescriptor(Object.getPrototypeOf(e),'value').set.call(e,v);e.dispatchEvent(new win.Event('input',{bubbles:true}));e.dispatchEvent(new win.Event('change',{bubbles:true}))}
 async function prepare(){
   D=await (await fetch('/__demo__.json')).json();
-  $('name').textContent=D.product+' · '+D.repo; document.querySelector('#end h1').textContent=D.product; document.querySelector('#end h2').textContent=D.repo;
-  $('mail').innerHTML=D.source.replace(/</g,'&lt;'); D.result.forEach(m=>{$('mail').innerHTML=$('mail').innerHTML.replace(m.title,'<b>$&</b>')});
-  JSON.stringify(D.result,null,2).split('\n').forEach(l=>{const d=document.createElement('div');d.textContent=l;$('code').append(d)});
-  D.fields.forEach(f=>{f.line=[...$('code').children].find(l=>l.textContent.includes('"'+f.key+'"'));const c=document.createElement('div');c.className='chip';c.textContent=f.name;const b=document.createElement('b');b.textContent=f.line.textContent.split(': ')[1].replace(/[",]/g,'');c.append(b);$('chips').append(c);f.chip=c});
+  H=window.hooks||{}; H.prepare?.();
   app.style.width=VW/BASE+'px'; app.style.height=PH+'px';
   // 与应用自带的自动化测试相同的隔离登录：假的公开密钥，不连接云端
   localStorage.clear(); localStorage.setItem('planner:user_role','personal');
@@ -67,12 +48,12 @@ async function prepare(){
   app.src='/index.html'; await new Promise(r=>app.onload=r); win=app.contentWindow; doc=app.contentDocument;
   const real=win.fetch.bind(win);
   win.fetch=(u,o)=>String(u.url||u).includes('/rpc/planner_login')?Promise.resolve(new win.Response('true',{status:200,headers:{'Content-Type':'application/json'}})):real(u,o);
-  Object.defineProperty(win.navigator,'clipboard',{value:{writeText:async s=>{prompt=s;$('prompt').textContent=s}}});
+  Object.defineProperty(win.navigator,'clipboard',{value:{writeText:async s=>{prompt=s;H.copied?.(s)}}});
   const st=doc.createElement('style'); st.textContent='*,*::before,*::after{transition:none!important;animation:none!important;caret-color:transparent!important}'; doc.head.append(st);
   await until(()=>{const c=doc.querySelector('#choose-personal');if(c&&c.getClientRects().length)c.click();return find('#access-form')&&doc.querySelector('#gate-key')},'登录表单');
   for(const [s,v] of [['#gate-key','demo-public-key'],['#sync-url','https://example.supabase.co'],['#sync-key','demo-public-key'],['#gate-password','not-a-real-password']])doc.querySelector(s).value=v;
   doc.querySelector('#access-form button[type="submit"]').click();
-  await until(()=>find('#app-shell')&&find('#open-learning-meetings'),'进入应用'); await wait(1500);
+  await until(()=>find('#app-shell')&&find('#open-learning-meetings'),'进入应用'); await wait(1500); H.seed?.();
   return true;
 }
 // 镜头左右不越出功能区；放得下时居中
@@ -102,8 +83,9 @@ async function render(t){
   const fade=[];let bar=D.product+' · '+D.repo;
   for(const x of D.panels){const o=x.from===0?1:ease((t-x.from)/.45);const v=Math.min(o,1-ease((t-x.to+.45)/.45));fade.push(v.toFixed(3));$(x.id).style.opacity=v;if(x.bar&&v>.5)bar=x.bar}
   $('name').textContent=bar;
-  $('arrow').style.transform=`translateX(${Math.sin(t*4)*12}px)`;
-  D.fields.forEach((f,i)=>{const on=t>=f.at,now=on&&(i===D.fields.length-1||t<D.fields[i+1].at);f.line.className=now?'on':'';f.chip.style.opacity=ease((t-f.at)/.4);f.chip.style.borderColor=now?'#ff8a2b':'#ffffff22'});
+  const say=(D.captions||[]).find(c=>t>=c.at&&t<c.to),co=say?Math.min(ease((t-say.at)/.4),1-ease((t-say.to+.4)/.4)):0;
+  if(say)$('cap').textContent=say.zh;$('cap').style.opacity=co;$('cap').style.transform=`translateX(${(1-co)*-30}px)`;
+  H.render?.(t);
   const cue=D.narration.find(c=>t>=c.at-.05&&t<c.end+.35);$('sub').textContent=cue?cue.zh.replace(/，$/,''):'';
   void document.body.offsetHeight;
   return fingerprint();
@@ -119,10 +101,10 @@ function fingerprint(){
     appKey=hash(appCss+doc.documentElement.className+doc.body.className+find('#app-shell').outerHTML.replace(/ data-meeting-id="[^"]*"/g,'')+[...doc.querySelectorAll('#app-shell input,#app-shell textarea,#app-shell select')].map(e=>e.value+(e===act?'*':'')).join('|'));
   }
   const seen=[...document.body.children].filter(e=>e.tagName!=='SCRIPT'),hidden=e=>e.style.opacity==='0';
-  const strip=e=>{if(hidden(e))return'';const c=e.cloneNode(false);if(e.id==='app')c.removeAttribute('src');const o=c.outerHTML||'';return o+[...e.childNodes].map(n=>n.nodeType===1?strip(n):n.nodeType===3?n.data:'').join('')};
+  const strip=e=>{if(hidden(e)||/^(STYLE|SCRIPT)$/.test(e.tagName))return'';const c=e.cloneNode(false);if(e.id==='app')c.removeAttribute('src');const o=c.outerHTML||'';return o+[...e.childNodes].map(n=>n.nodeType===1?strip(n):n.nodeType===3?n.data:'').join('')};
   const html=seen.map(strip).join(''),ctx=[...document.querySelectorAll('.panel')].filter(e=>!hidden(e)).map(e=>e.id).join();
   const rule=r=>{const m=[...document.querySelectorAll(r.selectorText)].some(e=>{for(;e&&e!==document;e=e.parentNode)if(hidden(e))return false;return true});return m?r.cssText:''};
-  const css=rulesOf[ctx+$('ring').style.opacity+hidden($('ripple'))+'/'+D.fields.filter(f=>f.line.className).length]??=hash([...document.styleSheets[0].cssRules].map(rule).join(''));
+  const css=rulesOf[ctx+$('ring').style.opacity+hidden($('ripple'))+'/'+document.querySelectorAll('.on').length+$('cap').style.opacity.slice(0,1)]??=hash([...document.styleSheets].flatMap(x=>[...x.cssRules]).map(rule).join(''));
   return hash(html)+'.'+css+'.'+appKey;
 }
 // 录制前检查：目标是否完整露出、有没有被说明画面挡住、文字是否放得下
@@ -144,11 +126,11 @@ async function check(){
     try{
       await render(t);
       if(target)inside(t,target);
-      if(panel){for(const e of [$(panel.id),...$(panel.id).querySelectorAll('*')]){if(e.dataset.crop===undefined&&(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)&&getComputedStyle(e).display!=='inline')say(t,`${panel.id} 画面的文字放不下：${e.textContent.trim().slice(0,12)}`)}}
+      if(panel){for(const e of [$(panel.id),...$(panel.id).querySelectorAll('*')]){if(!e.closest("[data-crop]")&&(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)&&getComputedStyle(e).display!=='inline')say(t,`${panel.id} 画面的文字放不下：${e.textContent.trim().slice(0,12)}`)}}
       if(cue){const r=document.createRange();r.selectNodeContents($('sub'));if(r.getClientRects().length>1)say(t,'字幕超过一行：'+cue.zh)}
     }catch(e){say(t,e.message);break}
   }
   return bad;
 }
-const state=()=>({prompt,meetings:JSON.parse(localStorage.getItem('planner:learning_meetings')||'[]')});
+const meetings=()=>JSON.parse(localStorage.getItem('planner:learning_meetings')||'[]'), verify=()=>H.verify?.()||[];
 </script></body></html>

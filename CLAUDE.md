@@ -9,3 +9,8 @@
 
 - 做新的一集先读 `demo-n1-60s/README.md`，按它写 `content.json`，不需要读脚本源码。
 - 每次做完都用 `usage.py --add` 把时间和 token 开销记到 `demo-n1-60s/COSTS.md`。
+
+## 选题偏好
+
+- 用户很在意时间和 token 消耗：优先做以文字排版为主、模板可复用的视频（如 N1 语法短片）。
+- 需要逐镜制作画面的视频消耗大（见 `demo-mapo-tofu/README.md`），开工前先说明预计开销并征得同意。

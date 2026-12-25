@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.03,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}まみれ
+Dialogue: 0,0:00:02.18,0:00:06.53,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是身上或者表面，沾满了让人不舒服的东西。
+Dialogue: 0,0:00:06.93,0:00:08.71,Main,,0,0,0,,{\fnMicrosoft YaHei}前面直接接名词。
+Dialogue: 0,0:00:08.86,0:00:14.32,Main,,0,0,0,,{\fnMicrosoft YaHei}常见的搭配有：{\fnYu Gothic}泥まみれ、汗まみれ、血まみれ、ほこりまみれ。
+Dialogue: 0,0:00:14.72,0:00:18.51,Main,,0,0,0,,{\fnYu Gothic}子供たちは泥まみれになって遊んでいる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}孩子们玩得浑身是泥。
+Dialogue: 0,0:00:18.71,0:00:21.85,Main,,0,0,0,,{\fnYu Gothic}父は汗まみれで働いていた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}父亲满身大汗地工作着。
+Dialogue: 0,0:00:22.30,0:00:25.88,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，错误不会沾在表面，所以不能用。
+Dialogue: 0,0:00:26.03,0:00:30.53,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}だらけ：{\fnYu Gothic}この作文は間違いだらけだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这篇作文到处是错误。
+Dialogue: 0,0:00:30.98,0:00:34.01,Main,,0,0,0,,{\fnYu Gothic}まみれ{\fnMicrosoft YaHei}是表面沾满液体或粉末。
+Dialogue: 0,0:00:34.16,0:00:37.51,Main,,0,0,0,,{\fnYu Gothic}だらけ{\fnMicrosoft YaHei}是数量很多，使用范围更广。
+Dialogue: 0,0:00:37.91,0:00:41.23,Main,,0,0,0,,{\fnYu Gothic}掃除をしたら、ほこり……になった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}打扫了一番，弄得浑身是灰。
+Dialogue: 0,0:00:41.43,0:00:42.63,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.93,0:00:48.67,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，灰尘沾在身上，用{\fnYu Gothic}まみれ

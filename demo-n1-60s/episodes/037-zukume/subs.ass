@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.07,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ずくめ
+Dialogue: 0,0:00:02.22,0:00:06.57,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是从头到尾全都是这一类，好事坏事都能用。
+Dialogue: 0,0:00:06.97,0:00:08.75,Main,,0,0,0,,{\fnMicrosoft YaHei}前面直接接名词。
+Dialogue: 0,0:00:08.90,0:00:14.29,Main,,0,0,0,,{\fnMicrosoft YaHei}搭配比较固定，比如：{\fnYu Gothic}黒ずくめ、いいことずくめ、規則ずくめ。
+Dialogue: 0,0:00:14.69,0:00:18.44,Main,,0,0,0,,{\fnYu Gothic}黒ずくめの男が、店に入ってきた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}一个穿着一身黑的男人走进了店里。
+Dialogue: 0,0:00:18.64,0:00:22.63,Main,,0,0,0,,{\fnYu Gothic}この学校は規則ずくめで、息が詰まる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这所学校到处是规定，让人喘不过气。
+Dialogue: 0,0:00:23.08,0:00:26.97,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，说脏东西或缺点很多时，不用它。
+Dialogue: 0,0:00:27.12,0:00:30.82,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}だらけ：{\fnYu Gothic}部屋がゴミだらけだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}房间里到处都是垃圾。
+Dialogue: 0,0:00:31.26,0:00:34.66,Main,,0,0,0,,{\fnYu Gothic}ずくめ{\fnMicrosoft YaHei}是全都是同一类，可好可坏。
+Dialogue: 0,0:00:34.81,0:00:37.40,Main,,0,0,0,,{\fnYu Gothic}まみれ{\fnMicrosoft YaHei}是表面沾满脏东西。
+Dialogue: 0,0:00:37.80,0:00:41.83,Main,,0,0,0,,{\fnYu Gothic}結婚に昇進と、今年はいいこと……だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}又结婚又升职，今年净是好事。
+Dialogue: 0,0:00:42.03,0:00:43.24,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.54,0:00:49.15,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，全都是好事，用{\fnYu Gothic}ずくめ

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.19,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}始末だ
+Dialogue: 0,0:00:02.34,0:00:06.64,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是坏事接连不断，最后竟然到了这种地步。
+Dialogue: 0,0:00:07.04,0:00:09.12,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词辞书形。
+Dialogue: 0,0:00:09.27,0:00:14.15,Main,,0,0,0,,{\fnMicrosoft YaHei}前面常有{\fnYu Gothic}ついには{\fnMicrosoft YaHei}，另外{\fnYu Gothic}この始末だ{\fnMicrosoft YaHei}是固定说法。
+Dialogue: 0,0:00:14.55,0:00:19.36,Main,,0,0,0,,{\fnYu Gothic}彼は遅刻を重ね、ついには無断で休む始末だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他屡次迟到，最后竟然无故缺勤。
+Dialogue: 0,0:00:19.56,0:00:24.30,Main,,0,0,0,,{\fnYu Gothic}弟は借金を重ね、親にまで頼る始末だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}弟弟债台高筑，最后竟要靠父母。
+Dialogue: 0,0:00:24.75,0:00:26.91,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，好的结果不能用。
+Dialogue: 0,0:00:27.06,0:00:32.91,Main,,0,0,0,,{\fnMicrosoft YaHei}好的结果，直接说就行：{\fnYu Gothic}努力を重ね、ついに合格した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不断努力，终于考上了。
+Dialogue: 0,0:00:33.36,0:00:36.60,Main,,0,0,0,,{\fnYu Gothic}ことになった{\fnMicrosoft YaHei}只说结果，语气中性。
+Dialogue: 0,0:00:36.75,0:00:39.88,Main,,0,0,0,,{\fnYu Gothic}始末だ{\fnMicrosoft YaHei}是责备事情弄到这么糟。
+Dialogue: 0,0:00:40.28,0:00:44.24,Main,,0,0,0,,{\fnYu Gothic}注意しても聞かず、最後には怒り出す……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}提醒了也不听，最后竟然还发起火来。
+Dialogue: 0,0:00:44.44,0:00:45.65,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.95,0:00:52.66,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，情况越来越糟，带有责备，用{\fnYu Gothic}始末だ

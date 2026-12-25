@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:10,100
+It's six forty in the morning. My day begins in a small Tokyo apartment, soft light through the window, and the city still quiet outside the shutters.
+清晨六点四十，一天从东京小公寓开始，晨光透进窗板，街上还很安静。
+
+2
+00:00:10,700 --> 00:00:18,740
+After stretches and a quick wash, I make the bed, fold the blanket, and prepare for the small routine that keeps the whole day steady.
+舒展洗漱后整理床铺、叠好毯子，用固定的小仪式稳住一整天。
+
+3
+00:00:19,340 --> 00:00:27,960
+Breakfast is simple but steady: toast, hot coffee, and a few handwritten notes for the day, while morning light reaches the small table.
+早餐简单而固定：吐司、热咖啡，在小桌边手写当天几条笔记。
+
+4
+00:00:28,560 --> 00:00:39,410
+On the train, I use spare minutes for language cards. Today's focus: Japanese phrases I can reuse in shops, stations, and casual small talk.
+通勤列车上用碎片时间刷语言卡片，重点是商店、车站和闲聊里能直接用的日语。
+
+5
+00:00:40,010 --> 00:00:49,060
+By nine I am at the desk, two monitors open, code editor on one side and notes on the other, with a plant and a mug keeping the corner calm.
+九点前坐到工位：双屏打开，代码与笔记并排，一盆绿植和马克杯让角落安静下来。
+
+6
+00:00:49,660 --> 00:00:58,970
+The morning deep-work block is for focused coding: one task at a time, phone silent, sticky notes tracking progress and marking the next step.
+上午深度工作时间专注编码：一次一件事，手机静音，便签记录进度并标出下一步。
+
+7
+00:00:59,570 --> 00:01:09,390
+A short study break keeps Japanese alive: hiragana notes, example sentences read aloud, and a short self-recording to check my pronunciation.
+短暂学习间隙巩固日语：假名笔记、大声朗读例句，再录一小段核对发音。
+
+8
+00:01:09,990 --> 00:01:19,830
+Lunch is a bento at the park under the cherry tree. Between bites I review English flashcards, look up new words, and let the walk reset my eyes.
+在公园樱花树下吃便当，间隙复习英语卡片、查新词，走几步让眼睛休息。
+
+9
+00:01:20,430 --> 00:01:29,070
+The afternoon design session uses a whiteboard of sketches and flow diagrams; the calendar protects the next block from meeting overload.
+下午是设计时段：白板上的草图与流程图；日历为下一个深度时段挡住过多会议。
+
+10
+00:01:29,670 --> 00:01:39,080
+English listening practice follows: a twenty-minute podcast with headphones on, key sentences written down, new phrasal verbs saved in a notebook.
+接着是英语听力：戴耳机听二十分钟播客，记下关键句，把新短语动词收进笔记。
+
+11
+00:01:39,680 --> 00:01:48,850
+Then I rotate to German and Russian: short textbook units, colored sticky tabs on hard pages, and small daily streaks that never break.
+然后轮换德语和俄语：短小课文单元、难点页贴彩色标签，保持每天不断的小连续记录。
+
+12
+00:01:49,450 --> 00:01:59,580
+At sunset I take a short neighborhood walk. Vending machines glow, lanterns flicker, and the ordinary streets of Tokyo feel unusually calm.
+日落时分在街区散步：自动售货机亮着光，灯笼轻轻晃动，平常的东京街道格外安静。
+
+13
+00:02:00,180 --> 00:02:09,730
+Dinner at home is light: rice, miso soup, and seasonal vegetables. Cooking with my hands gives the mind a real break from screens.
+在家晚餐清淡：米饭、味噌汤与时令蔬菜；动手做饭让大脑真正离开屏幕。
+
+14
+00:02:10,330 --> 00:02:20,070
+Evening review closes the loop: one journal page, tomorrow's three priorities, and four notebooks for Japanese, English, German, and Russian.
+晚间复盘收尾：一页日记、明天三件要事，日英德俄四个笔记本排成一排。
+
+15
+00:02:20,670 --> 00:02:30,970
+Before sleep, a few pages of reading in warm lamplight. No notifications, no scrolling, just a book, a quiet room, and slow rest.
+睡前在暖灯下读几页书：不看通知、不刷手机，只有一本书、一间安静的屋子。
+
+16
+00:02:31,570 --> 00:02:41,870
+The lights go out over the Tokyo skyline. It was a small, steady day: some code, some language practice, enough rest, worth recording.
+东京天际线的灯一盏盏暗下。平凡稳定的一天：写代码、练语言、休息足，值得记录。

@@ -1,0 +1,48 @@
+[Script Info]
+Title: my-day-bilingual
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EnBig,Arial,36,&H00FFFFFF,&H000000FF,&H00202020,&H80000000,1,0,0,0,100,100,0,0,1,2.2,0,2,70,70,28,1
+Style: ZhMid,Microsoft YaHei,26,&H00D8E2F4,&H000000FF,&H00202020,&H80000000,0,0,0,0,100,100,0,0,1,1.6,0,2,70,70,88,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.10,EnBig,,0,0,0,,It's six forty in the morning. My day begins in a small Tokyo apartment, soft light through the window, and the city still quiet outside the shutters.
+Dialogue: 0,0:00:00.00,0:00:10.10,ZhMid,,0,0,0,,清晨六点四十，一天从东京小公寓开始，晨光透进窗板，街上还很安静。
+Dialogue: 0,0:00:10.70,0:00:18.74,EnBig,,0,0,0,,After stretches and a quick wash, I make the bed, fold the blanket, and prepare for the small routine that keeps the whole day steady.
+Dialogue: 0,0:00:10.70,0:00:18.74,ZhMid,,0,0,0,,舒展洗漱后整理床铺、叠好毯子，用固定的小仪式稳住一整天。
+Dialogue: 0,0:00:19.34,0:00:27.96,EnBig,,0,0,0,,Breakfast is simple but steady: toast, hot coffee, and a few handwritten notes for the day, while morning light reaches the small table.
+Dialogue: 0,0:00:19.34,0:00:27.96,ZhMid,,0,0,0,,早餐简单而固定：吐司、热咖啡，在小桌边手写当天几条笔记。
+Dialogue: 0,0:00:28.56,0:00:39.41,EnBig,,0,0,0,,On the train, I use spare minutes for language cards. Today's focus: Japanese phrases I can reuse in shops, stations, and casual small talk.
+Dialogue: 0,0:00:28.56,0:00:39.41,ZhMid,,0,0,0,,通勤列车上用碎片时间刷语言卡片，重点是商店、车站和闲聊里能直接用的日语。
+Dialogue: 0,0:00:40.01,0:00:49.06,EnBig,,0,0,0,,By nine I am at the desk, two monitors open, code editor on one side and notes on the other, with a plant and a mug keeping the corner calm.
+Dialogue: 0,0:00:40.01,0:00:49.06,ZhMid,,0,0,0,,九点前坐到工位：双屏打开，代码与笔记并排，一盆绿植和马克杯让角落安静下来。
+Dialogue: 0,0:00:49.66,0:00:58.97,EnBig,,0,0,0,,The morning deep-work block is for focused coding: one task at a time, phone silent, sticky notes tracking progress and marking the next step.
+Dialogue: 0,0:00:49.66,0:00:58.97,ZhMid,,0,0,0,,上午深度工作时间专注编码：一次一件事，手机静音，便签记录进度并标出下一步。
+Dialogue: 0,0:00:59.57,0:01:09.39,EnBig,,0,0,0,,A short study break keeps Japanese alive: hiragana notes, example sentences read aloud, and a short self-recording to check my pronunciation.
+Dialogue: 0,0:00:59.57,0:01:09.39,ZhMid,,0,0,0,,短暂学习间隙巩固日语：假名笔记、大声朗读例句，再录一小段核对发音。
+Dialogue: 0,0:01:09.99,0:01:19.83,EnBig,,0,0,0,,Lunch is a bento at the park under the cherry tree. Between bites I review English flashcards, look up new words, and let the walk reset my eyes.
+Dialogue: 0,0:01:09.99,0:01:19.83,ZhMid,,0,0,0,,在公园樱花树下吃便当，间隙复习英语卡片、查新词，走几步让眼睛休息。
+Dialogue: 0,0:01:20.43,0:01:29.07,EnBig,,0,0,0,,The afternoon design session uses a whiteboard of sketches and flow diagrams; the calendar protects the next block from meeting overload.
+Dialogue: 0,0:01:20.43,0:01:29.07,ZhMid,,0,0,0,,下午是设计时段：白板上的草图与流程图；日历为下一个深度时段挡住过多会议。
+Dialogue: 0,0:01:29.67,0:01:39.08,EnBig,,0,0,0,,English listening practice follows: a twenty-minute podcast with headphones on, key sentences written down, new phrasal verbs saved in a notebook.
+Dialogue: 0,0:01:29.67,0:01:39.08,ZhMid,,0,0,0,,接着是英语听力：戴耳机听二十分钟播客，记下关键句，把新短语动词收进笔记。
+Dialogue: 0,0:01:39.68,0:01:48.85,EnBig,,0,0,0,,Then I rotate to German and Russian: short textbook units, colored sticky tabs on hard pages, and small daily streaks that never break.
+Dialogue: 0,0:01:39.68,0:01:48.85,ZhMid,,0,0,0,,然后轮换德语和俄语：短小课文单元、难点页贴彩色标签，保持每天不断的小连续记录。
+Dialogue: 0,0:01:49.45,0:01:59.58,EnBig,,0,0,0,,At sunset I take a short neighborhood walk. Vending machines glow, lanterns flicker, and the ordinary streets of Tokyo feel unusually calm.
+Dialogue: 0,0:01:49.45,0:01:59.58,ZhMid,,0,0,0,,日落时分在街区散步：自动售货机亮着光，灯笼轻轻晃动，平常的东京街道格外安静。
+Dialogue: 0,0:02:00.18,0:02:09.73,EnBig,,0,0,0,,Dinner at home is light: rice, miso soup, and seasonal vegetables. Cooking with my hands gives the mind a real break from screens.
+Dialogue: 0,0:02:00.18,0:02:09.73,ZhMid,,0,0,0,,在家晚餐清淡：米饭、味噌汤与时令蔬菜；动手做饭让大脑真正离开屏幕。
+Dialogue: 0,0:02:10.33,0:02:20.07,EnBig,,0,0,0,,Evening review closes the loop: one journal page, tomorrow's three priorities, and four notebooks for Japanese, English, German, and Russian.
+Dialogue: 0,0:02:10.33,0:02:20.07,ZhMid,,0,0,0,,晚间复盘收尾：一页日记、明天三件要事，日英德俄四个笔记本排成一排。
+Dialogue: 0,0:02:20.67,0:02:30.97,EnBig,,0,0,0,,Before sleep, a few pages of reading in warm lamplight. No notifications, no scrolling, just a book, a quiet room, and slow rest.
+Dialogue: 0,0:02:20.67,0:02:30.97,ZhMid,,0,0,0,,睡前在暖灯下读几页书：不看通知、不刷手机，只有一本书、一间安静的屋子。
+Dialogue: 0,0:02:31.57,0:02:41.87,EnBig,,0,0,0,,The lights go out over the Tokyo skyline. It was a small, steady day: some code, some language practice, enough rest, worth recording.
+Dialogue: 0,0:02:31.57,0:02:41.87,ZhMid,,0,0,0,,东京天际线的灯一盏盏暗下。平凡稳定的一天：写代码、练语言、休息足，值得记录。

@@ -1,0 +1,6 @@
+# 大体积 / 中间产物不入库
+pipeline/recordings/
+pipeline/narration/*.wav
+pipeline/checkframes/
+# 保留：cues mp3、timeline.json、subs、脚本、index.html
+# 成片 final-*.mp4 体积可控时归档；超过 30MB 改网盘/Release 分发

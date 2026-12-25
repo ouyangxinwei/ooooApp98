@@ -1,0 +1,25 @@
+[Script Info]
+Title: Todo demo bilingual subtitles
+ScriptType: v4.00+
+PlayResX: 1382
+PlayResY: 1244
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Zh,Microsoft YaHei,24,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,40,40,36,1
+Style: En,Microsoft YaHei,15,&H00D8D8E0,&H000000FF,&H00202020,&H64000000,0,1,0,0,100,100,0,0,1,1.0,0,2,40,40,68,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.00,En,,0,0,0,,A local to-do list built from a common frontend micro-requirement.
+Dialogue: 0,0:00:00.00,0:00:04.00,Zh,,0,0,0,,这是复刻前端微需求的本地待办清单
+Dialogue: 0,0:00:04.00,0:00:10.00,En,,0,0,0,,Type a task and press Enter; the count updates automatically.
+Dialogue: 0,0:00:04.00,0:00:10.00,Zh,,0,0,0,,① 输入任务按回车添加，底部自动计数
+Dialogue: 0,0:00:10.00,0:00:27.00,En,,0,0,0,,Three tasks added; count shows 3 items.
+Dialogue: 0,0:00:10.00,0:00:27.00,Zh,,0,0,0,,② 连续添加三条任务，当前待办 3 项
+Dialogue: 0,0:00:27.00,0:00:29.00,En,,0,0,0,,Remove one item; the count drops to 2.
+Dialogue: 0,0:00:27.00,0:00:29.00,Zh,,0,0,0,,③ 点删除按钮移除中间一条，计数同步变为 2
+Dialogue: 0,0:00:29.00,0:00:30.00,En,,0,0,0,,Clear all in one click; back to zero items.
+Dialogue: 0,0:00:29.00,0:00:30.00,Zh,,0,0,0,,④ 一键清空列表，回到空状态，待办 0 项

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>本地待办清单 · 演示样片（真实可运行）</title>
+<style>
+  :root{--bg:#f4f6fb;--card:#fff;--line:#e6e9f2;--main:#3b5bfd;--main-d:#2f49cf;--muted:#7a8399;--danger:#e05252;}
+  *{box-sizing:border-box;font-family:"Microsoft YaHei",system-ui,sans-serif}
+  body{margin:0;min-height:100vh;background:var(--bg);display:flex;justify-content:center;padding:40px 16px;color:#1f2733}
+  .card{width:100%;max-width:640px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 30px rgba(31,39,51,.08);overflow:hidden}
+  .head{padding:22px 24px 16px;border-bottom:1px solid var(--line)}
+  h1{font-size:20px;margin:0 0 8px}
+  .req{font-size:13px;color:var(--muted);background:#f0f3ff;border:1px dashed #b9c6ff;border-radius:10px;padding:10px 12px;line-height:1.7}
+  .req b{color:var(--main-d)}
+  .add{display:flex;gap:10px;padding:18px 24px}
+  .add input{flex:1;font-size:15px;padding:11px 13px;border:1px solid var(--line);border-radius:10px;outline:none}
+  .add input:focus{border-color:var(--main)}
+  button{font-size:14px;border:none;border-radius:10px;padding:11px 16px;cursor:pointer}
+  .primary{background:var(--main);color:#fff}
+  .primary:hover{background:var(--main-d)}
+  .ghost{background:#eef1f8;color:#39415a}
+  ul{list-style:none;margin:0;padding:0 24px}
+  li{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+  li .txt{flex:1;font-size:15px}
+  li .del{background:#fdecec;color:var(--danger);padding:7px 11px}
+  .foot{display:flex;justify-content:space-between;align-items:center;padding:14px 24px 22px;color:var(--muted);font-size:13px}
+  .empty{padding:6px 24px 14px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <h1>本地待办清单 Todo List <span style="font-size:12px;color:var(--muted)">· 前端微需求复刻演示</span></h1>
+    <div class="req"><b>客户需求：</b>① 输入任务，回车或点按钮添加；② 自动统计待办条数；③ 每条可单独删除；④ 一键清空列表。纯前端、离线可用、无需后端。</div>
+  </div>
+  <div class="add">
+    <input id="task" placeholder="输入新任务，回车快速添加…" />
+    <button class="primary" id="addBtn">添加任务</button>
+  </div>
+  <ul id="list"></ul>
+  <div class="empty" id="empty">暂无任务，先添加一条试试。</div>
+  <div class="foot">
+    <span id="count">待办 0 项</span>
+    <button class="ghost" id="clearBtn">清空全部</button>
+  </div>
+</div>
+<script>
+const input = document.getElementById('task');
+const list = document.getElementById('list');
+const count = document.getElementById('count');
+const empty = document.getElementById('empty');
+
+function refresh(){
+  const items = list.querySelectorAll('li');
+  count.textContent = '待办 ' + items.length + ' 项';
+  empty.style.display = items.length ? 'none' : 'block';
+}
+function addTask(){
+  const text = input.value.trim();
+  if(!text) return;
+  const li = document.createElement('li');
+  const span = document.createElement('span');
+  span.className = 'txt';
+  span.textContent = text;
+  const del = document.createElement('button');
+  del.className = 'del';
+  del.textContent = '删除';
+  del.onclick = () => { li.remove(); refresh(); };
+  li.append(span, del);
+  list.append(li);
+  input.value = '';
+  input.focus();
+  refresh();
+}
+document.getElementById('addBtn').onclick = addTask;
+input.addEventListener('keydown', e => { if(e.key === 'Enter') addTask(); });
+document.getElementById('clearBtn').onclick = () => { list.innerHTML = ''; refresh(); };
+refresh();
+</script>
+</body>
+</html>

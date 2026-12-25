@@ -1,0 +1,4 @@
+pipeline/recordings/
+pipeline/narration/*.wav
+pipeline/checkframes/
+# 保留：cues mp3、timeline.json、subs、脚本、index.html、final-en.mp4

@@ -1,0 +1,57 @@
+[Script Info]
+Title: bilingual
+ScriptType: v4.00+
+PlayResX: 2560
+PlayResY: 1440
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Zh,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,60,60,56,1
+Style: En,Microsoft YaHei,18,&H00D8D8E0,&H000000FF,&H00202020,&H64000000,0,1,0,0,100,100,0,0,1,1.0,0,2,60,60,104,1
+Style: EnOnly,Arial,28,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,60,60,48,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:19.08,En,,0,0,0,,This five-minute offline dashboard bundles common frontend micro-requirements in one single file; an autopilot walks through ten modules: todo, counter, notes, calculator, quiz, bars, settings, export and summary.
+Dialogue: 0,0:00:00.00,0:00:19.08,Zh,,0,0,0,,这套五分钟演示面板把常见前端微需求集中在一个离线单文件里，全程自动演示、无需人工操作；接下来依次展示待办清单、计数器、便签、计算器、测验、图表、设置、导出与总结十个模块。
+Dialogue: 0,0:00:19.68,0:00:32.14,En,,0,0,0,,The top bar shows a progress indicator and current stage; the sidebar lists ten modules; each stage auto-advances after thirty seconds, enabling batch production without manual clicks.
+Dialogue: 0,0:00:19.68,0:00:32.14,Zh,,0,0,0,,画面顶部是进度条和当前阶段名，左侧是十个模块导航；每个阶段停留三十秒后自动切换，录制时无需点击，适合批量产出样片。
+Dialogue: 0,0:00:32.74,0:00:49.40,En,,0,0,0,,The todo module adds items on Enter and keeps a live count; the demo adds several items, removes the last one, and supports one-click clear, ideal for small list-form gigs.
+Dialogue: 0,0:00:32.74,0:00:49.40,Zh,,0,0,0,,第一个模块待办清单：输入任务按回车即可添加，右侧实时统计条数；自动演示会连续加入多条任务，再逐条删除最后一项，最后可一键清空，适合承接小型表单和列表类需求。
+Dialogue: 0,0:00:50.00,0:01:01.54,En,,0,0,0,,Delete handlers splice the array index and re-render from a single source of truth; a real build can add local storage persistence across refreshes.
+Dialogue: 0,0:00:50.00,0:01:01.54,Zh,,0,0,0,,删除按钮直接操作数组索引再重渲染，状态始终是单一数据源；正式项目里可以再接本地存储，刷新后任务不丢失。
+Dialogue: 0,0:01:02.14,0:01:17.96,En,,0,0,0,,The counter module demonstrates increment, decrement and reset handlers with centralized state and instant UI refresh; this pattern appears in likes, stock and step counters in freelance listings.
+Dialogue: 0,0:01:02.14,0:01:17.96,Zh,,0,0,0,,第二个计数器模块演示加减与重置三个事件处理函数，数值通过状态对象集中管理，界面随数据即时刷新；这类控件常出现在点赞、库存、步数统计等外包需求里。
+Dialogue: 0,0:01:18.56,0:01:27.99,En,,0,0,0,,The buttons clamp the value above zero before state update and DOM refresh, preventing negatives and UI flicker.
+Dialogue: 0,0:01:18.56,0:01:27.99,Zh,,0,0,0,,增减按钮先把新数值限制在零以上，再写入状态对象并更新界面，避免出现负数和界面闪烁。
+Dialogue: 0,0:01:28.59,0:01:42.56,En,,0,0,0,,The notes module supports multi-line input and a saved list with index numbers; it demonstrates the frontend structure for text persistence and can be swapped to local storage or an API later.
+Dialogue: 0,0:01:28.59,0:01:42.56,Zh,,0,0,0,,第三个便签笔记模块支持多行文本输入和保存列表，每条笔记带序号，便于演示文本持久化的前端结构；后续可直接替换为本地存储或云端接口。
+Dialogue: 0,0:01:43.16,0:01:54.44,En,,0,0,0,,The notes area reads the textarea and falls back to preset samples so the list keeps growing; saving updates only the list and count badge.
+Dialogue: 0,0:01:43.16,0:01:54.44,Zh,,0,0,0,,便签区先读取输入框内容，为空时自动取预置示例，保证演示过程列表持续增长；保存动作只更新列表与计数徽标。
+Dialogue: 0,0:01:55.04,0:02:11.24,En,,0,0,0,,The calculator supports four arithmetic operations with a safe operator mapping instead of arbitrary evaluation, and keeps a problem history; it suits small tools requiring safe input handling.
+Dialogue: 0,0:01:55.04,0:02:11.24,Zh,,0,0,0,,第四个简易计算器覆盖加减乘除四则运算，解析表达式后返回结果并累计做题记录；代码只做安全的运算符映射，不使用任意求值，适合演示对输入安全有要求的小工具。
+Dialogue: 0,0:02:11.84,0:02:24.42,En,,0,0,0,,Expressions are parsed by regex into two numbers and an operator; results keep two decimals and the history counts problems without executing external code.
+Dialogue: 0,0:02:11.84,0:02:24.42,Zh,,0,0,0,,表达式用正则拆出两个数字和一个运算符，加减乘除分别映射到函数返回，结果保留两位小数，历史记录只计数不执行外部代码。
+Dialogue: 0,0:02:25.02,0:02:39.44,En,,0,0,0,,The quiz presents questions one by one, scores correct answers automatically, and shows the total after three items; it can be extended to training quizzes and script-assessment gigs.
+Dialogue: 0,0:02:25.02,0:02:39.44,Zh,,0,0,0,,第五个知识小测验逐题展示选项，选中正确答案后自动判分并累计得分，三题结束给出总分；可扩展为培训答题、客服话术考核等常见外包场景。
+Dialogue: 0,0:02:40.04,0:02:52.33,En,,0,0,0,,Correct options turn green, wrong answers incur no penalty, and the panel stops on the total; swapping the scorer for an API call needs only a small change.
+Dialogue: 0,0:02:40.04,0:02:52.33,Zh,,0,0,0,,点击选项后正确项高亮绿色，答错不扣分，三题答完面板自动停在总分位置；接入后端时只需把判分函数换成接口返回值。
+Dialogue: 0,0:02:52.93,0:03:06.80,En,,0,0,0,,The bar module simulates six demand-heat values with pure DOM heights, reshuffling numbers and showing totals on refresh; it needs no chart library and suits lightweight dashboard demos.
+Dialogue: 0,0:02:52.93,0:03:06.80,Zh,,0,0,0,,第六个柱状图模块用纯 DOM 高度变化模拟六类需求热度，每次刷新重新分配数值并显示合计；没有图表库依赖，适合轻量数据看板的演示需求。
+Dialogue: 0,0:03:07.40,0:03:19.30,En,,0,0,0,,Six bars reshuffle between twenty and one hundred percent each tick with labels synced; real data replaces the random values through the same function.
+Dialogue: 0,0:03:07.40,0:03:19.30,Zh,,0,0,0,,六根柱子高度每次在百分之二十到一百之间随机重排，柱顶标签同步更新；如果接入真实接口，把随机数换成请求结果即可。
+Dialogue: 0,0:03:19.90,0:03:36.22,En,,0,0,0,,The settings module demonstrates light-dark theme switching and two toggles with a change log; theming swaps CSS variables on the root element, a frequent small customization request.
+Dialogue: 0,0:03:19.90,0:03:36.22,Zh,,0,0,0,,第七个偏好设置演示深浅主题切换和通知、自动保存两个开关项，状态变化写入日志文本；主题切换通过根元素属性切换 CSS 变量实现，是前端接单里高频的小改造。
+Dialogue: 0,0:03:36.82,0:03:48.72,En,,0,0,0,,The theme switch toggles the root theme attribute and swaps all color variables; the two toggles flip state styles and log every change.
+Dialogue: 0,0:03:36.82,0:03:48.72,Zh,,0,0,0,,主题开关切换根元素的主题属性，整套颜色变量随之换色；通知与自动保存开关只切换状态样式，日志行记录每次变化。
+Dialogue: 0,0:03:49.32,0:04:03.07,En,,0,0,0,,The export module collects state from previous modules into comma-separated CSV text ready to copy, with row and character counts; this maps to common report-export requests.
+Dialogue: 0,0:03:49.32,0:04:03.07,Zh,,0,0,0,,第八个导出模块把前面各模块的状态汇总成逗号分隔的 CSV 文本，可直接复制；字段清单和字符数实时显示，对应客户常要的数据报表导出功能。
+Dialogue: 0,0:04:03.67,0:04:16.75,En,,0,0,0,,Export rows cover todo count, counter, notes, quiz score and answered count with a header row for spreadsheet import; copy uses the clipboard API when available.
+Dialogue: 0,0:04:03.67,0:04:16.75,Zh,,0,0,0,,导出字段包括待办数、计数、便签数、测验得分和已答题数，每行带表头便于直接用表格软件打开；复制按钮优先调用剪贴板接口。
+Dialogue: 0,0:04:17.35,0:04:38.01,En,,0,0,0,,The summary panel aggregates key metrics and runtime; completion of all ten modules ends the demo. On a real engagement this shell is replaced with the client's actual business UI, and source code is delivered only after the demo wins the contract.
+Dialogue: 0,0:04:17.35,0:04:38.01,Zh,,0,0,0,,最后总结面板汇总待办、计数、便签、测验等关键指标并显示运行时长；十个模块全部跑通即代表演示结束。正式合作时，这套面板会按真实需求替换为客户的业务界面，演示通过后再交付合同约定的源代码。
+Dialogue: 0,0:04:38.61,0:04:52.41,En,,0,0,0,,Closing note: the demo video shows capability and interaction only, without source code; maintainable production code and documentation are delivered after contract and payment.
+Dialogue: 0,0:04:38.61,0:04:52.41,Zh,,0,0,0,,最后提醒边界：演示视频只展示能力与交互效果，不附带源码；客户认可需求方案、签订合同并付款后，再交付可维护的正式代码与说明文档。

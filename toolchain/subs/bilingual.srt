@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:05,950
+这是复刻前端微需求的本地待办清单，纯前端、离线可用。
+This demo shows a local to-do list built from a common frontend micro-requirement.
+
+2
+00:00:06,750 --> 00:00:11,980
+第一步，输入任务按回车添加，底部自动统计条数。
+First, type a task and press Enter; the count updates automatically.
+
+3
+00:00:12,780 --> 00:00:16,430
+继续添加任务，现在共有三条待办。
+Add more tasks; the list now shows three items.
+
+4
+00:00:17,230 --> 00:00:21,910
+第三步，删除中间一条，计数同步变成二项。
+Third, remove one item; the count drops to two.
+
+5
+00:00:22,710 --> 00:00:26,450
+最后一键清空列表，回到待办零项。
+Finally, clear all and return to zero items.

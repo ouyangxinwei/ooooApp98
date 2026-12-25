@@ -1,0 +1,4 @@
+pipeline/segments/
+pipeline/recordings/
+pipeline/narration/*.wav
+pipeline/checkframes/

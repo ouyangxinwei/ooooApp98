@@ -1,0 +1,22 @@
+[Script Info]
+Title: en
+ScriptType: v4.00+
+PlayResX: 1382
+PlayResY: 1244
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Zh,Microsoft YaHei,24,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,40,40,36,1
+Style: En,Microsoft YaHei,15,&H00D8D8E0,&H000000FF,&H00202020,&H64000000,0,1,0,0,100,100,0,0,1,1.0,0,2,40,40,68,1
+Style: EnOnly,Arial,24,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,40,40,32,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.95,EnOnly,,0,0,0,,This demo shows a local to-do list built from a common frontend micro-requirement.
+Dialogue: 0,0:00:06.75,0:00:11.98,EnOnly,,0,0,0,,First, type a task and press Enter; the count updates automatically.
+Dialogue: 0,0:00:12.78,0:00:16.43,EnOnly,,0,0,0,,Add more tasks; the list now shows three items.
+Dialogue: 0,0:00:17.23,0:00:21.91,EnOnly,,0,0,0,,Third, remove one item; the count drops to two.
+Dialogue: 0,0:00:22.71,0:00:26.45,EnOnly,,0,0,0,,Finally, clear all and return to zero items.

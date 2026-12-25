@@ -1,0 +1,61 @@
+{
+  "total": 60.0,
+  "gap": 0.5,
+  "voice": "en-US-AriaNeural",
+  "cues": [
+    {
+      "idx": 1,
+      "seg": "S1",
+      "start": 0.0,
+      "end": 6.17,
+      "dur": 6.17,
+      "en": "Welcome to the third conditional, a C1 structure for imaginary situations in the past.",
+      "zh": "欢迎学习第三条件句：表达过去假想情况的 C1 结构。"
+    },
+    {
+      "idx": 2,
+      "seg": "S2",
+      "start": 6.67,
+      "end": 14.37,
+      "dur": 7.7,
+      "en": "Form: if plus the past perfect; the main clause uses would, could, or might plus have and the past participle.",
+      "zh": "结构：if 加过去完成时；主句用 would、could 或 might 加 have 加过去分词。"
+    },
+    {
+      "idx": 3,
+      "seg": "S3",
+      "start": 14.87,
+      "end": 22.81,
+      "dur": 7.94,
+      "en": "Use it for an unreal past result. The situation did not happen, so the result is only hypothetical.",
+      "zh": "用于与过去事实相反的结果；事情没有发生，结果只是假想。"
+    },
+    {
+      "idx": 4,
+      "seg": "S4",
+      "start": 23.31,
+      "end": 32.19,
+      "dur": 8.88,
+      "en": "Examples: She might have passed if she had revised more. They can't have known. We would have helped if you had asked.",
+      "zh": "例句：多复习也许就通过；他们不可能知道；你开口我们本会帮忙。"
+    },
+    {
+      "idx": 5,
+      "seg": "S5",
+      "start": 32.69,
+      "end": 41.07,
+      "dur": 8.38,
+      "en": "Common mistake: do not say if I would have known. Use if I had known in the if-clause, and would have done in the main clause.",
+      "zh": "常见错误：不说 if I would have known；从句用过去完成时，主句用 would have done。"
+    },
+    {
+      "idx": 6,
+      "seg": "S6",
+      "start": 41.57,
+      "end": 50.11,
+      "dur": 8.54,
+      "en": "Practice: if she had taken the job, she would have moved to Osaka. Notice this form in real podcasts and articles.",
+      "zh": "练习句：她若接受那份工作，就会搬去大阪；在真实语料中留意这个结构。"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[Script Info]
+Title: en
+ScriptType: v4.00+
+PlayResX: 2560
+PlayResY: 1440
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Zh,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,60,60,56,1
+Style: En,Microsoft YaHei,18,&H00D8D8E0,&H000000FF,&H00202020,&H64000000,0,1,0,0,100,100,0,0,1,1.0,0,2,60,60,104,1
+Style: EnOnly,Arial,28,&H00FFFFFF,&H000000FF,&H00202020,&H64000000,0,0,0,0,100,100,0,0,1,1.2,0,2,60,60,48,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:19.08,EnOnly,,0,0,0,,This five-minute offline dashboard bundles common frontend micro-requirements in one single file; an autopilot walks through ten modules: todo, counter, notes, calculator, quiz, bars, settings, export and summary.
+Dialogue: 0,0:00:19.68,0:00:32.14,EnOnly,,0,0,0,,The top bar shows a progress indicator and current stage; the sidebar lists ten modules; each stage auto-advances after thirty seconds, enabling batch production without manual clicks.
+Dialogue: 0,0:00:32.74,0:00:49.40,EnOnly,,0,0,0,,The todo module adds items on Enter and keeps a live count; the demo adds several items, removes the last one, and supports one-click clear, ideal for small list-form gigs.
+Dialogue: 0,0:00:50.00,0:01:01.54,EnOnly,,0,0,0,,Delete handlers splice the array index and re-render from a single source of truth; a real build can add local storage persistence across refreshes.
+Dialogue: 0,0:01:02.14,0:01:17.96,EnOnly,,0,0,0,,The counter module demonstrates increment, decrement and reset handlers with centralized state and instant UI refresh; this pattern appears in likes, stock and step counters in freelance listings.
+Dialogue: 0,0:01:18.56,0:01:27.99,EnOnly,,0,0,0,,The buttons clamp the value above zero before state update and DOM refresh, preventing negatives and UI flicker.
+Dialogue: 0,0:01:28.59,0:01:42.56,EnOnly,,0,0,0,,The notes module supports multi-line input and a saved list with index numbers; it demonstrates the frontend structure for text persistence and can be swapped to local storage or an API later.
+Dialogue: 0,0:01:43.16,0:01:54.44,EnOnly,,0,0,0,,The notes area reads the textarea and falls back to preset samples so the list keeps growing; saving updates only the list and count badge.
+Dialogue: 0,0:01:55.04,0:02:11.24,EnOnly,,0,0,0,,The calculator supports four arithmetic operations with a safe operator mapping instead of arbitrary evaluation, and keeps a problem history; it suits small tools requiring safe input handling.
+Dialogue: 0,0:02:11.84,0:02:24.42,EnOnly,,0,0,0,,Expressions are parsed by regex into two numbers and an operator; results keep two decimals and the history counts problems without executing external code.
+Dialogue: 0,0:02:25.02,0:02:39.44,EnOnly,,0,0,0,,The quiz presents questions one by one, scores correct answers automatically, and shows the total after three items; it can be extended to training quizzes and script-assessment gigs.
+Dialogue: 0,0:02:40.04,0:02:52.33,EnOnly,,0,0,0,,Correct options turn green, wrong answers incur no penalty, and the panel stops on the total; swapping the scorer for an API call needs only a small change.
+Dialogue: 0,0:02:52.93,0:03:06.80,EnOnly,,0,0,0,,The bar module simulates six demand-heat values with pure DOM heights, reshuffling numbers and showing totals on refresh; it needs no chart library and suits lightweight dashboard demos.
+Dialogue: 0,0:03:07.40,0:03:19.30,EnOnly,,0,0,0,,Six bars reshuffle between twenty and one hundred percent each tick with labels synced; real data replaces the random values through the same function.
+Dialogue: 0,0:03:19.90,0:03:36.22,EnOnly,,0,0,0,,The settings module demonstrates light-dark theme switching and two toggles with a change log; theming swaps CSS variables on the root element, a frequent small customization request.
+Dialogue: 0,0:03:36.82,0:03:48.72,EnOnly,,0,0,0,,The theme switch toggles the root theme attribute and swaps all color variables; the two toggles flip state styles and log every change.
+Dialogue: 0,0:03:49.32,0:04:03.07,EnOnly,,0,0,0,,The export module collects state from previous modules into comma-separated CSV text ready to copy, with row and character counts; this maps to common report-export requests.
+Dialogue: 0,0:04:03.67,0:04:16.75,EnOnly,,0,0,0,,Export rows cover todo count, counter, notes, quiz score and answered count with a header row for spreadsheet import; copy uses the clipboard API when available.
+Dialogue: 0,0:04:17.35,0:04:38.01,EnOnly,,0,0,0,,The summary panel aggregates key metrics and runtime; completion of all ten modules ends the demo. On a real engagement this shell is replaced with the client's actual business UI, and source code is delivered only after the demo wins the contract.
+Dialogue: 0,0:04:38.61,0:04:52.41,EnOnly,,0,0,0,,Closing note: the demo video shows capability and interaction only, without source code; maintainable production code and documentation are delivered after contract and payment.

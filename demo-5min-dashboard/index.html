@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Five-Minute Demo Dashboard · 5 分钟演示面板</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#222c42; --text:#e8edf6; --muted:#97a3ba;
+    --accent:#4f8cff; --good:#37c978; --warn:#f5b94a; --danger:#ef6a6a; --border:#2c3852;
+  }
+  html[data-theme="light"]{
+    --bg:#eef1f7; --panel:#ffffff; --panel2:#f2f5fb; --text:#1c2434; --muted:#5b6780;
+    --accent:#2f6fe0; --good:#1ea35c; --warn:#c98a12; --danger:#d24b4b; --border:#d8deea;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Microsoft YaHei",Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);height:100vh;overflow:hidden}
+  .topbar{display:flex;align-items:center;gap:18px;padding:12px 22px;border-bottom:1px solid var(--border);background:var(--panel)}
+  .topbar h1{font-size:17px;margin:0;font-weight:600}
+  .stage-tag{font-size:13px;color:var(--accent);font-weight:600}
+  .clock{margin-left:auto;font-variant-numeric:tabular-nums;color:var(--muted);font-size:14px}
+  .progress{height:6px;background:var(--panel2);border-radius:3px;overflow:hidden}
+  .progress > i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4f8cff,#37c978);transition:width .8s linear}
+  .layout{display:flex;height:calc(100vh - 96px)}
+  aside{width:230px;border-right:1px solid var(--border);padding:14px 10px;background:var(--panel)}
+  aside button{display:block;width:100%;text-align:left;padding:9px 12px;margin:3px 0;border:0;border-radius:8px;background:transparent;color:var(--muted);font-size:13px;cursor:default}
+  aside button.on{background:var(--accent);color:#fff;font-weight:600}
+  main{flex:1;padding:22px 28px;overflow:auto}
+  .panel{display:none}
+  .panel.active{display:block;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-bottom:18px}
+  .card h2{margin:0 0 12px;font-size:18px}
+  .muted{color:var(--muted);font-size:13px}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  button.act{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 16px;font-size:13px;cursor:pointer}
+  button.ghost{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+  input,textarea{background:var(--panel2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px 12px;font-size:13px}
+  ul.todo{list-style:none;padding:0;margin:12px 0 0}
+  ul.todo li{display:flex;justify-content:space-between;align-items:center;padding:9px 12px;background:var(--panel2);border-radius:8px;margin:6px 0;font-size:14px}
+  ul.todo li.done{opacity:.55;text-decoration:line-through}
+  .big{font-size:56px;font-weight:700;font-variant-numeric:tabular-nums}
+  .display{background:#0b101c;color:#8ef0b6;font-family:Consolas,monospace;font-size:22px;padding:14px 18px;border-radius:10px;margin:12px 0;min-height:56px}
+  .bars{display:flex;align-items:flex-end;gap:14px;height:180px;padding:10px 6px;border-bottom:2px solid var(--border)}
+  .bars .b{flex:1;background:linear-gradient(180deg,#4f8cff,#37c978);border-radius:6px 6px 0 0;position:relative;transition:height .8s ease}
+  .bars .b span{position:absolute;top:-22px;left:0;right:0;text-align:center;font-size:12px;color:var(--muted)}
+  .switch{display:inline-flex;align-items:center;gap:10px;margin:10px 18px 10px 0}
+  .sw{width:42px;height:22px;border-radius:12px;background:var(--panel2);border:1px solid var(--border);position:relative;transition:.2s}
+  .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--muted);transition:.2s}
+  .switch.on .sw{background:var(--good)}
+  .switch.on .sw::after{left:22px;background:#fff}
+  pre.csv{background:#0b101c;color:#cfe6ff;font-family:Consolas,monospace;font-size:13px;padding:14px 16px;border-radius:10px;max-height:260px;overflow:auto;white-space:pre-wrap}
+  .checklist li{list-style:none;padding:7px 0;font-size:14px}
+  .checklist li::before{content:"○ ";color:var(--muted)}
+  .checklist li.ok::before{content:"● ";color:var(--good)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+  .chip{background:var(--panel2);border-radius:12px;padding:14px 16px}
+  .chip .k{font-size:12px;color:var(--muted)}
+  .chip .v{font-size:22px;font-weight:700;margin-top:4px}
+  .opt{display:block;width:100%;text-align:left;margin:7px 0;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--panel2);color:var(--text);font-size:14px}
+  .opt.correct{border-color:var(--good);color:var(--good)}
+  .banner{padding:18px;border-radius:12px;background:linear-gradient(90deg,#1d3a6e,#1d5b3f);font-size:18px;font-weight:600;text-align:center}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <h1>Five-Minute Demo Dashboard</h1>
+  <span class="stage-tag" id="stageTag">01 · 开场概览</span>
+  <div class="progress" style="flex:1"><i id="bar"></i></div>
+  <span class="clock" id="clock">00:00 / 05:00</span>
+</div>
+<div class="layout">
+  <aside id="nav"></aside>
+  <main>
+    <section class="panel" data-i="0">
+      <div class="card">
+        <h2>这套面板演示 10 个常见前端小需求</h2>
+        <p class="muted">真实可运行；自动演示模式按 30 秒/阶段推进，总时长 5 分钟。</p>
+        <ul class="checklist" id="checklist"></ul>
+      </div>
+    </section>
+
+    <section class="panel" data-i="1">
+      <div class="card">
+        <h2>① 待办清单 · Todo List</h2>
+        <div class="row">
+          <input id="todoInput" placeholder="输入任务后回车添加" style="width:320px">
+          <button class="act" onclick="App.todo.add()">添加</button>
+          <button class="ghost act" onclick="App.todo.clear()">一键清空</button>
+          <span class="muted" id="todoCount">0 项</span>
+        </div>
+        <ul class="todo" id="todoList"></ul>
+      </div>
+    </section>
+
+    <section class="panel" data-i="2">
+      <div class="card">
+        <h2>② 计数器 · Counter</h2>
+        <div class="big" id="counterVal">0</div>
+        <div class="row" style="margin-top:14px">
+          <button class="act" onclick="App.counter.step(1)">＋ 增加</button>
+          <button class="ghost act" onclick="App.counter.step(-1)">－ 减少</button>
+          <button class="ghost act" onclick="App.counter.reset()">重置</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" data-i="3">
+      <div class="card">
+        <h2>③ 便签笔记 · Notes</h2>
+        <textarea id="noteInput" rows="3" style="width:100%"></textarea>
+        <div class="row" style="margin-top:10px">
+          <button class="act" onclick="App.notes.add()">保存便签</button>
+          <span class="muted" id="noteCount">0 条</span>
+        </div>
+        <ul class="todo" id="noteList"></ul>
+      </div>
+    </section>
+
+    <section class="panel" data-i="4">
+      <div class="card">
+        <h2>④ 简易计算器 · Calculator</h2>
+        <div class="display" id="calcDisp">0</div>
+        <div class="row">
+          <button class="act" onclick="App.calc.next()">自动算下一题</button>
+          <span class="muted" id="calcHistory"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" data-i="5">
+      <div class="card">
+        <h2>⑤ 知识小测验 · Quiz</h2>
+        <div class="muted" id="quizProgress">第 1 / 3 题</div>
+        <h2 id="quizQ" style="margin-top:10px"></h2>
+        <div id="quizOpts"></div>
+        <p class="muted">当前得分：<b id="quizScore" style="color:var(--good)">0</b> 分</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="6">
+      <div class="card">
+        <h2>⑥ 数据柱状图 · Bars</h2>
+        <div class="bars" id="bars"></div>
+        <p class="muted" id="barSum">合计 0</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="7">
+      <div class="card">
+        <h2>⑦ 偏好设置 · Settings</h2>
+        <div class="switch" id="swTheme"><span class="sw"></span>深浅主题切换</div>
+        <div class="switch" id="swNotify"><span class="sw"></span>消息通知</div>
+        <div class="switch" id="swAuto"><span class="sw"></span>自动保存</div>
+        <p class="muted" id="settingsLog">等待操作…</p>
+      </div>
+    </section>
+
+    <section class="panel" data-i="8">
+      <div class="card">
+        <h2>⑧ 数据导出 CSV · Export</h2>
+        <div class="row" style="margin-bottom:12px">
+          <button class="act" onclick="App.export.gen()">生成 CSV</button>
+          <button class="ghost act" onclick="App.export.copy()">复制内容</button>
+          <span class="muted" id="exportStatus"></span>
+        </div>
+        <pre class="csv" id="csvPre">点击「生成 CSV」导出当前面板数据…</pre>
+      </div>
+    </section>
+
+    <section class="panel" data-i="9">
+      <div class="banner" id="summaryBanner">✅ 演示完成 · Demo Complete</div>
+      <div class="grid" id="summaryGrid" style="margin-top:18px"></div>
+    </section>
+  </main>
+</div>
+
+<script>
+const TOTAL = 300, STAGE = 30;
+let sec = 0, cur = -1, localTick = 0;
+let STAGES = [];
+
+/* ---------- shared state ---------- */
+const store = { todos: [], notes: [], counter: 0, score: 0, answered: 0 };
+
+function renderNav(){
+  const nav = document.getElementById("nav");
+  nav.innerHTML = "";
+  STAGES.forEach((s,i)=>{
+    const b = document.createElement("button");
+    b.id = "nav"+i; b.textContent = String(i+1).padStart(2,"0") + " · " + s.name;
+    b.onclick = ()=>switchStage(i);
+    nav.appendChild(b);
+  });
+}
+function switchStage(i){
+  cur = i; localTick = 0;
+  document.querySelectorAll(".panel").forEach((p,k)=>p.classList.toggle("active", k===i));
+  STAGES.forEach((s,k)=>document.getElementById("nav"+k).classList.toggle("on", k===i));
+  document.getElementById("stageTag").textContent = String(i+1).padStart(2,"0") + " · " + STAGES[i].name;
+}
+function fmt(s){const m=Math.floor(s/60), ss=s%60;return String(m).padStart(2,"0")+":"+String(ss).padStart(2,"0")+" / 05:00";}
+
+/* ---------- stage 0 welcome checklist ---------- */
+const s0Welcome = {
+  items:["待办清单 增删清空","计数器 加减重置","便签笔记 保存列表","计算器 四则运算",
+         "小测验 自动判分","柱状图 实时变化","设置项 主题开关","CSV 数据导出","总结面板 状态汇总","自动演示 全程无人值守"],
+  done:0,
+  tick(n){
+    const ul = document.getElementById("checklist");
+    if(!ul.children.length){ this.items.forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.appendChild(li);}); }
+    if(this.done < this.items.length && n % 2 === 0){
+      ul.children[this.done].classList.add("ok"); this.done++;
+    }
+  }
+};
+
+/* ---------- stage 1 todo ---------- */
+const s1Todo = {
+  pool:["整理本周需求清单","回复客户询价邮件","写演示脚本初稿","测试导出功能","补充使用说明","预约交付演示时间","归档旧项目截图"],
+  tick(n){
+    if(n % 2 === 0 && store.todos.length < 8){
+      App.todo.add(this.pool[store.todos.length % this.pool.length]);
+    }else if(n % 5 === 1 && store.todos.length > 3){
+      App.todo.remove(store.todos.length - 1);
+    }
+  }
+};
+const App = {
+  todo:{
+    add(text){
+      const inp = document.getElementById("todoInput");
+      const v = (text !== undefined ? text : inp.value).trim();
+      if(!v) return;
+      store.todos.push(v);
+      inp.value = ""; App.todo.render();
+    },
+    remove(i){ store.todos.splice(i,1); App.todo.render(); },
+    clear(){ store.todos = []; App.todo.render(); },
+    render(){
+      const ul = document.getElementById("todoList"); ul.innerHTML="";
+      store.todos.forEach((t,i)=>{
+        const li=document.createElement("li");
+        li.innerHTML = "<span></span><button class='ghost act' style='padding:4px 10px'>删除</button>";
+        li.firstElementChild.textContent = t;
+        li.lastElementChild.onclick = ()=>App.todo.remove(i);
+        ul.appendChild(li);
+      });
+      document.getElementById("todoCount").textContent = store.todos.length + " 项";
+    }
+  },
+  counter:{
+    step(d){ store.counter = Math.max(0, store.counter + d); document.getElementById("counterVal").textContent = store.counter; },
+    reset(){ store.counter = 0; document.getElementById("counterVal").textContent = "0"; }
+  },
+  notes:{
+    pool:["客户偏好中文解说字幕","样片只演示不交付源码","正式成交后按合同交代码","每段录屏控制在 75 秒内","字幕用 ass 烧录双语","长片音轨自动排班生成"],
+    add(){
+      const ta = document.getElementById("noteInput");
+      const v = (ta.value || this.pool[store.notes.length % this.pool.length]).trim() || this.pool[store.notes.length % this.pool.length];
+      store.notes.push(v); ta.value=""; App.notes.render();
+    },
+    render(){
+      const ul = document.getElementById("noteList"); ul.innerHTML="";
+      store.notes.forEach(t=>{const li=document.createElement("li");li.textContent="📝 "+t;ul.appendChild(li);});
+      document.getElementById("noteCount").textContent = store.notes.length + " 条";
+    }
+  },
+  calc:{
+    exprs:["12 + 8","9 × 7","144 ÷ 12","256 − 88","6 × 15 + 10","1000 ÷ 8 + 25"],
+    k:0,
+    eval(e){
+      const m = e.match(/(-?\d+(?:\.\d+)?)\s*([+\-×÷])\s*(-?\d+(?:\.\d+)?)/);
+      const a=parseFloat(m[1]), op=m[2], b=parseFloat(m[3]);
+      return op==="+"?a+b:op==="−"?a-b:op==="×"?a*b:+(a/b).toFixed(2);
+    },
+    next(){
+      const e = this.exprs[this.k % this.exprs.length]; this.k++;
+      const r = this.eval(e);
+      document.getElementById("calcDisp").textContent = e + " = " + r;
+      document.getElementById("calcHistory").textContent = "已计算 " + this.k + " 题";
+    }
+  },
+  quiz:{
+    qs:[
+      {q:"演示视频的主要用途是？",opts:["作为售前能力展示", "替代合同交付物", "公开全部源码"], c:0},
+      {q:"ass 字幕文件适合做什么？",opts:["纯音频转写", "烧录式双语字幕", "图片压缩"], c:1},
+      {q:"分段录屏的主要好处是？",opts:["失败只丢一段", "文件自动加密", "无需解码器"], c:0}
+    ],
+    k:0,
+    show(){
+      const q = this.qs[this.k];
+      document.getElementById("quizProgress").textContent = "第 " + (this.k+1) + " / " + this.qs.length + " 题";
+      document.getElementById("quizQ").textContent = q.q;
+      const box = document.getElementById("quizOpts"); box.innerHTML="";
+      q.opts.forEach((o,i)=>{
+        const b=document.createElement("button"); b.className="opt"; b.textContent=String.fromCharCode(65+i)+". "+o;
+        b.onclick=()=>App.quiz.answer(i); box.appendChild(b);
+      });
+    },
+    answer(i){
+      const q=this.qs[this.k];
+      document.querySelectorAll("#quizOpts .opt").forEach((b,k)=>{ if(k===q.c) b.classList.add("correct"); });
+      if(i===q.c){ store.score += 10; }
+      document.getElementById("quizScore").textContent = store.score;
+      store.answered++;
+      this.k++;
+      if(this.k < this.qs.length){ setTimeout(()=>App.quiz.show(), 1600); }
+    },
+    tick(n){ if(n===1 || n===7 || n===13){ this.show(); this.answer(0); } }
+  },
+  bars:{
+    data:[40,62,35,80,55,70],
+    render(){
+      const box=document.getElementById("bars"); box.innerHTML="";
+      let sum=0;
+      this.data.forEach(v=>{sum+=v; const b=document.createElement("div"); b.className="b"; b.style.height=v+"%";
+        const s=document.createElement("span"); s.textContent=v; b.appendChild(s); box.appendChild(b);});
+      document.getElementById("barSum").textContent="合计 "+sum+"（六类需求热度）";
+    },
+    tick(){ this.data = this.data.map(()=>Math.floor(20 + Math.random()*80)); this.render(); }
+  },
+  settings:{
+    log(msg){ document.getElementById("settingsLog").textContent = msg; },
+    flip(id, msg){ document.getElementById(id).classList.toggle("on"); this.log(msg + " → " + (document.getElementById(id).classList.contains("on")?"开启":"关闭")); },
+    tick(n){
+      if(n===1) this.flip("swTheme","主题模式");
+      if(n===4) this.flip("swNotify","消息通知");
+      if(n===7) this.flip("swAuto","自动保存");
+      if(n===10) this.flip("swTheme","主题模式");
+    }
+  },
+  export:{
+    gen(){
+      const rows=[["字段","值"],["todo_count",store.todos.length],["counter",store.counter],
+                  ["notes",store.notes.length],["quiz_score",store.score],["answered",store.answered]];
+      const csv = rows.map(r=>r.join(",")).join("\n");
+      document.getElementById("csvPre").textContent = csv;
+      document.getElementById("exportStatus").textContent = "已生成 " + (rows.length-1) + " 行，" + csv.length + " 字符";
+      return csv;
+    },
+    copy(){ const pre=document.getElementById("csvPre"); if(navigator.clipboard){navigator.clipboard.writeText(pre.textContent);}
+      document.getElementById("exportStatus").textContent="已复制到剪贴板（演示环境可能受限，文本已生成）"; }
+  },
+  summary:{
+    tick(){
+      const g=document.getElementById("summaryGrid"); if(g.children.length) return;
+      const items=[["待办任务",store.todos.length],["计数步数",store.counter],["便签条数",store.notes.length],
+                   ["测验得分",store.score],["计算题目",App.calc.k],["运行时长",Math.min(300,sec)+"s"]];
+      items.forEach(([k,v])=>{const d=document.createElement("div");d.className="chip";
+        d.innerHTML='<div class="k">'+k+'</div><div class="v">'+v+'</div>';g.appendChild(d);});
+    }
+  }
+};
+
+/* ---------- theme wiring ---------- */
+document.getElementById("swTheme").onclick=()=>{
+  const on=document.getElementById("swTheme").classList.toggle("on");
+  document.documentElement.dataset.theme = on ? "light" : "dark";
+};
+document.getElementById("swNotify").onclick=()=>document.getElementById("swNotify").classList.toggle("on");
+document.getElementById("swAuto").onclick=()=>document.getElementById("swAuto").classList.toggle("on");
+
+/* ---------- autopilot ---------- */
+STAGES = [
+  {name:"开场概览", tick:(n)=>s0Welcome.tick(n)},
+  {name:"待办清单", tick:(n)=>s1Todo.tick(n)},
+  {name:"计数器", tick:(n)=>{ if(n%2===0) App.counter.step(n%6===0?-1:1); }},
+  {name:"便签笔记", tick:(n)=>{ if(n%3===0) App.notes.add(); }},
+  {name:"计算器", tick:(n)=>{ if(n%3===0) App.calc.next(); }},
+  {name:"知识测验", tick:(n)=>App.quiz.tick(n)},
+  {name:"数据柱状图", tick:(n)=>App.bars.tick(n)},
+  {name:"偏好设置", tick:(n)=>App.settings.tick(n)},
+  {name:"导出 CSV", tick:(n)=>{ if(n===1) App.export.gen(); }},
+  {name:"总结收尾", tick:(n)=>App.summary.tick(n)},
+];
+renderNav(); switchStage(0); App.todo.render(); App.notes.render(); App.calc.next(); App.bars.render();
+setInterval(()=>{
+  sec++;
+  document.getElementById("bar").style.width = (sec/TOTAL*100) + "%";
+  document.getElementById("clock").textContent = fmt(sec);
+  if(sec % STAGE === 0 && sec < TOTAL){ switchStage(Math.min(STAGES.length-1, sec/STAGE)); }
+  if(sec % 2 === 0){ STAGES[cur].tick(localTick); localTick++; }
+},1000);
+</script>
+</body>
+</html>

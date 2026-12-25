@@ -1,0 +1,29 @@
+1
+00:00:00,000 --> 00:00:06,170
+Welcome to the third conditional, a C1 structure for imaginary situations in the past.
+欢迎学习第三条件句：表达过去假想情况的 C1 结构。
+
+2
+00:00:06,670 --> 00:00:14,370
+Form: if plus the past perfect; the main clause uses would, could, or might plus have and the past participle.
+结构：if 加过去完成时；主句用 would、could 或 might 加 have 加过去分词。
+
+3
+00:00:14,870 --> 00:00:22,810
+Use it for an unreal past result. The situation did not happen, so the result is only hypothetical.
+用于与过去事实相反的结果；事情没有发生，结果只是假想。
+
+4
+00:00:23,310 --> 00:00:32,190
+Examples: She might have passed if she had revised more. They can't have known. We would have helped if you had asked.
+例句：多复习也许就通过；他们不可能知道；你开口我们本会帮忙。
+
+5
+00:00:32,690 --> 00:00:41,070
+Common mistake: do not say if I would have known. Use if I had known in the if-clause, and would have done in the main clause.
+常见错误：不说 if I would have known；从句用过去完成时，主句用 would have done。
+
+6
+00:00:41,570 --> 00:00:50,110
+Practice: if she had taken the job, she would have moved to Osaka. Notice this form in real podcasts and articles.
+练习句：她若接受那份工作，就会搬去大阪；在真实语料中留意这个结构。

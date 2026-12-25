@@ -1,0 +1,28 @@
+[Script Info]
+Title: grammar-bilingual
+ScriptType: v4.00+
+PlayResX: 2544
+PlayResY: 1360
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EnBig,Arial,42,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,2.0,0,2,80,80,72,1
+Style: ZhMid,Microsoft YaHei,26,&H00D8E2F4,&H000000FF,&H00202020,&H78000000,0,0,0,0,100,100,0,0,1,1.4,0,2,80,80,128,1
+
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:06.17,EnBig,,0,0,0,,Welcome to the third conditional, a C1 structure for imaginary situations in the past.
+Dialogue: 0,0:00:00.00,0:00:06.17,ZhMid,,0,0,0,,欢迎学习第三条件句：表达过去假想情况的 C1 结构。
+Dialogue: 0,0:00:06.67,0:00:14.37,EnBig,,0,0,0,,Form: if plus the past perfect; the main clause uses would, could, or might plus have and the past participle.
+Dialogue: 0,0:00:06.67,0:00:14.37,ZhMid,,0,0,0,,结构：if 加过去完成时；主句用 would、could 或 might 加 have 加过去分词。
+Dialogue: 0,0:00:14.87,0:00:22.81,EnBig,,0,0,0,,Use it for an unreal past result. The situation did not happen, so the result is only hypothetical.
+Dialogue: 0,0:00:14.87,0:00:22.81,ZhMid,,0,0,0,,用于与过去事实相反的结果；事情没有发生，结果只是假想。
+Dialogue: 0,0:00:23.31,0:00:32.19,EnBig,,0,0,0,,Examples: She might have passed if she had revised more. They can't have known. We would have helped if you had asked.
+Dialogue: 0,0:00:23.31,0:00:32.19,ZhMid,,0,0,0,,例句：多复习也许就通过；他们不可能知道；你开口我们本会帮忙。
+Dialogue: 0,0:00:32.69,0:00:41.07,EnBig,,0,0,0,,Common mistake: do not say if I would have known. Use if I had known in the if-clause, and would have done in the main clause.
+Dialogue: 0,0:00:32.69,0:00:41.07,ZhMid,,0,0,0,,常见错误：不说 if I would have known；从句用过去完成时，主句用 would have done。
+Dialogue: 0,0:00:41.57,0:00:50.11,EnBig,,0,0,0,,Practice: if she had taken the job, she would have moved to Osaka. Notice this form in real podcasts and articles.
+Dialogue: 0,0:00:41.57,0:00:50.11,ZhMid,,0,0,0,,练习句：她若接受那份工作，就会搬去大阪；在真实语料中留意这个结构。

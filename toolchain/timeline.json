@@ -1,0 +1,55 @@
+{
+  "total": 26.45,
+  "gap": 0.8,
+  "voices": {
+    "zh": "zh-CN-XiaoxiaoNeural",
+    "en": "en-US-AriaNeural"
+  },
+  "cues": [
+    {
+      "idx": 1,
+      "seg": "S1",
+      "start": 0.0,
+      "end": 5.95,
+      "dur": 5.95,
+      "zh": "这是复刻前端微需求的本地待办清单，纯前端、离线可用。",
+      "en": "This demo shows a local to-do list built from a common frontend micro-requirement."
+    },
+    {
+      "idx": 2,
+      "seg": "S2",
+      "start": 6.75,
+      "end": 11.98,
+      "dur": 5.23,
+      "zh": "第一步，输入任务按回车添加，底部自动统计条数。",
+      "en": "First, type a task and press Enter; the count updates automatically."
+    },
+    {
+      "idx": 3,
+      "seg": "S3",
+      "start": 12.78,
+      "end": 16.43,
+      "dur": 3.65,
+      "zh": "继续添加任务，现在共有三条待办。",
+      "en": "Add more tasks; the list now shows three items."
+    },
+    {
+      "idx": 4,
+      "seg": "S4",
+      "start": 17.23,
+      "end": 21.91,
+      "dur": 4.68,
+      "zh": "第三步，删除中间一条，计数同步变成二项。",
+      "en": "Third, remove one item; the count drops to two."
+    },
+    {
+      "idx": 5,
+      "seg": "S5",
+      "start": 22.71,
+      "end": 26.45,
+      "dur": 3.74,
+      "zh": "最后一键清空列表，回到待办零项。",
+      "en": "Finally, clear all and return to zero items."
+    }
+  ]
+}

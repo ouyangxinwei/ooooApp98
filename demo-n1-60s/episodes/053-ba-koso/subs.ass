@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.04,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ばこそ
+Dialogue: 0,0:00:02.19,0:00:05.50,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是正因为这个理由，才会这样做。
+Dialogue: 0,0:00:05.90,0:00:08.82,Main,,0,0,0,,{\fnMicrosoft YaHei}动词和い形容词，用ば形加{\fnYu Gothic}こそ。
+Dialogue: 0,0:00:08.97,0:00:12.11,Main,,0,0,0,,{\fnMicrosoft YaHei}名词和な形容词，用{\fnYu Gothic}であればこそ。
+Dialogue: 0,0:00:12.51,0:00:16.35,Main,,0,0,0,,{\fnYu Gothic}君のためを思えばこそ、注意するのだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正因为为你着想，才提醒你的。
+Dialogue: 0,0:00:16.55,0:00:20.36,Main,,0,0,0,,{\fnYu Gothic}健康であればこそ、旅行も楽しめる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正因为身体健康，才能享受旅行。
+Dialogue: 0,0:00:20.81,0:00:23.69,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，不好的理由一般不用它。
+Dialogue: 0,0:00:23.84,0:00:28.85,Main,,0,0,0,,{\fnMicrosoft YaHei}普通地说原因就行：{\fnYu Gothic}怠けたから、失敗したのだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为偷懒，才失败的。
+Dialogue: 0,0:00:29.30,0:00:32.52,Main,,0,0,0,,{\fnYu Gothic}からこそ{\fnMicrosoft YaHei}口语也常用，好坏都可以。
+Dialogue: 0,0:00:32.67,0:00:35.77,Main,,0,0,0,,{\fnYu Gothic}ばこそ{\fnMicrosoft YaHei}较书面，多为积极的理由。
+Dialogue: 0,0:00:36.17,0:00:39.91,Main,,0,0,0,,{\fnYu Gothic}期待していれ……、厳しく指導するのだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正因为抱有期待，才严格指导。
+Dialogue: 0,0:00:40.11,0:00:41.31,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.61,0:00:47.32,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，说明真正的理由，用{\fnYu Gothic}ばこそ

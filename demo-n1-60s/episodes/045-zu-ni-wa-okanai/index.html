@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- 画面模板：build.py 会在此填入内容和时间轴。画面只由 render(t) 决定，便于逐帧采集；直接打开会自动播放（无声）。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>JLPT N1</title>
+<style>
+  :root{--bg:#0e1524;--panel:#1a2540;--text:#eef2fa;--muted:#a9b6d0;--accent:#6fb1ff;--good:#45d497;--bad:#f58080;--gold:#f7cb63;--border:#2f4068}
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:var(--text);
+    font-family:"Microsoft YaHei",sans-serif;background:radial-gradient(1300px 800px at 75% -10%,#20335f,var(--bg))}
+  [lang=ja]{font-family:"Yu Gothic","Meiryo",sans-serif;font-weight:700}
+  header{display:flex;align-items:center;padding:44px 90px 24px;font-size:34px}
+  header .tag{margin-left:32px;color:var(--accent);font-size:28px}
+  #no{margin-left:auto;color:var(--muted);font-size:28px}
+  .progress{height:8px;margin:0 90px;background:#22304f;border-radius:4px;overflow:hidden}
+  #bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--good))}
+  .slide{position:absolute;left:90px;right:90px;top:165px;height:690px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+  h2{margin:0;font-size:52px;color:var(--accent)}
+  rt{font-size:.42em;font-weight:500;color:var(--muted)}
+  b{color:var(--gold)}
+  .zh{font-size:38px;color:var(--muted);margin-top:16px}
+  .hero .ja{font-size:120px;line-height:1.6}
+  .hero .zh{font-size:46px}
+  .chips{display:flex;gap:28px}
+  .chips span{background:var(--panel);border:2px solid var(--border);border-radius:60px;padding:16px 46px;font-size:42px;line-height:1.6}
+  .formula{display:flex;align-items:center;gap:36px;font-size:76px;line-height:1.7}
+  .formula>*{background:var(--panel);border:2px solid var(--border);border-radius:24px;padding:20px 56px}
+  .formula i{background:none;border:0;padding:0;font-style:normal;color:var(--muted)}
+  .card{background:var(--panel);border-left:10px solid var(--accent);border-radius:20px;padding:24px 48px 30px}
+  .card .ja{font-size:58px;line-height:1.75}
+  .wrong{border-color:var(--bad)} .wrong .ja{color:var(--bad)}
+  .right{border-color:var(--good)} .right .ja{color:var(--good)}
+  .list div{font-size:50px;line-height:1.55;padding:10px 0;border-bottom:2px solid var(--border)}
+  .list i{display:inline-block;width:90px;font-style:normal;color:var(--accent)}
+  .options{display:flex;gap:40px}
+  .options div{flex:1;background:var(--panel);border:4px solid var(--border);border-radius:20px;padding:18px 48px;font-size:54px;line-height:1.75}
+  .options .ok{border-color:var(--good);color:var(--good)}
+</style>
+</head>
+<body>
+<header><span lang="ja" id="title"></span><span class="tag" id="tag"></span><span id="no"></span></header>
+<div class="progress"><div id="bar"></div></div>
+<div id="slides"></div>
+<script>
+const DATA = {"title": "〜ないではおかない／〜ずにはおかない", "tag": "JLPT N1 语法", "slides": [{"heading": "一定要……；必然会……", "blocks": [{"type": "hero", "cue": 0, "ja": "〜ずにはおかない", "zh": "两种用法：一定要做到／必然会引起"}, {"type": "chips", "cue": 1, "items": ["两种用法", "书面语", "语气强烈"], "ja": false}], "cues": [{"parts": [{"zh": "N1语法："}, {"ja": "ずにはおかない"}], "start": 0.3, "end": 2.375, "hold": 0.2}, {"parts": [{"zh": "它有两种用法，看主语是人，还是事物。"}], "start": 2.725, "end": 6.227, "hold": 0.2}], "start": 0}, {"heading": "用法一：一定要……", "blocks": [{"type": "formula", "cue": 0, "left": "动词 ない形去掉 ない", "right": "ずにはおかない"}, {"type": "formula", "cue": 1, "left": "动词 ない形", "right": "ではおかない"}], "cues": [{"parts": [{"zh": "用法一，主语是人，表示一定要做到，决心很强。"}], "start": 6.827, "end": 11.197, "hold": 0.2}, {"parts": [{"zh": "也可以用ない形，加"}, {"ja": "ではおかない"}], "start": 11.547, "end": 14.192, "hold": 0.2}], "start": 6.827}, {"heading": "用法一的例句", "blocks": [{"type": "example", "cue": 0, "ja": "{必|かなら}ず{真相|しんそう}を{明|あき}らかにせ**ずにはおかない**。", "zh": "我一定要把真相查清楚。"}, {"type": "example", "cue": 1, "ja": "{今度|こんど}こそ、{彼|かれ}に{謝|あやま}らせ**ないではおかない**。", "zh": "这次一定要让他道歉。"}], "cues": [{"parts": [{"ja": "必ず真相を明らかにせずにはおかない。"}], "tr": "我一定要把真相查清楚。", "start": 14.792, "end": 17.78, "hold": 1.0}, {"parts": [{"ja": "今度こそ、彼に謝らせないではおかない。"}], "tr": "这次一定要让他道歉。", "start": 18.98, "end": 22.104, "hold": 1.0}], "start": 14.792}, {"heading": "用法二：必然会引起……", "blocks": [{"type": "formula", "cue": 0, "left": "让人产生反应的动词", "right": "ずにはおかない"}, {"type": "chips", "cue": 1, "items": ["{感動|かんどう}させる", "{心|こころ}を{打|う}つ", "{招|まね}く"], "ja": true}], "cues": [{"parts": [{"zh": "用法二，主语是事物，表示自然会引起某种反应。"}], "start": 23.554, "end": 27.77, "hold": 0.2}, {"parts": [{"zh": "常见的有："}, {"ja": "感動させる、心を打つ、招く。"}], "start": 28.12, "end": 31.778, "hold": 0.2}], "start": 23.554}, {"heading": "用法二的例句", "blocks": [{"type": "example", "cue": 0, "ja": "この{映画|えいが}は{観客|かんきゃく}を{感動|かんどう}させ**ずにはおかない**。", "zh": "这部电影一定会让观众感动。"}, {"type": "example", "cue": 1, "ja": "その{発言|はつげん}は{誤解|ごかい}を{招|まね}か**ずにはおかない**。", "zh": "那番发言必然会招来误解。"}], "cues": [{"parts": [{"ja": "この映画は観客を感動させずにはおかない。"}], "tr": "这部电影一定会让观众感动。", "start": 32.378, "end": 35.616, "hold": 1.0}, {"parts": [{"ja": "その発言は誤解を招かずにはおかない。"}], "tr": "那番发言必然会招来误解。", "start": 36.816, "end": 39.686, "hold": 1.0}], "start": 32.378}, {"heading": "易错点：让人感动要用使役形", "blocks": [{"type": "wrong", "cue": 0, "ja": "この{曲|きょく}は{人|ひと}を{感動|かんどう}せずにはおかない。"}, {"type": "right", "cue": 1, "ja": "この{曲|きょく}は{人|ひと}を{感動|かんどう}**させ**ずにはおかない。", "zh": "这首曲子一定会打动人。"}], "cues": [{"parts": [{"zh": "注意，是让别人感动，不能直接用"}, {"ja": "感動する。"}], "start": 41.136, "end": 45.018, "hold": 0.2}, {"parts": [{"zh": "要用使役形："}, {"ja": "この曲は人を感動させずにはおかない。"}], "tr": "这首曲子一定会打动人。", "start": 45.368, "end": 49.386, "hold": 1.0}], "start": 41.136}, {"heading": "和 ずにはすまない 的区别", "blocks": [{"type": "pair", "cue": 0, "ja": "{謝|あやま}ら**ずにはすまない**", "zh": "道理上不得不做"}, {"type": "pair", "cue": 1, "ja": "{謝|あやま}らせ**ずにはおかない**", "zh": "主动地一定要做到"}], "cues": [{"parts": [{"ja": "ずにはすまない"}, {"zh": "是道理上不得不做。"}], "start": 50.836, "end": 53.624, "hold": 0.2}, {"parts": [{"ja": "ずにはおかない"}, {"zh": "是主动地，一定要做到。"}], "start": 53.974, "end": 57.171, "hold": 0.2}], "start": 50.836}, {"heading": "小练习", "blocks": [{"type": "example", "cue": 0, "ja": "{彼女|かのじょ}の{歌声|うたごえ}は、{聞|き}く{人|ひと}の{心|こころ}を{打|う}た（　　　）。", "zh": "她的歌声必然会打动听众的心。"}, {"type": "options", "cue": 1, "items": ["A　ずにはおかない", "B　ずにはすまない"], "answer": 0, "answerCue": 2}], "cues": [{"parts": [{"ja": "彼女の歌声は、聞く人の心を打た……。"}], "tr": "她的歌声必然会打动听众的心。", "start": 57.771, "end": 60.787, "hold": 1.0}, {"parts": [{"zh": "该选哪一个？"}], "pause": 2.5, "start": 61.987, "end": 62.991, "hold": 0.2}, {"parts": [{"zh": "答案是A，自然会引起感动，用"}, {"ja": "ずにはおかない"}], "pause": 1.2, "start": 65.491, "end": 69.516, "hold": 0.2}], "start": 57.771}], "total": 70.966};
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+// {漢字|かな} -> 注音；**文字** -> 强调
+const fmt = s => esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const ja = s => `<div class="ja" lang="ja">${fmt(s)}</div>`;
+const zh = s => s ? `<div class="zh">${fmt(s)}</div>` : "";
+const mark = {wrong: "✗ ", right: "✓ "};
+function block(b) {
+  if (b.type === "hero") return `<div class="hero">${ja(b.ja)}${zh(b.zh)}</div>`;
+  if (b.type === "chips") return `<div class="chips"${b.ja ? ' lang="ja"' : ""}>${b.items.map(x => `<span>${fmt(x)}</span>`).join("")}</div>`;
+  if (b.type === "formula") return `<div class="formula"><span>${fmt(b.left)}</span><i>+</i><span lang="ja">${fmt(b.right)}</span></div>`;
+  if (b.type === "list") return `<div class="list" lang="ja">${b.items.map((x, i) => `<div><i>${i + 1}</i>${fmt(x)}</div>`).join("")}</div>`;
+  if (b.type === "options") return `<div class="options" lang="ja">${b.items.map(x => `<div>${fmt(x)}</div>`).join("")}</div>`;
+  if (["example", "pair", "wrong", "right"].includes(b.type)) return `<div class="card ${b.type}">${ja((mark[b.type] || "") + b.ja)}${zh(b.zh)}</div>`;
+  throw new Error("未知的 block 类型: " + b.type);
+}
+const $ = id => document.getElementById(id);
+$("title").innerHTML = fmt(DATA.title); $("tag").textContent = DATA.tag;
+const items = [];
+DATA.slides.forEach(s => {
+  const el = document.createElement("section");
+  el.className = "slide"; el.innerHTML = `<h2>${fmt(s.heading)}</h2>`;
+  s.blocks.forEach(b => {
+    const w = document.createElement("div"); w.innerHTML = block(b); el.append(w);
+    items.push({el: w, at: s.cues[b.cue].start, ok: b.type === "options" ? w.querySelectorAll(".options div")[b.answer] : null,
+                okAt: b.type === "options" ? s.cues[b.answerCue].start : 0});
+  });
+  $("slides").append(el); s.el = el;
+});
+const FADE = 0.4;
+// 返回画面状态签名；签名不变就说明画面不变，采集时可复用上一帧
+function render(t) {
+  let cur = 0;
+  DATA.slides.forEach((s, i) => { if (t >= s.start) cur = i; });
+  DATA.slides.forEach((s, i) => s.el.style.display = i === cur ? "flex" : "none");
+  const p = Math.floor(t) / DATA.total;
+  $("bar").style.width = p * 100 + "%";
+  $("no").textContent = `${cur + 1} / ${DATA.slides.length}`;
+  const sig = [cur, p];
+  items.forEach(x => {
+    const o = Math.min(1, Math.max(0, (t - x.at) / FADE));
+    x.el.style.opacity = o; x.el.style.transform = `translateY(${(1 - o) * 16}px)`;
+    if (x.ok) x.ok.classList.toggle("ok", t >= x.okAt);
+    sig.push(o.toFixed(3), x.ok && t >= x.okAt ? 1 : 0);
+  });
+  return sig.join();
+}
+// 返回放不下的页；内容区为 x 90～1830、y 165～855，下方留给字幕
+function check() {
+  const bad = [];
+  DATA.slides.forEach((s, i) => {
+    render(s.cues[s.cues.length - 1].end);
+    const out = [...s.el.querySelectorAll("*")].some(e => {
+      const r = e.getBoundingClientRect();
+      return r.width && (r.left < 89 || r.right > 1831 || r.top < 164 || r.bottom > 856);
+    });
+    if (out) bad.push(`第 ${i + 1} 页「${s.heading}」`);
+  });
+  return bad;
+}
+render(0);
+if (!location.hash.includes("capture")) {
+  const t0 = performance.now();
+  (function tick() { render(Math.min(DATA.total, (performance.now() - t0) / 1000)); requestAnimationFrame(tick); })();
+}
+</script>
+</body>
+</html>

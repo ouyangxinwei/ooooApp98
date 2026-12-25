@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.34,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}に照らして
+Dialogue: 0,0:00:02.49,0:00:06.27,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是拿一个标准来对照，然后作出判断。
+Dialogue: 0,0:00:06.67,0:00:09.11,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接作为标准的名词。
+Dialogue: 0,0:00:09.26,0:00:13.88,Main,,0,0,0,,{\fnMicrosoft YaHei}常接这些词：{\fnYu Gothic}法律、規則、経験、常識。
+Dialogue: 0,0:00:14.28,0:00:17.79,Main,,0,0,0,,{\fnYu Gothic}法律に照らして、処分を決める。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}依照法律，决定如何处分。
+Dialogue: 0,0:00:17.99,0:00:21.65,Main,,0,0,0,,{\fnYu Gothic}過去の経験に照らして、判断する。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}参照过去的经验来判断。
+Dialogue: 0,0:00:22.10,0:00:25.33,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，只是照着步骤做，不能用它。
+Dialogue: 0,0:00:25.48,0:00:30.90,Main,,0,0,0,,{\fnMicrosoft YaHei}照着做要用{\fnYu Gothic}とおりに：{\fnYu Gothic}説明書のとおりに、家具を作る。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}按照说明书做家具。
+Dialogue: 0,0:00:31.36,0:00:34.84,Main,,0,0,0,,{\fnYu Gothic}に照らして{\fnMicrosoft YaHei}是对照标准，判断对不对。
+Dialogue: 0,0:00:34.99,0:00:38.58,Main,,0,0,0,,{\fnYu Gothic}に即して{\fnMicrosoft YaHei}是紧贴实际，按照它来做。
+Dialogue: 0,0:00:38.98,0:00:42.54,Main,,0,0,0,,{\fnYu Gothic}校則……、彼の行為は許されない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}对照校规，他的行为是不允许的。
+Dialogue: 0,0:00:42.74,0:00:43.94,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.24,0:00:50.71,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，校规是判断的标准，用{\fnYu Gothic}に照らして

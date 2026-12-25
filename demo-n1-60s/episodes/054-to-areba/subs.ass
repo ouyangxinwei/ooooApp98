@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.13,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}とあれば
+Dialogue: 0,0:00:02.28,0:00:06.24,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是既然是这种特别的情况，那就愿意去做。
+Dialogue: 0,0:00:06.64,0:00:09.20,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词或者普通形。
+Dialogue: 0,0:00:09.35,0:00:13.41,Main,,0,0,0,,{\fnMicrosoft YaHei}最常见的说法有：{\fnYu Gothic}のためとあれば、必要とあれば。
+Dialogue: 0,0:00:13.81,0:00:17.22,Main,,0,0,0,,{\fnYu Gothic}子供のためとあれば、何でもする。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只要是为了孩子，我什么都愿意做。
+Dialogue: 0,0:00:17.42,0:00:21.02,Main,,0,0,0,,{\fnYu Gothic}必要とあれば、すぐに伺います。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}如果有需要，我马上就去拜访。
+Dialogue: 0,0:00:21.47,0:00:25.19,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，理所当然的自然规律，不能用它。
+Dialogue: 0,0:00:25.34,0:00:30.34,Main,,0,0,0,,{\fnMicrosoft YaHei}用普通的{\fnYu Gothic}ば{\fnMicrosoft YaHei}就行：{\fnYu Gothic}春になれば、花が咲く。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}到了春天，花就会开。
+Dialogue: 0,0:00:30.78,0:00:34.08,Main,,0,0,0,,{\fnYu Gothic}なら{\fnMicrosoft YaHei}是普通的条件，使用范围很广。
+Dialogue: 0,0:00:34.23,0:00:37.49,Main,,0,0,0,,{\fnYu Gothic}とあれば{\fnMicrosoft YaHei}是因为情况特别，才会这样。
+Dialogue: 0,0:00:37.89,0:00:41.86,Main,,0,0,0,,{\fnYu Gothic}社長の命令……、断るわけにはいかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}既然是社长的命令，就不能拒绝。
+Dialogue: 0,0:00:42.06,0:00:43.26,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.56,0:00:49.57,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，因为是特别的情况，用{\fnYu Gothic}とあれば

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.47,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}何があろうと
+Dialogue: 0,0:00:02.62,0:00:06.76,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是无论发生什么，后面的事都不受影响。
+Dialogue: 0,0:00:07.16,0:00:10.99,Main,,0,0,0,,{\fnMicrosoft YaHei}动词用意向形，后面加{\fnYu Gothic}と{\fnMicrosoft YaHei}或者{\fnYu Gothic}が。
+Dialogue: 0,0:00:11.14,0:00:14.33,Main,,0,0,0,,{\fnMicrosoft YaHei}い形容词去掉{\fnYu Gothic}い{\fnMicrosoft YaHei}，再加{\fnYu Gothic}かろうと。
+Dialogue: 0,0:00:14.73,0:00:18.64,Main,,0,0,0,,{\fnYu Gothic}誰が何と言おうと、私は諦めない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管谁说什么，我都不会放弃。
+Dialogue: 0,0:00:18.84,0:00:22.26,Main,,0,0,0,,{\fnYu Gothic}どんなに高かろうが、必ず買う。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管多贵，我都一定要买。
+Dialogue: 0,0:00:22.71,0:00:26.01,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，用辞书形就变成别的意思了。
+Dialogue: 0,0:00:26.16,0:00:31.55,Main,,0,0,0,,{\fnMicrosoft YaHei}要用意向形：{\fnYu Gothic}親が反対しようと、私は留学する。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管父母怎么反对，我都要留学。
+Dialogue: 0,0:00:32.00,0:00:34.86,Main,,0,0,0,,{\fnYu Gothic}ても{\fnMicrosoft YaHei}是日常说法，语气普通。
+Dialogue: 0,0:00:35.01,0:00:37.91,Main,,0,0,0,,{\fnYu Gothic}ろうと{\fnMicrosoft YaHei}语气更强，也更书面。
+Dialogue: 0,0:00:38.31,0:00:42.27,Main,,0,0,0,,{\fnYu Gothic}私がどこへ行こ……、君には関係ない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管我去哪儿，都和你没关系。
+Dialogue: 0,0:00:42.47,0:00:43.68,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.98,0:00:49.65,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，无论去哪里都一样，用{\fnYu Gothic}うが

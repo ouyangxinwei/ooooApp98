@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.09,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}なしに
+Dialogue: 0,0:00:02.24,0:00:06.80,Main,,0,0,0,,{\fnMicrosoft YaHei}它有两种用法，先看第一种，不做某事就做别的。
+Dialogue: 0,0:00:07.20,0:00:11.04,Main,,0,0,0,,{\fnMicrosoft YaHei}用法一，前面接名词，动词要加{\fnYu Gothic}こと。
+Dialogue: 0,0:00:11.19,0:00:16.00,Main,,0,0,0,,{\fnMicrosoft YaHei}常见的有：{\fnYu Gothic}断りなしに、予告なしに、休むことなしに。
+Dialogue: 0,0:00:16.40,0:00:20.19,Main,,0,0,0,,{\fnYu Gothic}彼は断りなしに、部屋に入ってきた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他没打招呼就进了房间。
+Dialogue: 0,0:00:20.39,0:00:24.53,Main,,0,0,0,,{\fnYu Gothic}彼女は休むことなしに、働き続けた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她没有休息，一直工作。
+Dialogue: 0,0:00:24.98,0:00:28.76,Main,,0,0,0,,{\fnMicrosoft YaHei}用法二，表示没有它就不行，后面接否定。
+Dialogue: 0,0:00:28.92,0:00:32.45,Main,,0,0,0,,{\fnMicrosoft YaHei}后半句是否定的意思，表示不可能实现。
+Dialogue: 0,0:00:32.85,0:00:36.09,Main,,0,0,0,,{\fnYu Gothic}努力なくして、成功はない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没有努力，就没有成功。
+Dialogue: 0,0:00:36.29,0:00:40.52,Main,,0,0,0,,{\fnYu Gothic}皆さんの協力なしには、完成しなかった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没有大家的协助，就无法完成。
+Dialogue: 0,0:00:40.97,0:00:43.96,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，动词不能直接接在前面。
+Dialogue: 0,0:00:44.11,0:00:49.24,Main,,0,0,0,,{\fnMicrosoft YaHei}要加上{\fnYu Gothic}こと：{\fnYu Gothic}話し合うことなくして、解決はない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不沟通，就无法解决。
+Dialogue: 0,0:00:49.69,0:00:52.83,Main,,0,0,0,,{\fnYu Gothic}なしでは{\fnMicrosoft YaHei}比较常用，日常也能说。
+Dialogue: 0,0:00:52.98,0:00:56.05,Main,,0,0,0,,{\fnYu Gothic}なくして{\fnMicrosoft YaHei}是书面语，语气郑重。
+Dialogue: 0,0:00:56.45,0:00:59.23,Main,,0,0,0,,{\fnYu Gothic}水……、人間は生きられない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没有水，人就无法生存。
+Dialogue: 0,0:00:59.43,0:01:00.64,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:02.94,0:01:06.54,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，没有它就不行，用{\fnYu Gothic}なしでは

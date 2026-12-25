@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.27,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}とばかりに
+Dialogue: 0,0:00:02.42,0:00:06.44,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是虽然没说出口，但样子就像在这么说。
+Dialogue: 0,0:00:06.84,0:00:10.07,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接想说的那句话，常用命令形。
+Dialogue: 0,0:00:10.22,0:00:14.19,Main,,0,0,0,,{\fnMicrosoft YaHei}常见的有：{\fnYu Gothic}帰れとばかりに、待っていたとばかりに。
+Dialogue: 0,0:00:14.59,0:00:18.23,Main,,0,0,0,,{\fnYu Gothic}彼は帰れとばかりに、ドアを開けた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他打开门，简直像在说快回去。
+Dialogue: 0,0:00:18.43,0:00:22.30,Main,,0,0,0,,{\fnYu Gothic}待っていたとばかりに、皆が拍手した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}大家鼓起掌来，好像就等着这一刻。
+Dialogue: 0,0:00:22.75,0:00:26.41,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，它描写的是别人的样子，不说自己。
+Dialogue: 0,0:00:26.56,0:00:31.46,Main,,0,0,0,,{\fnMicrosoft YaHei}要用来说别人：{\fnYu Gothic}彼は帰れとばかりに、私を見た。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他看着我，好像在说你回去吧。
+Dialogue: 0,0:00:31.92,0:00:34.24,Main,,0,0,0,,{\fnYu Gothic}と言って{\fnMicrosoft YaHei}是真的说出口了。
+Dialogue: 0,0:00:34.39,0:00:37.81,Main,,0,0,0,,{\fnYu Gothic}とばかりに{\fnMicrosoft YaHei}没说出口，只是态度像这样。
+Dialogue: 0,0:00:38.21,0:00:41.37,Main,,0,0,0,,{\fnYu Gothic}黙れ……、彼は私をにらんだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他瞪了我一眼，好像在说闭嘴。
+Dialogue: 0,0:00:41.57,0:00:42.77,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.07,0:00:49.23,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，态度像在说闭嘴，用{\fnYu Gothic}とばかりに

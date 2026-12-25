@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.58,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ずにはおかない
+Dialogue: 0,0:00:02.72,0:00:06.43,Main,,0,0,0,,{\fnMicrosoft YaHei}它有两种用法，看主语是人，还是事物。
+Dialogue: 0,0:00:06.83,0:00:11.40,Main,,0,0,0,,{\fnMicrosoft YaHei}用法一，主语是人，表示一定要做到，决心很强。
+Dialogue: 0,0:00:11.55,0:00:14.39,Main,,0,0,0,,{\fnMicrosoft YaHei}也可以用ない形，加{\fnYu Gothic}ではおかない
+Dialogue: 0,0:00:14.79,0:00:18.78,Main,,0,0,0,,{\fnYu Gothic}必ず真相を明らかにせずにはおかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我一定要把真相查清楚。
+Dialogue: 0,0:00:18.98,0:00:23.10,Main,,0,0,0,,{\fnYu Gothic}今度こそ、彼に謝らせないではおかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这次一定要让他道歉。
+Dialogue: 0,0:00:23.55,0:00:27.97,Main,,0,0,0,,{\fnMicrosoft YaHei}用法二，主语是事物，表示自然会引起某种反应。
+Dialogue: 0,0:00:28.12,0:00:31.98,Main,,0,0,0,,{\fnMicrosoft YaHei}常见的有：{\fnYu Gothic}感動させる、心を打つ、招く。
+Dialogue: 0,0:00:32.38,0:00:36.62,Main,,0,0,0,,{\fnYu Gothic}この映画は観客を感動させずにはおかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这部电影一定会让观众感动。
+Dialogue: 0,0:00:36.82,0:00:40.69,Main,,0,0,0,,{\fnYu Gothic}その発言は誤解を招かずにはおかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那番发言必然会招来误解。
+Dialogue: 0,0:00:41.14,0:00:45.22,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，是让别人感动，不能直接用{\fnYu Gothic}感動する。
+Dialogue: 0,0:00:45.37,0:00:50.39,Main,,0,0,0,,{\fnMicrosoft YaHei}要用使役形：{\fnYu Gothic}この曲は人を感動させずにはおかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这首曲子一定会打动人。
+Dialogue: 0,0:00:50.84,0:00:53.82,Main,,0,0,0,,{\fnYu Gothic}ずにはすまない{\fnMicrosoft YaHei}是道理上不得不做。
+Dialogue: 0,0:00:53.97,0:00:57.37,Main,,0,0,0,,{\fnYu Gothic}ずにはおかない{\fnMicrosoft YaHei}是主动地，一定要做到。
+Dialogue: 0,0:00:57.77,0:01:01.79,Main,,0,0,0,,{\fnYu Gothic}彼女の歌声は、聞く人の心を打た……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她的歌声必然会打动听众的心。
+Dialogue: 0,0:01:01.99,0:01:03.19,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:05.49,0:01:09.72,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，自然会引起感动，用{\fnYu Gothic}ずにはおかない

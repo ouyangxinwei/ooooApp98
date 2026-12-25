@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.57,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ならいざしらず
+Dialogue: 0,0:00:02.72,0:00:06.72,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是前者还可以理解，后者就说不过去了。
+Dialogue: 0,0:00:07.12,0:00:08.72,Main,,0,0,0,,{\fnMicrosoft YaHei}前面多接名词。
+Dialogue: 0,0:00:08.87,0:00:11.77,Main,,0,0,0,,{\fnMicrosoft YaHei}也可以接句子，中间常加{\fnYu Gothic}の。
+Dialogue: 0,0:00:12.17,0:00:16.92,Main,,0,0,0,,{\fnYu Gothic}新人ならいざしらず、部長がこんなミスをするとは。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}新人也就算了，部长竟然犯这种错。
+Dialogue: 0,0:00:17.12,0:00:21.23,Main,,0,0,0,,{\fnYu Gothic}昔ならいざしらず、今は誰も信じない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}以前还说得过去，现在没人会信。
+Dialogue: 0,0:00:21.68,0:00:25.24,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，休息日拥挤很正常，顺序反了。
+Dialogue: 0,0:00:25.39,0:00:31.16,Main,,0,0,0,,{\fnMicrosoft YaHei}可以理解的放前面：{\fnYu Gothic}休日ならいざしらず、平日も混んでいる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}休息日也就算了，平时也很挤。
+Dialogue: 0,0:00:31.61,0:00:35.58,Main,,0,0,0,,{\fnYu Gothic}ならいざしらず{\fnMicrosoft YaHei}是前者可以理解，后者不行。
+Dialogue: 0,0:00:35.72,0:00:39.29,Main,,0,0,0,,{\fnYu Gothic}はおろか{\fnMicrosoft YaHei}是前者不用说，连后者也一样。
+Dialogue: 0,0:00:39.69,0:00:43.19,Main,,0,0,0,,{\fnYu Gothic}素人……、プロが負けるとは驚きだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}外行也就算了，职业选手竟然输了，真让人吃惊。
+Dialogue: 0,0:00:43.39,0:00:44.59,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.89,0:00:51.37,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，外行输了可以理解，用{\fnYu Gothic}ならいざしらず

@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.17,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}をもって
+Dialogue: 0,0:00:02.33,0:00:05.42,Main,,0,0,0,,{\fnMicrosoft YaHei}它有两种用法，都是比较正式的说法。
+Dialogue: 0,0:00:05.82,0:00:08.78,Main,,0,0,0,,{\fnMicrosoft YaHei}用法一，表示用什么手段或方法。
+Dialogue: 0,0:00:08.93,0:00:13.33,Main,,0,0,0,,{\fnMicrosoft YaHei}常接这些词：{\fnYu Gothic}書面、実力、自信、誠意。
+Dialogue: 0,0:00:13.73,0:00:17.05,Main,,0,0,0,,{\fnYu Gothic}結果は書面をもってお知らせします。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}结果将以书面形式通知。
+Dialogue: 0,0:00:17.25,0:00:21.78,Main,,0,0,0,,{\fnYu Gothic}彼の実力をもってすれば、合格は確実だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}凭他的实力，肯定能考上。
+Dialogue: 0,0:00:22.23,0:00:26.44,Main,,0,0,0,,{\fnMicrosoft YaHei}用法二，表示到这个时间为止，或者从此开始。
+Dialogue: 0,0:00:26.59,0:00:30.48,Main,,0,0,0,,{\fnMicrosoft YaHei}常接这些词：{\fnYu Gothic}本日、以上、三月末。
+Dialogue: 0,0:00:30.88,0:00:34.10,Main,,0,0,0,,{\fnYu Gothic}本日をもって閉店いたします。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}本店营业到今天为止。
+Dialogue: 0,0:00:34.30,0:00:37.80,Main,,0,0,0,,{\fnYu Gothic}これをもちまして、会議を終わります。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}会议到此结束。（更礼貌的说法）
+Dialogue: 0,0:00:38.25,0:00:41.90,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，日常的交通工具和用具，不用它。
+Dialogue: 0,0:00:42.05,0:00:46.99,Main,,0,0,0,,{\fnMicrosoft YaHei}日常会话用{\fnYu Gothic}で：{\fnYu Gothic}毎朝、バスで学校へ行く。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}每天早上坐公交车去学校。
+Dialogue: 0,0:00:47.44,0:00:50.44,Main,,0,0,0,,{\fnYu Gothic}をもって{\fnMicrosoft YaHei}是正式宣布时间的界限。
+Dialogue: 0,0:00:50.59,0:00:54.16,Main,,0,0,0,,{\fnYu Gothic}を限りに{\fnMicrosoft YaHei}是以此为最后，今后不再做。
+Dialogue: 0,0:00:54.56,0:00:57.83,Main,,0,0,0,,{\fnYu Gothic}以上……、式を終了いたします。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}仪式到此结束。
+Dialogue: 0,0:00:58.03,0:00:59.24,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:01.54,0:01:05.41,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，正式宣布结束，用{\fnYu Gothic}をもって

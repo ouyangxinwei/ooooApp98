@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.11,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}かぎりだ
+Dialogue: 0,0:00:02.26,0:00:06.65,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是感到非常怎么样，说的是自己此刻的心情。
+Dialogue: 0,0:00:07.05,0:00:10.21,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接形容词，な形容词要加{\fnYu Gothic}な。
+Dialogue: 0,0:00:10.36,0:00:15.74,Main,,0,0,0,,{\fnMicrosoft YaHei}多接表示感情的词：{\fnYu Gothic}うれしい、寂しい、心強い、残念な。
+Dialogue: 0,0:00:16.14,0:00:19.60,Main,,0,0,0,,{\fnYu Gothic}皆さんに会えて、うれしいかぎりだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}能见到大家，我高兴极了。
+Dialogue: 0,0:00:19.80,0:00:23.73,Main,,0,0,0,,{\fnYu Gothic}親友が帰国して、寂しいかぎりだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}好友回国了，我感到无比寂寞。
+Dialogue: 0,0:00:24.18,0:00:28.30,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，它说的是自己的心情，不能直接说别人。
+Dialogue: 0,0:00:28.45,0:00:34.16,Main,,0,0,0,,{\fnMicrosoft YaHei}说别人要用{\fnYu Gothic}そうだ：{\fnYu Gothic}彼は合格して、とてもうれしそうだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他考上了，看起来非常高兴。
+Dialogue: 0,0:00:34.62,0:00:37.04,Main,,0,0,0,,{\fnYu Gothic}かぎりだ{\fnMicrosoft YaHei}是感到非常怎么样。
+Dialogue: 0,0:00:37.19,0:00:39.58,Main,,0,0,0,,{\fnYu Gothic}に限る{\fnMicrosoft YaHei}是某个东西最好。
+Dialogue: 0,0:00:39.98,0:00:43.85,Main,,0,0,0,,{\fnYu Gothic}君が手伝ってくれるとは、心強い……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}有你帮忙，我心里踏实极了。
+Dialogue: 0,0:00:44.05,0:00:45.25,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.55,0:00:51.64,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，说自己此刻的感受，用{\fnYu Gothic}かぎりだ

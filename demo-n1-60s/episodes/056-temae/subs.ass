@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.00,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}手前
+Dialogue: 0,0:00:02.15,0:00:05.90,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是考虑到面子或者立场，只能这样做。
+Dialogue: 0,0:00:06.30,0:00:08.56,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词，多用た形。
+Dialogue: 0,0:00:08.71,0:00:12.15,Main,,0,0,0,,{\fnMicrosoft YaHei}接名词时加{\fnYu Gothic}の{\fnMicrosoft YaHei}，表示在这个人面前。
+Dialogue: 0,0:00:12.55,0:00:16.64,Main,,0,0,0,,{\fnYu Gothic}約束した手前、行かないわけにはいかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}既然答应了，就不能不去。
+Dialogue: 0,0:00:16.84,0:00:20.74,Main,,0,0,0,,{\fnYu Gothic}子供たちの手前、泣くわけにはいかない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}当着孩子们的面，我不能哭。
+Dialogue: 0,0:00:21.19,0:00:25.13,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，和面子、立场无关的原因，不能用。
+Dialogue: 0,0:00:25.28,0:00:30.66,Main,,0,0,0,,{\fnMicrosoft YaHei}普通的原因用{\fnYu Gothic}ので：{\fnYu Gothic}雨が降ったので、試合は中止だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为下雨了，比赛取消。
+Dialogue: 0,0:00:31.11,0:00:34.32,Main,,0,0,0,,{\fnYu Gothic}手前{\fnMicrosoft YaHei}是不做的话，面子上过不去。
+Dialogue: 0,0:00:34.47,0:00:37.53,Main,,0,0,0,,{\fnYu Gothic}以上{\fnMicrosoft YaHei}是出于责任，理应这样做。
+Dialogue: 0,0:00:37.93,0:00:41.44,Main,,0,0,0,,{\fnYu Gothic}自分から誘った……、先に帰れない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}既然是我约的人，就不好意思先走。
+Dialogue: 0,0:00:41.64,0:00:42.85,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.14,0:00:48.85,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，碍于自己的立场，用{\fnYu Gothic}手前

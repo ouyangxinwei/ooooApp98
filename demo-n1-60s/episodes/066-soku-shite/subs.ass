@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.40,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}に即して
+Dialogue: 0,0:00:02.55,0:00:06.01,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是紧贴实际情况，按照它来做。
+Dialogue: 0,0:00:06.41,0:00:10.26,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，修饰名词时用{\fnYu Gothic}に即した。
+Dialogue: 0,0:00:10.41,0:00:14.89,Main,,0,0,0,,{\fnMicrosoft YaHei}常接这些词：{\fnYu Gothic}現実、事実、実情、法律。
+Dialogue: 0,0:00:15.29,0:00:19.31,Main,,0,0,0,,{\fnYu Gothic}現実に即して、計画を立て直す。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}按照实际情况，重新制定计划。
+Dialogue: 0,0:00:19.51,0:00:22.88,Main,,0,0,0,,{\fnYu Gothic}事実に即した報道が必要だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}需要符合事实的报道。
+Dialogue: 0,0:00:23.33,0:00:26.78,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，说沿着河或者路时，不能用它。
+Dialogue: 0,0:00:26.93,0:00:31.92,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}に沿って：{\fnYu Gothic}川に沿って、道が続いている。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}道路沿着河一直延伸。
+Dialogue: 0,0:00:32.37,0:00:35.18,Main,,0,0,0,,{\fnYu Gothic}に即して{\fnMicrosoft YaHei}是紧贴实际情况。
+Dialogue: 0,0:00:35.33,0:00:38.34,Main,,0,0,0,,{\fnYu Gothic}に沿って{\fnMicrosoft YaHei}是顺着方针或者期望。
+Dialogue: 0,0:00:38.74,0:00:42.14,Main,,0,0,0,,{\fnYu Gothic}会社の実情……、規則を改める。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}按照公司的实际情况，修改规定。
+Dialogue: 0,0:00:42.34,0:00:43.54,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.84,0:00:49.85,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，紧贴实际情况，用{\fnYu Gothic}に即して

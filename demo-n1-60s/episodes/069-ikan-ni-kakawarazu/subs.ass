@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.80,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}いかんにかかわらず
+Dialogue: 0,0:00:02.95,0:00:06.67,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是不管情况如何，结果都不受影响。
+Dialogue: 0,0:00:07.07,0:00:08.97,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词加{\fnYu Gothic}の。
+Dialogue: 0,0:00:09.12,0:00:12.27,Main,,0,0,0,,{\fnMicrosoft YaHei}也可以说{\fnYu Gothic}いかんによらず{\fnMicrosoft YaHei}，意思一样。
+Dialogue: 0,0:00:12.68,0:00:16.96,Main,,0,0,0,,{\fnYu Gothic}理由のいかんにかかわらず、返金はできません。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管什么理由，都不能退款。
+Dialogue: 0,0:00:17.16,0:00:20.90,Main,,0,0,0,,{\fnYu Gothic}国籍のいかんによらず、応募できます。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不论国籍，都可以报名。
+Dialogue: 0,0:00:21.34,0:00:25.08,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，结果不受影响，后面不能说会变。
+Dialogue: 0,0:00:25.23,0:00:30.52,Main,,0,0,0,,{\fnMicrosoft YaHei}要说不会变：{\fnYu Gothic}結果のいかんにかかわらず、予定は変わらない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不管结果如何，计划都不变。
+Dialogue: 0,0:00:30.97,0:00:34.02,Main,,0,0,0,,{\fnYu Gothic}いかんにかかわらず{\fnMicrosoft YaHei}是什么理由都一样。
+Dialogue: 0,0:00:34.17,0:00:36.81,Main,,0,0,0,,{\fnYu Gothic}いかんでは{\fnMicrosoft YaHei}是要看是什么理由。
+Dialogue: 0,0:00:37.21,0:00:40.41,Main,,0,0,0,,{\fnYu Gothic}年齢の……、誰でも参加できます。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不论年龄，谁都可以参加。
+Dialogue: 0,0:00:40.61,0:00:41.81,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.11,0:00:49.71,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，谁都可以，不受年龄影响，用{\fnYu Gothic}いかんにかかわらず

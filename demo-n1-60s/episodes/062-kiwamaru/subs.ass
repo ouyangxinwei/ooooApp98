@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.34,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}極まりない
+Dialogue: 0,0:00:02.49,0:00:06.73,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是程度达到了极点，两种说法意思相同。
+Dialogue: 0,0:00:07.13,0:00:09.74,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接な形容词，不加{\fnYu Gothic}な。
+Dialogue: 0,0:00:09.89,0:00:14.48,Main,,0,0,0,,{\fnMicrosoft YaHei}多接不好的词：{\fnYu Gothic}失礼、危険、不愉快、非常識。
+Dialogue: 0,0:00:14.88,0:00:18.18,Main,,0,0,0,,{\fnYu Gothic}彼の態度は失礼極まりない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他的态度无礼至极。
+Dialogue: 0,0:00:18.38,0:00:21.39,Main,,0,0,0,,{\fnYu Gothic}それは危険極まる行為だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那是极其危险的行为。
+Dialogue: 0,0:00:21.84,0:00:25.16,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，い形容词不能直接接在前面。
+Dialogue: 0,0:00:25.31,0:00:30.71,Main,,0,0,0,,{\fnMicrosoft YaHei}中间要加{\fnYu Gothic}こと：{\fnYu Gothic}隣の音は、うるさいこと極まりない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}隔壁的声音吵得不得了。
+Dialogue: 0,0:00:31.16,0:00:34.40,Main,,0,0,0,,{\fnYu Gothic}極まりない{\fnMicrosoft YaHei}接な形容词，多为坏事。
+Dialogue: 0,0:00:34.55,0:00:37.62,Main,,0,0,0,,{\fnYu Gothic}の極み{\fnMicrosoft YaHei}接名词，好坏都可以。
+Dialogue: 0,0:00:38.02,0:00:41.33,Main,,0,0,0,,{\fnYu Gothic}深夜に電話とは、非常識……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}深更半夜打电话，真是太没常识了。
+Dialogue: 0,0:00:41.53,0:00:42.74,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.04,0:00:49.44,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，前面是な形容词词干，用{\fnYu Gothic}極まりない

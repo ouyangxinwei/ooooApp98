@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.87,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}とは
+Dialogue: 0,0:00:02.02,0:00:06.26,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是没想到竟然会这样，表示吃惊或者感叹。
+Dialogue: 0,0:00:06.66,0:00:09.82,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接普通形，说出让人意外的事。
+Dialogue: 0,0:00:09.97,0:00:13.98,Main,,0,0,0,,{\fnMicrosoft YaHei}后面常接：{\fnYu Gothic}驚いた、思わなかった、信じられない。
+Dialogue: 0,0:00:14.38,0:00:18.01,Main,,0,0,0,,{\fnYu Gothic}こんな所で会うとは、思わなかった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没想到竟然会在这种地方遇见。
+Dialogue: 0,0:00:18.21,0:00:21.08,Main,,0,0,0,,{\fnYu Gothic}あの彼が優勝するとは。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他竟然得了冠军。（后半句省略）
+Dialogue: 0,0:00:21.53,0:00:24.34,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，句子后面不能只接{\fnYu Gothic}は。
+Dialogue: 0,0:00:24.49,0:00:29.02,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}とは：{\fnYu Gothic}一日で終わるとは、驚いた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}竟然一天就做完了，真让人吃惊。
+Dialogue: 0,0:00:29.47,0:00:31.96,Main,,0,0,0,,{\fnYu Gothic}とは{\fnMicrosoft YaHei}较正式，表示意外。
+Dialogue: 0,0:00:32.11,0:00:35.25,Main,,0,0,0,,{\fnYu Gothic}なんて{\fnMicrosoft YaHei}是口语，还可以表示轻视。
+Dialogue: 0,0:00:35.65,0:00:39.18,Main,,0,0,0,,{\fnYu Gothic}真面目な彼女が遅刻する……、珍しい。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}认真的她竟然会迟到，真少见。
+Dialogue: 0,0:00:39.38,0:00:40.58,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:42.88,0:00:46.46,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，对意外的事感叹，用{\fnYu Gothic}とは

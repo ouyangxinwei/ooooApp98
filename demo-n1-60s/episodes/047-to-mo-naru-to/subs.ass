@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.26,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ともなると
+Dialogue: 0,0:00:02.41,0:00:06.11,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是到了某个程度，情况自然就不一样了。
+Dialogue: 0,0:00:06.51,0:00:08.11,Main,,0,0,0,,{\fnMicrosoft YaHei}前面多接名词。
+Dialogue: 0,0:00:08.26,0:00:14.32,Main,,0,0,0,,{\fnMicrosoft YaHei}常接身份、年龄或时间：{\fnYu Gothic}社長、大学生、週末、年末。
+Dialogue: 0,0:00:14.72,0:00:18.83,Main,,0,0,0,,{\fnYu Gothic}週末ともなると、この店はとても混む。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}一到周末，这家店就非常拥挤。
+Dialogue: 0,0:00:19.03,0:00:22.81,Main,,0,0,0,,{\fnYu Gothic}社長ともなれば、責任も重くなる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}要是当了社长，责任也会变重。
+Dialogue: 0,0:00:23.26,0:00:27.19,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，程度低、什么都不会的情况，不能用。
+Dialogue: 0,0:00:27.34,0:00:33.05,Main,,0,0,0,,{\fnMicrosoft YaHei}要接较高的程度：{\fnYu Gothic}高校生ともなると、難しい本も読める。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}成了高中生，难的书也能读了。
+Dialogue: 0,0:00:33.50,0:00:37.00,Main,,0,0,0,,{\fnYu Gothic}ともなると{\fnMicrosoft YaHei}是到了这个身份，自然会这样。
+Dialogue: 0,0:00:37.15,0:00:40.98,Main,,0,0,0,,{\fnYu Gothic}ともあろう{\fnMicrosoft YaHei}是有这个身份，却做了不该做的事。
+Dialogue: 0,0:00:41.38,0:00:45.24,Main,,0,0,0,,{\fnYu Gothic}十二月……、街は急ににぎやかになる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}一到十二月，街上一下子热闹起来。
+Dialogue: 0,0:00:45.44,0:00:46.65,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.95,0:00:53.92,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，到了这个时期，情况自然不同，用{\fnYu Gothic}ともなると

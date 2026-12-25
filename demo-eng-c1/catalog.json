@@ -1,76 +1,255 @@
 {
   "project": "demo-eng-c1",
   "title": "English C1 Grammar — 60s Learning Series",
-  "version": "0.1.0",
-  "status": "topic-catalog-review",
+  "version": "0.2.0",
+  "status": "second-review-complete",
   "language": "en",
   "target_level": "C1",
   "priority_legend": {
-    "S": "Core priority",
-    "A": "Important supplementary topic"
+    "Core": "优先制作",
+    "Supplementary": "核心内容之后制作"
   },
+  "notes": [
+    "Priority labels are project production priorities, not official CEFR labels or corpus frequency rankings.",
+    "C1-032 is an attached editing checkpoint, not an independent mainline video topic."
+  ],
   "groups": [
-    {"id":"01","title":"Tense and Aspect in Advanced Contexts","items":["C1-001","C1-002","C1-003","C1-004"]},
-    {"id":"02","title":"Advanced Modality","items":["C1-005","C1-006","C1-007","C1-008"]},
-    {"id":"03","title":"Advanced Conditionals","items":["C1-009","C1-010","C1-011","C1-012"]},
-    {"id":"04","title":"Inversion and Fronting","items":["C1-013","C1-014","C1-015","C1-016"]},
-    {"id":"05","title":"Cleft Sentences and Emphasis","items":["C1-017","C1-018","C1-019","C1-020"]},
-    {"id":"06","title":"Passive and Reporting Structures","items":["C1-021","C1-022","C1-023","C1-024"]},
-    {"id":"07","title":"Verb Patterns and Complementation","items":["C1-025","C1-026","C1-027","C1-028"]},
-    {"id":"08","title":"Participle and Reduced Clauses","items":["C1-029","C1-030","C1-031","C1-032"]},
-    {"id":"09","title":"Complex Relative and Noun Clauses","items":["C1-033","C1-034","C1-035","C1-036"]},
-    {"id":"10","title":"Concession, Contrast, Reason and Purpose","items":["C1-037","C1-038","C1-039","C1-040"]},
-    {"id":"11","title":"Ellipsis and Substitution","items":["C1-041","C1-042","C1-043","C1-044"]},
-    {"id":"12","title":"Unreal Meaning and the Subjunctive","items":["C1-045","C1-046","C1-047","C1-048"]}
+    {
+      "id": "core-01",
+      "title": "Core: Modality and Conditionals",
+      "items": [
+        "C1-001",
+        "C1-002",
+        "C1-003",
+        "C1-004",
+        "C1-005"
+      ]
+    },
+    {
+      "id": "core-02",
+      "title": "Core: Inversion and Emphasis",
+      "items": [
+        "C1-006",
+        "C1-007",
+        "C1-008",
+        "C1-009"
+      ]
+    },
+    {
+      "id": "core-03",
+      "title": "Core: Passive and Complementation",
+      "items": [
+        "C1-010",
+        "C1-011",
+        "C1-012",
+        "C1-013"
+      ]
+    },
+    {
+      "id": "core-04",
+      "title": "Core: Non-finite and Clause Structures",
+      "items": [
+        "C1-014",
+        "C1-015",
+        "C1-016",
+        "C1-017",
+        "C1-018"
+      ]
+    },
+    {
+      "id": "core-05",
+      "title": "Core: Discourse and Hypothetical Meaning",
+      "items": [
+        "C1-019",
+        "C1-020",
+        "C1-021",
+        "C1-022"
+      ]
+    },
+    {
+      "id": "supp-01",
+      "title": "Supplementary: Tense and Aspect",
+      "items": [
+        "C1-023",
+        "C1-024",
+        "C1-025"
+      ]
+    },
+    {
+      "id": "supp-02",
+      "title": "Supplementary: Additional Structures",
+      "items": [
+        "C1-026",
+        "C1-027",
+        "C1-028",
+        "C1-029",
+        "C1-030",
+        "C1-031",
+        "C1-032"
+      ]
+    }
   ],
   "topics": [
-    {"id":"C1-001","title":"Narrative Tenses and Shifts in Perspective","priority":"S"},
-    {"id":"C1-002","title":"Past Perfect Simple vs Continuous","priority":"S"},
-    {"id":"C1-003","title":"Present Perfect Simple vs Continuous","priority":"S"},
-    {"id":"C1-004","title":"Future Perfect and Future Continuous","priority":"A"},
-    {"id":"C1-005","title":"Modal Verbs for Deduction and Probability","priority":"S"},
-    {"id":"C1-006","title":"Past Modals: Deduction, Regret and Criticism","priority":"S"},
-    {"id":"C1-007","title":"Needn't Have Done vs Didn't Need to","priority":"S"},
-    {"id":"C1-008","title":"Modal Meaning in Nuanced and Diplomatic Language","priority":"A"},
-    {"id":"C1-009","title":"Mixed Conditionals","priority":"S"},
-    {"id":"C1-010","title":"Inverted Conditionals: Had / Were / Should","priority":"S"},
-    {"id":"C1-011","title":"Alternatives to If","priority":"A"},
-    {"id":"C1-012","title":"But for / If it Hadn't Been for","priority":"A"},
-    {"id":"C1-013","title":"Negative and Restrictive Adverbial Inversion","priority":"S"},
-    {"id":"C1-014","title":"Not Only ... but Also: Inversion Patterns","priority":"S"},
-    {"id":"C1-015","title":"No Sooner ... Than / Hardly ... When","priority":"A"},
-    {"id":"C1-016","title":"Only After / Only When / Not Until","priority":"S"},
-    {"id":"C1-017","title":"It-Cleft Sentences","priority":"S"},
-    {"id":"C1-018","title":"Wh-Cleft and Pseudo-Cleft Sentences","priority":"S"},
-    {"id":"C1-019","title":"All / The Thing / The Person ... Structures","priority":"A"},
-    {"id":"C1-020","title":"Emphatic Do and Auxiliary Emphasis","priority":"A"},
-    {"id":"C1-021","title":"Reporting Passive: It Is Said That ...","priority":"S"},
-    {"id":"C1-022","title":"Reporting Passive: He Is Said to ...","priority":"S"},
-    {"id":"C1-023","title":"Causative Have and Get","priority":"S"},
-    {"id":"C1-024","title":"Complex Passive Forms and Passive Reporting Verbs","priority":"A"},
-    {"id":"C1-025","title":"Verbs Followed by Gerunds or Infinitives: Meaning Contrast","priority":"S"},
-    {"id":"C1-026","title":"Advanced Verb Patterns and Complementation","priority":"S"},
-    {"id":"C1-027","title":"Reporting Verbs and Their Complement Patterns","priority":"S"},
-    {"id":"C1-028","title":"Perfect Gerunds and Perfect Infinitives","priority":"A"},
-    {"id":"C1-029","title":"Present and Past Participle Clauses","priority":"S"},
-    {"id":"C1-030","title":"Perfect Participle Clauses","priority":"A"},
-    {"id":"C1-031","title":"Reduced Relative Clauses","priority":"S"},
-    {"id":"C1-032","title":"Avoiding Dangling and Misrelated Participles","priority":"A"},
-    {"id":"C1-033","title":"Preposition + Relative Pronoun","priority":"A"},
-    {"id":"C1-034","title":"Non-Defining Relative Clauses and Advanced Punctuation","priority":"S"},
-    {"id":"C1-035","title":"Nominal Relative Clauses: What / Whatever / Whoever","priority":"S"},
-    {"id":"C1-036","title":"Complex Noun Clauses and Embedded Questions","priority":"S"},
-    {"id":"C1-037","title":"Advanced Concession: Although / Much as / While","priority":"S"},
-    {"id":"C1-038","title":"Concession with Whatever / No Matter","priority":"S"},
-    {"id":"C1-039","title":"Reason and Result Clauses: Since / Given That / So ... That","priority":"A"},
-    {"id":"C1-040","title":"Purpose Clauses and Formal Alternatives","priority":"A"},
-    {"id":"C1-041","title":"Ellipsis in Coordinated and Comparative Structures","priority":"S"},
-    {"id":"C1-042","title":"So / Not as Clause Substitutes","priority":"A"},
-    {"id":"C1-043","title":"Do So / Do It / Do That","priority":"A"},
-    {"id":"C1-044","title":"Ellipsis and Substitution in Conversation and Writing","priority":"S"},
-    {"id":"C1-045","title":"Unreal Past: Present and Future Meaning","priority":"S"},
-    {"id":"C1-046","title":"Wish / If Only: Time and Meaning Contrasts","priority":"S"},
-    {"id":"C1-047","title":"Mandative Subjunctive","priority":"A"},
-    {"id":"C1-048","title":"Should in Mandative and Putative Clauses","priority":"A"}
+    {
+      "id": "C1-001",
+      "title": "Past Modals: Deduction, Criticism and Unrealised Possibilities",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-002",
+      "title": "Nuanced Modality: Stance, Certainty and Diplomatic Language",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-003",
+      "title": "Mixed Conditionals and Cross-Time Reference",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-004",
+      "title": "Inverted Conditionals in Formal English",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-005",
+      "title": "Conditional Alternatives and Formal Counterfactual Expressions",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-006",
+      "title": "Negative and Restrictive Inversion",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-007",
+      "title": "It-Cleft Sentences and Focus",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-008",
+      "title": "Wh-Cleft and Pseudo-Cleft Constructions",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-009",
+      "title": "Emphatic Auxiliaries and Contrastive Emphasis",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-010",
+      "title": "Reporting Structures and Reporting Passives",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-011",
+      "title": "Gerund/Infinitive Contrasts That Change Meaning",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-012",
+      "title": "Complex Complementation and Verb Patterns",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-013",
+      "title": "Reporting Verbs and Complement Patterns",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-014",
+      "title": "Participle Clauses: Meaning, Voice and Logical Subjects",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-015",
+      "title": "Reduced Relative Clauses",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-016",
+      "title": "Advanced Relative Clauses: Prepositions, Restriction and Punctuation",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-017",
+      "title": "Nominal Relative Clauses",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-018",
+      "title": "Embedded Questions and Complex Clause Word Order",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-019",
+      "title": "Concession and Contrast in Complex Clauses",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-020",
+      "title": "Discourse Ellipsis and Substitution",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-021",
+      "title": "Unreal Past and Hypothetical Meaning",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-022",
+      "title": "Mandative Subjunctive and Should Alternatives",
+      "priority": "Core"
+    },
+    {
+      "id": "C1-023",
+      "title": "Narrative Tenses and Shifts in Perspective",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-024",
+      "title": "Perfect Aspect: Result, Duration and Viewpoint",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-025",
+      "title": "Future Time Perspectives: Continuous and Perfect Forms",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-026",
+      "title": "Modal Verbs for Deduction and Probability",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-027",
+      "title": "No Sooner / Hardly / Scarcely Temporal Inversion",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-028",
+      "title": "Causative Have and Get in Nuanced Use",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-029",
+      "title": "Perfect Gerunds and Perfect Infinitives",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-030",
+      "title": "Reason and Result Clauses in Formal Argument",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-031",
+      "title": "Purpose Clauses and Formal Alternatives",
+      "priority": "Supplementary"
+    },
+    {
+      "id": "C1-032",
+      "title": "Dangling Participles: Editing and Accuracy Checkpoint",
+      "priority": "Supplementary",
+      "kind": "attached"
+    }
   ]
 }

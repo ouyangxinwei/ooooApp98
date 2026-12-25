@@ -1,0 +1,24 @@
+{
+  "title": "Nuanced Modality",
+  "meaning": "把话说得有分寸",
+  "hero": ["prove → **suggest**", "证据有多强，话就说多重", "nuanced modality"],
+  "chips": "suggest|may|be likely to|could",
+  "say": "证据不够，话却说得太满？换个词就行。",
+  "slides": [
+    ["对事：断定还是推测？",
+      ["p", "The data **prove** that it works.", "断定：需要充分的证据", "[prove]是断定，需要充分的证据。"],
+      ["p", "The data **suggest** that it **may** work.", "推测：只说有这种可能", "[suggest]加[may]，只说有这种可能。"]],
+    ["更多谨慎的说法",
+      {"show": "example", "ja": "Costs **are likely to** rise.", "zh": "成本很可能会上升。", "say": "很可能会：[]"},
+      {"show": "example", "ja": "The figures **appear to be** incomplete.", "zh": "这些数字似乎不完整。", "say": "看起来似乎：[]"}],
+    ["对人：命令还是建议？",
+      ["p", "We **must** change the plan.", "语气强，可能像在下命令", "对人说话，[must]语气强，可能像在下命令。"],
+      {"show": "pair", "ja": "We **could** try another plan.", "zh": "我们可以试试别的方案。", "say": "用[could]，就像在提建议：[]"}],
+    ["易错点：别叠太多",
+      ["w", "It **might possibly perhaps** help.", "注意，叠太多，反而说不清结论。"],
+      ["r", "It **might** help.", "这也许有帮助。", "一个就够了：[]"]]
+  ],
+  "quiz": ["It's only a small study. It （） a link.", "这只是一项小型研究，它提示两者可能有关联。", "suggests", "proves", "A", "研究很小，证据还不够，用[suggests]"],
+  "ending": ["记住这一点",
+    ["c", "对事：看证据|对人：看关系和场合", "对事看证据，对人看关系和场合。"]]
+}

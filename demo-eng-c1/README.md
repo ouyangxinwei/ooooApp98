@@ -30,7 +30,7 @@
 
 ## 生成短片
 
-目前只做了一条试看：`episodes/001-past-modals/`。文案写法和 [N1 的 content.json](../demo-n1-60s/README.md#contentjson-写法) 相同，区别如下：
+目前做了两条试看：`001-past-modals` 和 `002-nuanced-modality`（在 `episodes/` 下）。文案写法和 [N1 的 content.json](../demo-n1-60s/README.md#contentjson-写法) 相同，区别如下：
 
 - 写日语的位置改写英语，不用注音；`[...]` 里用英语音色，画面上的 `（）` 空格自动变成下划线。
 - 可以加 `ending`：`[页标题, 行……]`，放在小练习后面，作为最后的一句总结。

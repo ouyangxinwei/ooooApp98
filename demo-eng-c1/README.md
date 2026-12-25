@@ -28,6 +28,21 @@
 - [来源与事实声明规范](./production/source-and-claims-policy.md)
 - [本轮内容卡审校记录](./production/editorial-review-batch-01.md)
 
+## 生成短片
+
+目前只做了一条试看：`episodes/001-past-modals/`。文案写法和 [N1 的 content.json](../demo-n1-60s/README.md#contentjson-写法) 相同，区别如下：
+
+- 写日语的位置改写英语，不用注音；`[...]` 里用英语音色，画面上的 `（）` 空格自动变成下划线。
+- 可以加 `ending`：`[页标题, 行……]`，放在小练习后面，作为最后的一句总结。
+- 目录名是 `三位序号-英文短名`，序号对应内容卡编号。
+
+```powershell
+python demo-eng-c1/build.py --check            # 只检查文案和排版
+python demo-eng-c1/build.py 001-past-modals    # 生成一条
+```
+
+成片只留在本地。共用代码在 `common/lesson.py`；多条拼成一个视频的功能还没做。
+
 ## 单条内容卡标准
 
 1. Learning objective：具体学习结果。

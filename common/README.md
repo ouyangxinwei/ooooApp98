@@ -3,6 +3,7 @@
 | 文件 | 内容 |
 |---|---|
 | `video.py` | 配音（按文案缓存）、音频处理、轻音乐、无头浏览器、逐帧录制和合成 |
+| `lesson.py` `lesson_content.py` `lesson.html` | 语法短片（日语 N1、英语 C1 共用）：文案检查、时间轴、字幕、录制。改 `lesson.html` 会让所有语法重做 |
 | `app_demo.py` `app_stage.html` | 慢慢计划功能演示的录制模板，见下文 |
 | `usage.py` | 从会话日志统计时间和 token |
 | `COSTS.md` | 所有视频的开销记录 |

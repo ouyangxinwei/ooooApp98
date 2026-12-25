@@ -1,0 +1,31 @@
+{
+  "title": "Past Modals",
+  "meaning": "情态动词 + have done：判断和评价过去",
+  "hero": ["modal + **have done**", "换一个情态动词，意思完全不同", "past modals"],
+  "chips": "must|might|should|could",
+  "say": "同样是谈过去，换一个情态动词，意思就完全不同。",
+  "slides": [
+    ["结构",
+      ["f", "情态动词", "have + 过去分词", "结构都一样：情态动词，加[have]，加过去分词。"]],
+    ["推断：过去发生了什么？",
+      {"say": "先看推断。有证据、很有把握，用[must have]。"},
+      ["e", "The ground is wet. It **must have rained**.", "地面是湿的，一定下过雨。"],
+      {"say": "只是有可能，不确定，用[might have]。"},
+      ["e", "She's late. She **might have missed** the bus.", "她迟到了，可能是没赶上公交车。"]],
+    ["评价：过去本来该怎样？",
+      {"say": "再看评价。本该做却没做，常带批评，用[should have]。"},
+      ["e", "You **should have told** me sooner.", "你本该早点告诉我。"],
+      {"say": "有机会却没有实现，用[could have]。"},
+      ["e", "We **could have won**, but we gave up.", "我们本来能赢，却放弃了。"]],
+    ["注意：could have 有两种意思",
+      ["p", "We **could have** won, but we gave up.", "错过的机会：其实没赢", "[could have]可以指错过的机会，"],
+      ["p", "He **could have** left already.", "推断：他可能已经走了", "也可以表示推断，要看上下文。"]],
+    ["易错点：否定的推断",
+      ["w", "He **mustn't have** been at home.", "想说当时一定不在家，一般不用[mustn't have]。"],
+      ["r", "He **can't have** been at home.", "他当时一定不在家。", "要用[can't have]：[]"],
+      {"say": "美式英语里，也可以说[must not have]。"}]
+  ],
+  "quiz": ["My bike is gone. I （） locked it.", "我的自行车不见了，我本该锁好它的。", "must have", "should have", "B", "本该锁却没锁，表示遗憾，用[should have]"],
+  "ending": ["记住这一点",
+    ["c", "推断：must / might / could|评价：should / could", "先问自己：是在推断过去，还是在评价过去？"]]
+}

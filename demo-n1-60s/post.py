@@ -7,7 +7,8 @@ post.py —— 把一个视频里的文字整理成适合发社交媒体的 md�
 import json, re, sys
 from pathlib import Path
 
-from content import plain, read
+import build  # 让 common 里的脚本可以导入
+from lesson_content import plain, read
 
 BASE = Path(__file__).resolve().parent
 NUMS = "①②③④⑤⑥⑦⑧⑨⑩"

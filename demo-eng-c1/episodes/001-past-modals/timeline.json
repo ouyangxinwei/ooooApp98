@@ -1,0 +1,106 @@
+{
+  "key": "795456ed7f00",
+  "total": 81.163,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.305,
+      "text": "C1语法：past modals"
+    },
+    {
+      "start": 2.655,
+      "end": 6.918,
+      "text": "同样是谈过去，换一个情态动词，意思就完全不同。"
+    },
+    {
+      "start": 7.518,
+      "end": 12.139,
+      "text": "结构都一样：情态动词，加have，加过去分词。"
+    },
+    {
+      "start": 12.739,
+      "end": 17.341,
+      "text": "先看推断。有证据、很有把握，用must have。"
+    },
+    {
+      "start": 17.691,
+      "end": 20.766,
+      "text": "The ground is wet. It must have rained."
+    },
+    {
+      "start": 21.966,
+      "end": 25.169,
+      "text": "只是有可能，不确定，用might have。"
+    },
+    {
+      "start": 25.519,
+      "end": 28.668,
+      "text": "She's late. She might have missed the bus."
+    },
+    {
+      "start": 30.118,
+      "end": 35.242,
+      "text": "再看评价。本该做却没做，常带批评，用should have。"
+    },
+    {
+      "start": 35.592,
+      "end": 36.964,
+      "text": "You should have told me sooner."
+    },
+    {
+      "start": 38.164,
+      "end": 40.983,
+      "text": "有机会却没有实现，用could have。"
+    },
+    {
+      "start": 41.333,
+      "end": 43.275,
+      "text": "We could have won, but we gave up."
+    },
+    {
+      "start": 44.725,
+      "end": 46.986,
+      "text": "could have可以指错过的机会，"
+    },
+    {
+      "start": 47.336,
+      "end": 50.0,
+      "text": "也可以表示推断，要看上下文。"
+    },
+    {
+      "start": 50.6,
+      "end": 54.493,
+      "text": "想说当时一定不在家，一般不用mustn't have。"
+    },
+    {
+      "start": 54.843,
+      "end": 57.709,
+      "text": "要用can't have：He can't have been at home."
+    },
+    {
+      "start": 58.909,
+      "end": 62.118,
+      "text": "美式英语里，也可以说must not have。"
+    },
+    {
+      "start": 62.718,
+      "end": 65.694,
+      "text": "My bike is gone. I ... locked it."
+    },
+    {
+      "start": 66.894,
+      "end": 67.897,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 70.397,
+      "end": 75.135,
+      "text": "答案是B，本该锁却没锁，表示遗憾，用should have"
+    },
+    {
+      "start": 76.585,
+      "end": 80.563,
+      "text": "先问自己：是在推断过去，还是在评价过去？"
+    }
+  ]
+}

@@ -110,6 +110,6 @@ python demo-n1-60s/build.py --force    # 全部重新生成
 
 内容有问题时不会生成：格式错误、画面上的日语汉字漏注音、字幕过长、画面放不下、标题和 `catalog.json` 不一致。单条不在 40～120 秒之间、整个视频超过 6 分钟只提醒。检查不了日语是否正确、配音是否自然。
 
-配音按文案缓存在 `narration/`，改哪句就只重新生成哪句（需联网）。停顿时间在 `build.py` 顶部，音色和字体在 `common/video.py`。
+配音按文案缓存在 `narration/`，改哪句就只重新生成哪句（需联网）。停顿时间在 `common/lesson.py` 顶部，音色和字体在 `common/video.py`。
 
-只有文案、`template.html`、音色字体或停顿设置变了才会重新生成。如果改的是 `build.py` 里会影响成片的代码（字幕样式、编码参数等），把其中的 `VERSION` 加 1。
+只有文案、`common/lesson.html`、音色字体或停顿设置变了才会重新生成。如果改的是 `common/lesson.py` 里会影响成片的代码（字幕样式、编码参数等），把其中的 `VERSION` 加 1。

@@ -1,0 +1,32 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.51,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}past modals
+Dialogue: 0,0:00:02.66,0:00:07.12,Main,,0,0,0,,{\fnMicrosoft YaHei}同样是谈过去，换一个情态动词，意思就完全不同。
+Dialogue: 0,0:00:07.52,0:00:12.34,Main,,0,0,0,,{\fnMicrosoft YaHei}结构都一样：情态动词，加{\fnSegoe UI}have{\fnMicrosoft YaHei}，加过去分词。
+Dialogue: 0,0:00:12.74,0:00:17.54,Main,,0,0,0,,{\fnMicrosoft YaHei}先看推断。有证据、很有把握，用{\fnSegoe UI}must have。
+Dialogue: 0,0:00:17.69,0:00:21.77,Main,,0,0,0,,{\fnSegoe UI}The ground is wet. It must have rained.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}地面是湿的，一定下过雨。
+Dialogue: 0,0:00:21.97,0:00:25.37,Main,,0,0,0,,{\fnMicrosoft YaHei}只是有可能，不确定，用{\fnSegoe UI}might have。
+Dialogue: 0,0:00:25.52,0:00:29.67,Main,,0,0,0,,{\fnSegoe UI}She's late. She might have missed the bus.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她迟到了，可能是没赶上公交车。
+Dialogue: 0,0:00:30.12,0:00:35.44,Main,,0,0,0,,{\fnMicrosoft YaHei}再看评价。本该做却没做，常带批评，用{\fnSegoe UI}should have。
+Dialogue: 0,0:00:35.59,0:00:37.96,Main,,0,0,0,,{\fnSegoe UI}You should have told me sooner.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你本该早点告诉我。
+Dialogue: 0,0:00:38.16,0:00:41.18,Main,,0,0,0,,{\fnMicrosoft YaHei}有机会却没有实现，用{\fnSegoe UI}could have。
+Dialogue: 0,0:00:41.33,0:00:44.28,Main,,0,0,0,,{\fnSegoe UI}We could have won, but we gave up.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们本来能赢，却放弃了。
+Dialogue: 0,0:00:44.72,0:00:47.19,Main,,0,0,0,,{\fnSegoe UI}could have{\fnMicrosoft YaHei}可以指错过的机会，
+Dialogue: 0,0:00:47.34,0:00:50.20,Main,,0,0,0,,{\fnMicrosoft YaHei}也可以表示推断，要看上下文。
+Dialogue: 0,0:00:50.60,0:00:54.69,Main,,0,0,0,,{\fnMicrosoft YaHei}想说当时一定不在家，一般不用{\fnSegoe UI}mustn't have。
+Dialogue: 0,0:00:54.84,0:00:58.71,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}can't have：{\fnSegoe UI}He can't have been at home.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他当时一定不在家。
+Dialogue: 0,0:00:58.91,0:01:02.32,Main,,0,0,0,,{\fnMicrosoft YaHei}美式英语里，也可以说{\fnSegoe UI}must not have。
+Dialogue: 0,0:01:02.72,0:01:06.69,Main,,0,0,0,,{\fnSegoe UI}My bike is gone. I ... locked it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我的自行车不见了，我本该锁好它的。
+Dialogue: 0,0:01:06.89,0:01:08.10,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:10.40,0:01:15.34,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，本该锁却没锁，表示遗憾，用{\fnSegoe UI}should have
+Dialogue: 0,0:01:16.58,0:01:20.76,Main,,0,0,0,,{\fnMicrosoft YaHei}先问自己：是在推断过去，还是在评价过去？

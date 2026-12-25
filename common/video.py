@@ -14,8 +14,8 @@ import numpy as np
 import websocket
 
 FF = imageio_ffmpeg.get_ffmpeg_exe()
-VOICES = {"zh": "zh-CN-XiaoxiaoNeural", "ja": "ja-JP-NanamiNeural"}
-FONTS = {"zh": "Microsoft YaHei", "ja": "Yu Gothic"}
+VOICES = {"zh": "zh-CN-XiaoxiaoNeural", "ja": "ja-JP-NanamiNeural", "en": "en-US-AriaNeural"}
+FONTS = {"zh": "Microsoft YaHei", "ja": "Yu Gothic", "en": "Segoe UI"}
 RATE = 48000
 FPS = 30
 CHROME = [
@@ -26,7 +26,7 @@ CHROME = [
 
 
 def lang_of(part):
-    return "ja" if "ja" in part else "zh"
+    return next((k for k in VOICES if k != "zh" and k in part), "zh")
 
 
 def voice_file(ep, part):

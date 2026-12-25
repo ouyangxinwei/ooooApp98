@@ -11,7 +11,8 @@ import argparse, json, re, subprocess, sys, wave
 
 import numpy as np
 
-import build as b
+import build  # 填入 N1 的设置
+import lesson as b
 import post
 
 MAX_TOTAL = 360  # 整个视频的期望上限（秒），超出只提醒

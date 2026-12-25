@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.19,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}はおろか
+Dialogue: 0,0:00:02.34,0:00:05.66,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是前者不用说，连后者都不行。
+Dialogue: 0,0:00:06.06,0:00:07.46,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词。
+Dialogue: 0,0:00:07.61,0:00:10.82,Main,,0,0,0,,{\fnMicrosoft YaHei}后面常和{\fnYu Gothic}も、すら、さえ{\fnMicrosoft YaHei}搭配。
+Dialogue: 0,0:00:11.22,0:00:14.27,Main,,0,0,0,,{\fnYu Gothic}彼は漢字はおろか、ひらがなも読めない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他别说汉字，连平假名都不会读。
+Dialogue: 0,0:00:14.42,0:00:18.44,Main,,0,0,0,,{\fnYu Gothic}忙しくて、旅行はおろか、休む時間すらない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}忙得别说旅行，连休息的时间都没有。
+Dialogue: 0,0:00:18.84,0:00:22.25,Main,,0,0,0,,{\fnMicrosoft YaHei}注意顺序，更难满足的要放在前面。
+Dialogue: 0,0:00:22.40,0:00:27.26,Main,,0,0,0,,{\fnMicrosoft YaHei}先说大的，再说小的：{\fnYu Gothic}一万円はおろか、百円もない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}别说一万日元，连一百日元都没有。
+Dialogue: 0,0:00:27.66,0:00:31.27,Main,,0,0,0,,{\fnYu Gothic}はもちろん{\fnMicrosoft YaHei}好事坏事都能用，语气平和。
+Dialogue: 0,0:00:31.42,0:00:34.84,Main,,0,0,0,,{\fnYu Gothic}はおろか{\fnMicrosoft YaHei}多用于不好的事，语气更强。
+Dialogue: 0,0:00:35.24,0:00:37.49,Main,,0,0,0,,{\fnYu Gothic}彼は料理……、お湯も沸かせない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他别说做菜，连水都不会烧。
+Dialogue: 0,0:00:37.64,0:00:38.84,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:41.14,0:00:45.75,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，更简单的烧水都不会，用{\fnYu Gothic}はおろか

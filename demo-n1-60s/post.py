@@ -28,6 +28,7 @@ def grammar(no, raw):
             answer = no + plain(o["items"][o["answer"]])[0]
             continue
         if by("formula"):
+            out += [] if head == "接续" else [head]  # 多种用法时，先写是哪一种
             out += ["接续：" + "；".join([f"{plain(l['left'])}＋{plain(l['right'])}" for l in by("formula")] + [with_zh(l) for l in by("pair")])]
         elif by("pair"):
             out += [f"{head}：" + "；".join(f"{text(l['ja'])}＝{l['zh']}" for l in by("pair"))]

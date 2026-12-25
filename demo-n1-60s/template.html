@@ -31,6 +31,8 @@
   .card .ja{font-size:58px;line-height:1.75}
   .wrong{border-color:var(--bad)} .wrong .ja{color:var(--bad)}
   .right{border-color:var(--good)} .right .ja{color:var(--good)}
+  .list div{font-size:50px;line-height:1.55;padding:10px 0;border-bottom:2px solid var(--border)}
+  .list i{display:inline-block;width:90px;font-style:normal;color:var(--accent)}
   .options{display:flex;gap:40px}
   .options div{flex:1;background:var(--panel);border:4px solid var(--border);border-radius:20px;padding:18px 48px;font-size:54px;line-height:1.75}
   .options .ok{border-color:var(--good);color:var(--good)}
@@ -52,6 +54,7 @@ function block(b) {
   if (b.type === "hero") return `<div class="hero">${ja(b.ja)}${zh(b.zh)}</div>`;
   if (b.type === "chips") return `<div class="chips"${b.ja ? ' lang="ja"' : ""}>${b.items.map(x => `<span>${fmt(x)}</span>`).join("")}</div>`;
   if (b.type === "formula") return `<div class="formula"><span>${fmt(b.left)}</span><i>+</i><span lang="ja">${fmt(b.right)}</span></div>`;
+  if (b.type === "list") return `<div class="list" lang="ja">${b.items.map((x, i) => `<div><i>${i + 1}</i>${fmt(x)}</div>`).join("")}</div>`;
   if (b.type === "options") return `<div class="options" lang="ja">${b.items.map(x => `<div>${fmt(x)}</div>`).join("")}</div>`;
   if (["example", "pair", "wrong", "right"].includes(b.type)) return `<div class="card ${b.type}">${ja((mark[b.type] || "") + b.ja)}${zh(b.zh)}</div>`;
   throw new Error("未知的 block 类型: " + b.type);

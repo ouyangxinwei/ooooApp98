@@ -22,7 +22,7 @@ from video import FF, FONTS, FPS, RATE, Page, lang_of, load_audio, stamp, synthe
 
 BASE = Path(__file__).resolve().parent
 NAME = re.compile(r"(\d{3}[a-z]?)-[a-z0-9]+(-[a-z0-9]+)*")  # 命名规约见 README
-TARGET = (45, 75)  # 期望时长范围（秒），超出只提醒
+TARGET = (40, 120)  # 单条语法的期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
 
@@ -144,7 +144,7 @@ def up_to_date(ep):
     return final_path(ep).exists() and done == build_key(ep)
 
 
-def build(ep, content):
+def build(ep, content, target=TARGET):
     began = time.time()
     asyncio.run(synthesize(ep, [p for s in content["slides"] for c in s["cues"] for p in c["parts"]]))
     build_timeline(ep, content)
@@ -155,8 +155,8 @@ def build(ep, content):
     data = {"key": build_key(ep), **json.loads(path.read_text(encoding="utf-8"))}
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"完成：{ep.name}，片长 {content['total']:.1f} 秒，生成用时 {time.time() - began:.0f} 秒")
-    if not TARGET[0] <= content["total"] <= TARGET[1]:
-        print(f"提醒：片长不在 {TARGET[0]}～{TARGET[1]} 秒之间")
+    if not target[0] <= content["total"] <= target[1]:
+        print(f"提醒：片长不在 {target[0]}～{target[1]} 秒之间")
 
 
 def main():

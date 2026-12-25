@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.72,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}もさることながら
+Dialogue: 0,0:00:02.87,0:00:06.65,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是前者自不必说，后者更值得一提。
+Dialogue: 0,0:00:07.05,0:00:10.82,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，先承认它，再强调后面的。
+Dialogue: 0,0:00:10.97,0:00:15.38,Main,,0,0,0,,{\fnMicrosoft YaHei}多接评价的方面，比如：{\fnYu Gothic}味、実力、デザイン。
+Dialogue: 0,0:00:15.78,0:00:19.67,Main,,0,0,0,,{\fnYu Gothic}この店は味もさることながら、接客もすばらしい。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这家店味道自不必说，服务也非常好。
+Dialogue: 0,0:00:19.82,0:00:23.46,Main,,0,0,0,,{\fnYu Gothic}才能もさることながら、努力が彼を支えた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}才能自不必说，更是努力支撑了他。
+Dialogue: 0,0:00:23.86,0:00:27.09,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，它不是“虽然”，不能用来转折。
+Dialogue: 0,0:00:27.24,0:00:32.26,Main,,0,0,0,,{\fnMicrosoft YaHei}前后的评价方向要一致：{\fnYu Gothic}味もさることながら、値段も手頃だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}味道自不必说，价格也很实惠。
+Dialogue: 0,0:00:32.66,0:00:36.30,Main,,0,0,0,,{\fnYu Gothic}はもちろん{\fnMicrosoft YaHei}是前后都包括，没有明显侧重。
+Dialogue: 0,0:00:36.45,0:00:40.22,Main,,0,0,0,,{\fnYu Gothic}もさることながら{\fnMicrosoft YaHei}承认前者，更强调后者。
+Dialogue: 0,0:00:40.62,0:00:43.53,Main,,0,0,0,,{\fnYu Gothic}この車は性能……、デザインも美しい。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这辆车性能自不必说，设计也很美。
+Dialogue: 0,0:00:43.68,0:00:44.88,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.18,0:00:52.42,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，承认性能，更强调设计，用{\fnYu Gothic}もさることながら

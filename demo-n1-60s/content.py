@@ -6,7 +6,7 @@ RUBY = re.compile(r"\{([^|{}]+)\|([^{}!]+)(!?)\}")  # {漢字|かな}；{漢字|
 KANJI = re.compile(r"[\u4e00-\u9fff々]")
 KANA = re.compile(r"[\u3040-\u30ff]")
 FIELDS = {"hero": ["ja"], "example": ["ja"], "pair": ["ja"], "wrong": ["ja"], "right": ["ja"],
-          "formula": ["left", "right"], "chips": ["items"], "options": ["items", "answer"]}
+          "formula": ["left", "right"], "chips": ["items"], "options": ["items", "answer"], "list": ["items"]}
 SUB_MAX, TR_MAX = 32, 43  # 字幕主行、翻译行最多容纳的全角字数
 
 
@@ -55,7 +55,7 @@ def expand_line(line, n, blocks, problems):
         items = line.get("items", [])
         if show == "chips":
             block["ja"] = any(RUBY.search(x) or KANA.search(x) for x in items)
-        for s in ([ja] if ja else []) + (items if show == "options" or block.get("ja") is True else []):
+        for s in ([ja] if ja else []) + (items if show in ("options", "list") or block.get("ja") is True else []):
             bare = "".join(KANJI.findall(RUBY.sub("", s)))
             if bare:
                 problems.append(f"「{bare}」没有注音：{plain(s)}")
@@ -82,7 +82,7 @@ def expand_line(line, n, blocks, problems):
 
 def expand(raw):
     """返回 (展开后的内容, 问题列表)。"""
-    out, problems = {"title": raw["title"], "tag": raw.get("tag", "JLPT N1 语法 · 1 分钟"), "slides": []}, []
+    out, problems = {"title": raw["title"], "tag": raw.get("tag", "JLPT N1 语法"), "slides": []}, []
     for i, s in enumerate(raw["slides"], 1):
         blocks, cues = [], []
         for n, line in enumerate(s["lines"]):

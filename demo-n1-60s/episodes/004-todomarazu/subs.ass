@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.41,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}にとどまらず
+Dialogue: 0,0:00:02.56,0:00:06.16,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是不限于某个范围，还扩大到更广。
+Dialogue: 0,0:00:06.56,0:00:09.64,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，也可以接动词原形。
+Dialogue: 0,0:00:09.79,0:00:14.16,Main,,0,0,0,,{\fnMicrosoft YaHei}多接表示范围的词，比如：{\fnYu Gothic}国内、若者、趣味。
+Dialogue: 0,0:00:14.56,0:00:18.46,Main,,0,0,0,,{\fnYu Gothic}人気は国内にとどまらず、海外にも広がった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}人气不限于国内，还扩展到了海外。
+Dialogue: 0,0:00:18.61,0:00:22.65,Main,,0,0,0,,{\fnYu Gothic}問題を指摘するにとどまらず、解決策も示した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不只是指出问题，还给出了解决办法。
+Dialogue: 0,0:00:23.05,0:00:25.74,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，前面的助词不能用{\fnYu Gothic}を。
+Dialogue: 0,0:00:25.89,0:00:30.51,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}に：{\fnYu Gothic}影響は国内にとどまらず、世界に及んだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}影响不限于国内，还波及了全世界。
+Dialogue: 0,0:00:30.91,0:00:34.16,Main,,0,0,0,,{\fnYu Gothic}だけでなく{\fnMicrosoft YaHei}更常用，只是单纯补充。
+Dialogue: 0,0:00:34.31,0:00:37.86,Main,,0,0,0,,{\fnYu Gothic}にとどまらず{\fnMicrosoft YaHei}更正式，强调超出了范围。
+Dialogue: 0,0:00:38.26,0:00:41.77,Main,,0,0,0,,{\fnYu Gothic}被害は一つの町……、県全体に広がった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}灾情不限于一个城镇，扩大到了全县。
+Dialogue: 0,0:00:41.92,0:00:43.12,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.42,0:00:49.80,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，范围超出了一个城镇，用{\fnYu Gothic}にとどまらず

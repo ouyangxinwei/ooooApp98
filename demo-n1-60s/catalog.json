@@ -1,0 +1,100 @@
+[
+  {"no": 1, "theme": "范围与特色", "items": [
+    {"name": "001-naradewa", "ja": "〜ならでは（の）", "level": "简单", "source": "N1-013"},
+    {"name": "002-kawakiri-ni", "ja": "〜を皮切りに（して）", "level": "简单", "source": "N1-007"},
+    {"name": "003-itaru-made", "ja": "〜に至るまで", "level": "简单", "source": "N1-008"},
+    {"name": "004-todomarazu", "ja": "〜にとどまらず", "level": "简单", "source": "N1-014"},
+    {"name": "005-mo-saru-koto-nagara", "ja": "〜もさることながら", "level": "中等", "source": "N1-016"}
+  ]},
+  {"no": 2, "theme": "强调与否定", "items": [
+    {"name": "006-taritomo", "ja": "〜たりとも〜ない", "level": "简单", "source": "N1-081"},
+    {"name": "007-sura", "ja": "〜すら", "level": "简单", "source": "N1-082"},
+    {"name": "008-oroka", "ja": "〜はおろか", "level": "中等", "source": "N1-015"},
+    {"name": "009-nai-made-mo", "ja": "〜ないまでも", "level": "中等", "source": "N1-121"},
+    {"name": "010-dani", "ja": "〜だに", "level": "较难", "source": "N1-083"}
+  ]},
+  {"no": 3, "theme": "时间先后", "items": [
+    {"name": "011-te-kara-to-iu-mono", "ja": "〜てからというもの（は）", "level": "简单", "source": "N1-005"},
+    {"name": "012-soba-kara", "ja": "〜そばから", "level": "简单", "source": "N1-004"},
+    {"name": "013-nari", "ja": "〜なり", "level": "中等", "source": "N1-003"},
+    {"name": "014-ya-ina-ya", "ja": "〜や否や", "level": "中等", "source": "N1-002"},
+    {"name": "015-hayai-ka", "ja": "〜が早いか", "level": "中等", "source": "N1-001"}
+  ]},
+  {"no": 4, "theme": "转折", "items": [
+    {"name": "016-to-omoikiya", "ja": "〜と思いきや", "level": "简单", "source": "N1-054"},
+    {"name": "017-to-wa-ie", "ja": "〜とはいえ", "level": "简单", "source": "N1-052"},
+    {"name": "018-to-iedomo", "ja": "〜といえども", "level": "中等", "source": "N1-053"},
+    {"name": "019-mono-o", "ja": "〜ものを", "level": "中等", "source": "N1-051"},
+    {"name": "020-tokoro-o", "ja": "〜ところを", "level": "较难", "source": "N1-050"}
+  ]},
+  {"no": 5, "theme": "目的与兼做", "items": [
+    {"name": "021-gatera", "ja": "〜がてら", "level": "简单", "source": "N1-047"},
+    {"name": "022-katawara", "ja": "〜かたわら", "level": "简单", "source": "N1-049"},
+    {"name": "023-beku", "ja": "〜べく", "level": "中等", "source": "N1-064"},
+    {"name": "024-n-ga-tame", "ja": "〜んがため（に）", "level": "中等", "source": "N1-065"},
+    {"name": "025-bekarazu", "ja": "〜べからず／〜べからざる", "level": "中等", "source": "N1-075"}
+  ]},
+  {"no": 6, "theme": "困难与无奈", "items": [
+    {"name": "026-monotomosezu", "ja": "〜をものともせず（に）", "level": "简单", "source": "N1-025"},
+    {"name": "027-yoso-ni", "ja": "〜をよそに", "level": "简单", "source": "N1-026"},
+    {"name": "028-yoginaku-sareru", "ja": "〜を余儀なくされる／〜を余儀なくさせる", "level": "中等", "source": "N1-103"},
+    {"name": "029-beku-mo-nai", "ja": "〜べくもない", "level": "中等", "source": "N1-074"},
+    {"name": "030-you-ni-mo-nai", "ja": "〜に〜ない／〜（よ）うにも〜ない", "level": "中等", "source": "N1-072"}
+  ]},
+  {"no": 7, "theme": "结局与限度", "items": [
+    {"name": "031-made-mo-nai", "ja": "〜までもない", "level": "简单", "source": "N1-087"},
+    {"name": "032-tara-saigo", "ja": "〜たら最後／〜たが最後", "level": "简单", "source": "N1-056"},
+    {"name": "033-ta-tokoro-de", "ja": "〜たところで", "level": "中等", "source": "N1-062"},
+    {"name": "034-ba-sore-made-da", "ja": "〜ばそれまでだ／〜たらそれまでだ", "level": "中等", "source": "N1-089"},
+    {"name": "035-made-da", "ja": "〜までだ／〜までのことだ", "level": "较难", "source": "N1-088"}
+  ]},
+  {"no": 8, "theme": "负面倾向", "items": [
+    {"name": "036-mamire", "ja": "〜まみれ", "level": "简单", "source": "N1-108"},
+    {"name": "037-zukume", "ja": "〜ずくめ", "level": "简单", "source": "N1-107"},
+    {"name": "038-kirai-ga-aru", "ja": "〜きらいがある", "level": "简单", "source": "N1-046"},
+    {"name": "039-shimatsu-da", "ja": "〜始末だ", "level": "中等", "source": "N1-105"},
+    {"name": "040-itatte-wa", "ja": "〜に至っては", "level": "中等", "source": "N1-104"}
+  ]},
+  {"no": 9, "theme": "情感与必然", "items": [
+    {"name": "041-kagiri-da", "ja": "〜かぎりだ", "level": "简单", "source": "N1-095"},
+    {"name": "042-te-yamanai", "ja": "〜てやまない", "level": "简单", "source": "N1-098"},
+    {"name": "043-kinji-enai", "ja": "〜を禁じ得ない", "level": "中等", "source": "N1-102"},
+    {"name": "044-zu-ni-wa-sumanai", "ja": "〜ないではすまない／〜ずにはすまない", "level": "中等", "source": "N1-100"},
+    {"name": "045-zu-ni-wa-okanai", "ja": "〜ないではおかない／〜ずにはおかない", "level": "较难", "source": "N1-101"}
+  ]},
+  {"no": 10, "theme": "对比与让步", "items": [
+    {"name": "046-hikikae", "ja": "〜にひきかえ", "level": "简单", "source": "N1-037"},
+    {"name": "047-to-mo-naru-to", "ja": "〜ともなると／〜ともなれば", "level": "简单", "source": "N1-078"},
+    {"name": "048-de-are-de-are", "ja": "〜であれ…であれ／〜であろうと…であろうと", "level": "中等", "source": "N1-018"},
+    {"name": "049-you-to", "ja": "〜（よ）うと（も）／〜（よ）うが", "level": "中等", "source": "N1-060"},
+    {"name": "050-you-to-mai-to", "ja": "〜（よ）うと〜まいと／〜（よ）うが〜まいが", "level": "中等", "source": "N1-061"}
+  ]},
+  {"no": 11, "theme": "条件", "items": [
+    {"name": "051-oite-nai", "ja": "〜をおいて〜ない", "level": "简单", "source": "N1-012"},
+    {"name": "052-atte-no", "ja": "〜あっての", "level": "简单", "source": "N1-085"},
+    {"name": "053-ba-koso", "ja": "〜ばこそ", "level": "中等", "source": "N1-066"},
+    {"name": "054-to-areba", "ja": "〜とあれば", "level": "中等", "source": "N1-055"},
+    {"name": "055-nashi-ni", "ja": "〜なしに（は）／〜なしでは／〜なくして（は）", "level": "较难", "source": "N1-058"}
+  ]},
+  {"no": 12, "theme": "立场与比喻", "items": [
+    {"name": "056-temae", "ja": "〜手前", "level": "简单", "source": "N1-069"},
+    {"name": "057-de-wa-arumai-shi", "ja": "〜ではあるまいし", "level": "简单", "source": "N1-068"},
+    {"name": "058-nara-iza-shirazu", "ja": "〜ならいざしらず", "level": "中等", "source": "N1-041"},
+    {"name": "059-to-bakari-ni", "ja": "〜とばかり（に）", "level": "中等", "source": "N1-043"},
+    {"name": "060-ka-no-gotoku", "ja": "〜かのごとく／〜かのごとき", "level": "中等", "source": "N1-109"}
+  ]},
+  {"no": 13, "theme": "评价", "items": [
+    {"name": "061-taru", "ja": "〜に足る", "level": "简单", "source": "N1-092"},
+    {"name": "062-kiwamaru", "ja": "〜極まる／〜極まりない", "level": "简单", "source": "N1-096"},
+    {"name": "063-to-ittara-nai", "ja": "〜といったらない", "level": "中等", "source": "N1-094"},
+    {"name": "064-to-wa", "ja": "〜とは（感情、意外）", "level": "中等", "source": "N1-097"},
+    {"name": "065-taeru", "ja": "〜に堪える／〜に堪えない（含感情义 N1-099）", "level": "较难", "source": "N1-093"}
+  ]},
+  {"no": 14, "theme": "依据与基准", "items": [
+    {"name": "066-soku-shite", "ja": "〜に即して", "level": "简单", "source": "N1-028"},
+    {"name": "067-terashite", "ja": "〜に照らして", "level": "简单", "source": "N1-029"},
+    {"name": "068-ikan-da", "ja": "〜いかんだ", "level": "中等", "source": "N1-021"},
+    {"name": "069-ikan-ni-kakawarazu", "ja": "〜いかんにかかわらず（含〜いかんによらず N1-022）", "level": "中等", "source": "N1-023"},
+    {"name": "070-motte", "ja": "〜をもって", "level": "较难", "source": "N1-010"}
+  ]}
+]

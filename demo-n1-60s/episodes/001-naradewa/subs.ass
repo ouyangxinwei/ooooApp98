@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.17,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ならでは
+Dialogue: 0,0:00:02.32,0:00:05.95,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是只有它才有，多用来称赞特色。
+Dialogue: 0,0:00:06.35,0:00:10.35,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，用{\fnYu Gothic}の{\fnMicrosoft YaHei}再连接后面的名词。
+Dialogue: 0,0:00:10.50,0:00:15.47,Main,,0,0,0,,{\fnMicrosoft YaHei}可以接地点、人或事物，比如：{\fnYu Gothic}京都、老舗、プロ。
+Dialogue: 0,0:00:15.87,0:00:18.57,Main,,0,0,0,,{\fnYu Gothic}この町ならではの景色を楽しんだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}欣赏了这个小镇独有的风景。
+Dialogue: 0,0:00:18.72,0:00:21.15,Main,,0,0,0,,{\fnYu Gothic}手作りならではの温かさがある。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}有一种手工制作才有的温暖。
+Dialogue: 0,0:00:21.55,0:00:25.16,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面接名词时，不能漏掉{\fnYu Gothic}の。
+Dialogue: 0,0:00:25.31,0:00:27.89,Main,,0,0,0,,{\fnMicrosoft YaHei}要说：{\fnYu Gothic}京都ならではの景色だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是京都独有的风景。
+Dialogue: 0,0:00:28.29,0:00:32.43,Main,,0,0,0,,{\fnMicrosoft YaHei}放在句尾，就用{\fnYu Gothic}だ：{\fnYu Gothic}この味は老舗ならではだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这种味道只有老店才有。
+Dialogue: 0,0:00:32.83,0:00:35.32,Main,,0,0,0,,{\fnYu Gothic}子ども……自由な発想に驚いた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}孩子特有的自由想象，令人惊讶。
+Dialogue: 0,0:00:35.47,0:00:36.67,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:38.97,0:00:43.29,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，这是孩子独有的特点，用{\fnYu Gothic}ならではの

@@ -17,7 +17,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
-from content import expand, plain
+from content import expand, plain, read
 from video import FF, FONTS, FPS, RATE, VOICES, Page, lang_of, load_audio, stamp, synthesize, voice_file, write_wav
 
 BASE = Path(__file__).resolve().parent
@@ -90,8 +90,8 @@ def page_html(content):
 def load(ep):
     """读取并检查一条语法的文案，返回 (展开后的内容, 问题列表)；读不出来时内容为 None。"""
     try:
-        content, problems = expand(json.loads((ep / "content.json").read_text(encoding="utf-8")))
-    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        content, problems = expand(read(ep))
+    except (OSError, ValueError, KeyError, IndexError, TypeError, AttributeError) as e:
         return None, [f"content.json 无法读取：{e!r}"]
     listed = {i["name"]: i["ja"] for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) for i in v["items"]}
     title = plain(content["title"])

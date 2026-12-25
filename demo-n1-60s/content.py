@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """content.py —— 读取精简格式的 content.json，检查内容，并展开成画面块和旁白。格式见 README.md。"""
-import re
+import json, re
 
 RUBY = re.compile(r"\{([^|{}]+)\|([^{}!]+)(!?)\}")  # {漢字|かな}；{漢字|かな!} 表示配音时也读假名
 KANJI = re.compile(r"[\u4e00-\u9fff々]")
@@ -8,6 +8,45 @@ KANA = re.compile(r"[\u3040-\u30ff]")
 FIELDS = {"hero": ["ja"], "example": ["ja"], "pair": ["ja"], "wrong": ["ja"], "right": ["ja"],
           "formula": ["left", "right"], "chips": ["items"], "options": ["items", "answer"], "list": ["items"]}
 SUB_MAX, TR_MAX = 32, 43  # 字幕主行、翻译行最多容纳的全角字数
+
+
+SHORT = {"f": ("formula", "left", "right", "say"), "c": ("chips", "items", "say"), "e": ("example", "ja", "zh"),
+         "p": ("pair", "ja", "zh", "say"), "w": ("wrong", "ja", "say"), "r": ("right", "ja", "zh", "say")}
+
+
+def full_line(line):
+    """["e", 日语, 中文] 这样的简写 -> 完整写法；本来就是完整写法的原样返回。"""
+    if isinstance(line, dict):
+        return line
+    show, *keys = SHORT.get(line[0], (None,))
+    if not show or len(line) != len(keys) + 1:
+        raise ValueError(f"简写有误，应为 {[line[0], *keys]}：{line}" if show else f"不认识的简写：{line}")
+    out = {"show": show, **dict(zip(keys, line[1:]))}
+    return {**out, "items": re.split(r"\|(?![^{}]*\})", out["items"])} if show == "chips" else out
+
+
+def full(raw):
+    """把简写的 content.json 展开成完整写法，格式见 README.md。"""
+    if "hero" not in raw:
+        return raw
+    ja, zh, read = (*raw["hero"], re.sub("〜|（.*?）", "", plain(raw["hero"][0])))[:3]
+    quiz, tr, a, b, answer, why = raw["quiz"]
+    if answer not in ("A", "B"):
+        raise ValueError("quiz 的答案应为 A 或 B")
+    quiz = quiz.replace("（）", "（　　　）")
+    return {"title": raw["title"], "slides": [
+        {"heading": raw["meaning"], "lines": [{"show": "hero", "ja": ja, "zh": zh, "say": f"N1语法：[{read}]"},
+                                              full_line(["c", raw["chips"], raw["say"]])]},
+        *({"heading": head, "lines": [full_line(x) for x in lines]} for head, *lines in raw["slides"]),
+        {"heading": "小练习", "lines": [
+            {"show": "example", "ja": quiz, "zh": tr, "say": f"[{quiz.replace('（　　　）', '……')}]", "tr": tr},
+            {"show": "options", "items": [f"A　{a}", f"B　{b}"], "answer": "AB".index(answer), "say": "该选哪一个？", "pause": 2.5},
+            {"reveal": True, "say": f"答案是{answer}，{why}", "pause": 1.2}]}]}
+
+
+def read(ep):
+    """读取一条语法的文案，返回完整写法。"""
+    return full(json.loads((ep / "content.json").read_text(encoding="utf-8")))
 
 
 def plain(s):

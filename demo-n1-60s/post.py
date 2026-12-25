@@ -7,7 +7,7 @@ post.py —— 把一个视频里的文字整理成适合发社交媒体的 md�
 import json, re, sys
 from pathlib import Path
 
-from content import plain
+from content import plain, read
 
 BASE = Path(__file__).resolve().parent
 NUMS = "①②③④⑤⑥⑦⑧⑨⑩"
@@ -43,7 +43,7 @@ def export(no):
     video = next(v for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) if v["no"] == no)
     lines, quizzes, answers = [f"日语N1语法 第{no}期：{video['theme']}"], [], []
     for i, item in enumerate(video["items"]):
-        raw = json.loads((BASE / "episodes" / item["name"] / "content.json").read_text(encoding="utf-8"))
+        raw = read(BASE / "episodes" / item["name"])
         body, quiz, answer = grammar(NUMS[i], raw)
         lines += body
         quizzes.append(quiz)

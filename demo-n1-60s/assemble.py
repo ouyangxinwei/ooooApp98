@@ -7,7 +7,9 @@ assemble.py —— 按 catalog.json 把 5 条语法拼成一个视频，并自�
 产物：videos/n1-01/n1-01.mp4、chapters.txt（每条语法的开始时间，可贴到视频简介）、
       n1-01.md（社交媒体文字，见 post.py）
 """
-import argparse, json, subprocess, sys, wave
+import argparse, json, re, subprocess, sys, wave
+
+import numpy as np
 
 import build as b
 import post
@@ -25,6 +27,30 @@ def write_intro(ep, video, titles):
             {"say": f"一共{n}条，从简单到难，我们开始吧。", "pause": 0.8}]}]}
     text = json.dumps(raw, ensure_ascii=False, indent=2) + "\n"
     (ep / "content.json").write_text(text, encoding="utf-8")
+
+
+def verify(video, eps, starts, total):
+    """核对拼好的视频：总帧数，以及每段声音是否落在该段画面的开始处。不对就报错。"""
+    log = subprocess.run([b.FF, "-hide_banner", "-i", str(video), "-map", "0:v", "-c", "copy", "-f", "null", "-"],
+                         capture_output=True, text=True, encoding="utf-8", check=True).stderr
+    frames, want = int(re.findall(r"frame=\s*(\d+)", log)[-1]), round(total * b.FPS)
+    rate, size = 24000, 1 << 18
+
+    def pcm(path):
+        raw = subprocess.run([b.FF, "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(rate), "-f", "s16le", "-"],
+                             capture_output=True, check=True).stdout
+        return np.frombuffer(raw, np.int16).astype(np.float64)
+
+    audio, worst = pcm(video), 0
+    for ep, start in zip(eps, starts):
+        i = round(start * rate)
+        lead = min(i, rate // 2)  # 前后各多看半秒，用互相关找出实际偏移
+        clip, around = pcm(ep / "voice.wav")[:4 * rate], audio[i - lead:i + 4 * rate + rate // 2]
+        k = int(np.argmax(np.fft.irfft(np.fft.rfft(around, size) * np.conj(np.fft.rfft(clip, size)))))
+        worst = max(worst, abs((k - size if k > size // 2 else k) - lead) / rate * 1000)
+    if frames != want or worst > 20:
+        raise RuntimeError(f"成片核对没通过：画面 {frames} 帧（应为 {want}），声音最多偏 {worst:.0f} 毫秒")
+    print(f"核对：{len(eps)} 段声音和画面同步，最大偏差 {worst:.0f} 毫秒")
 
 
 def join(out, eps):
@@ -49,9 +75,10 @@ def join(out, eps):
     subprocess.run([b.FF, "-y", "-hide_banner", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(parts),
                     "-i", str(track), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", str(tmp)], check=True)
-    tmp.replace(out)
     parts.unlink()
     track.unlink()
+    verify(tmp, eps, starts, t)  # 没通过就保留旧的成片
+    tmp.replace(out)
     return starts, t
 
 

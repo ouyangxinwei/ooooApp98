@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.43,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ばそれまでだ
+Dialogue: 0,0:00:02.58,0:00:06.62,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是如果变成这样，之前的一切就都白费了。
+Dialogue: 0,0:00:07.02,0:00:09.52,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词的ば形或者たら形。
+Dialogue: 0,0:00:09.67,0:00:13.53,Main,,0,0,0,,{\fnMicrosoft YaHei}前半句常用这些说法，表示条件再好也没用。
+Dialogue: 0,0:00:13.93,0:00:18.20,Main,,0,0,0,,{\fnYu Gothic}いくら貯金しても、死んでしまえばそれまでだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}存再多钱，人死了也就什么都没了。
+Dialogue: 0,0:00:18.40,0:00:22.10,Main,,0,0,0,,{\fnYu Gothic}高いカメラでも、壊れたらそれまでだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}再贵的相机，坏了也就完了。
+Dialogue: 0,0:00:22.55,0:00:26.85,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，固定用{\fnYu Gothic}ば{\fnMicrosoft YaHei}或者{\fnYu Gothic}たら{\fnMicrosoft YaHei}，一般不用{\fnYu Gothic}と。
+Dialogue: 0,0:00:27.00,0:00:31.56,Main,,0,0,0,,{\fnMicrosoft YaHei}要说：{\fnYu Gothic}鍵があっても、かけ忘れればそれまでだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}就算有锁，忘了锁也是白搭。
+Dialogue: 0,0:00:32.01,0:00:35.96,Main,,0,0,0,,{\fnYu Gothic}たらそれまでだ{\fnMicrosoft YaHei}放在句尾，表示一切就此结束。
+Dialogue: 0,0:00:36.10,0:00:39.90,Main,,0,0,0,,{\fnYu Gothic}たら最後{\fnMicrosoft YaHei}放在句中，后面还要说出后果。
+Dialogue: 0,0:00:40.30,0:00:44.51,Main,,0,0,0,,{\fnYu Gothic}どんなに練習しても、本番で失敗すれば……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}练习得再多，正式上场时失败了也就全完了。
+Dialogue: 0,0:00:44.71,0:00:45.91,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.21,0:00:53.10,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，放在句尾，表示全都白费，用{\fnYu Gothic}それまでだ

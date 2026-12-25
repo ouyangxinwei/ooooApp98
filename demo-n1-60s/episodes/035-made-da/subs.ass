@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.02,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}までだ
+Dialogue: 0,0:00:02.17,0:00:05.66,Main,,0,0,0,,{\fnMicrosoft YaHei}它有两种用法，关键看前面动词的形式。
+Dialogue: 0,0:00:06.06,0:00:11.09,Main,,0,0,0,,{\fnMicrosoft YaHei}用法一，前面接辞书形，表示大不了这样做，带有决心。
+Dialogue: 0,0:00:11.24,0:00:15.42,Main,,0,0,0,,{\fnMicrosoft YaHei}前半句常是条件，比如：这条路走不通的话。
+Dialogue: 0,0:00:15.82,0:00:19.50,Main,,0,0,0,,{\fnYu Gothic}終電がなければ、歩いて帰るまでだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没有末班车的话，大不了走回去。
+Dialogue: 0,0:00:19.70,0:00:23.99,Main,,0,0,0,,{\fnYu Gothic}失敗したら、もう一度やり直すまでのことだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}失败了的话，重新再来就是了。
+Dialogue: 0,0:00:24.44,0:00:29.26,Main,,0,0,0,,{\fnMicrosoft YaHei}用法二，前面接た形，解释自己做的事，没有别的意思。
+Dialogue: 0,0:00:29.42,0:00:34.22,Main,,0,0,0,,{\fnMicrosoft YaHei}常和这些词一起用：{\fnYu Gothic}ただ、思ったことを、当然のことを。
+Dialogue: 0,0:00:34.62,0:00:37.43,Main,,0,0,0,,{\fnYu Gothic}当然のことをしたまでです。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我只不过做了应该做的事。
+Dialogue: 0,0:00:37.63,0:00:41.00,Main,,0,0,0,,{\fnYu Gothic}聞かれたから、答えたまでのことだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为被问到了，我才回答的，仅此而已。
+Dialogue: 0,0:00:41.44,0:00:45.61,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，解释已经做过的事，不能用辞书形。
+Dialogue: 0,0:00:45.76,0:00:51.17,Main,,0,0,0,,{\fnMicrosoft YaHei}要用た形：{\fnYu Gothic}深い意味はない。ただ聞いてみたまでだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没什么深意，只是问问而已。
+Dialogue: 0,0:00:51.62,0:00:54.94,Main,,0,0,0,,{\fnYu Gothic}までだ{\fnMicrosoft YaHei}是这样做就是了，态度积极。
+Dialogue: 0,0:00:55.08,0:00:58.68,Main,,0,0,0,,{\fnYu Gothic}ばそれまでだ{\fnMicrosoft YaHei}是一切都完了，语气消极。
+Dialogue: 0,0:00:59.08,0:01:03.47,Main,,0,0,0,,{\fnYu Gothic}お礼はいりません。友達として手伝っ……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不用谢，我只不过是作为朋友帮个忙。
+Dialogue: 0,0:01:03.67,0:01:04.87,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:07.17,0:01:11.26,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，解释自己做过的事，用{\fnYu Gothic}たまでです

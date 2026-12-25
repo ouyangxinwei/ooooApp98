@@ -87,6 +87,19 @@ function render(t) {
   });
   return sig.join();
 }
+// 返回放不下的页；内容区为 x 90～1830、y 165～855，下方留给字幕
+function check() {
+  const bad = [];
+  DATA.slides.forEach((s, i) => {
+    render(s.cues[s.cues.length - 1].end);
+    const out = [...s.el.querySelectorAll("*")].some(e => {
+      const r = e.getBoundingClientRect();
+      return r.width && (r.left < 89 || r.right > 1831 || r.top < 164 || r.bottom > 856);
+    });
+    if (out) bad.push(`第 ${i + 1} 页「${s.heading}」`);
+  });
+  return bad;
+}
 render(0);
 if (!location.hash.includes("capture")) {
   const t0 = performance.now();

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.78,Main,,0,0,0,,{\fnMicrosoft YaHei}一分钟学会一个N1语法：{\fnYu Gothic}をものともせず
+Dialogue: 0,0:00:03.93,0:00:07.25,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是不畏困难，多用来称赞别人。
+Dialogue: 0,0:00:07.65,0:00:11.18,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，最后的{\fnYu Gothic}に{\fnMicrosoft YaHei}可以省略。
+Dialogue: 0,0:00:11.33,0:00:16.11,Main,,0,0,0,,{\fnMicrosoft YaHei}多接表示困难的词，比如：{\fnYu Gothic}困難、逆境、悪天候。
+Dialogue: 0,0:00:16.51,0:00:20.91,Main,,0,0,0,,{\fnYu Gothic}選手たちは悪天候をものともせず、練習を続けた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}选手们不畏恶劣天气，继续训练。
+Dialogue: 0,0:00:21.06,0:00:24.95,Main,,0,0,0,,{\fnYu Gothic}彼女は周囲の反対をものともせず、起業した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她不顾周围人的反对，创办了公司。
+Dialogue: 0,0:00:25.35,0:00:29.16,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，这是称赞的说法，一般不用来说自己。
+Dialogue: 0,0:00:29.31,0:00:33.86,Main,,0,0,0,,{\fnMicrosoft YaHei}说别人就自然了：{\fnYu Gothic}彼は怪我をものともせず、走りきった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他不顾伤痛，坚持跑完了全程。
+Dialogue: 0,0:00:34.26,0:00:37.83,Main,,0,0,0,,{\fnYu Gothic}をものともせず{\fnMicrosoft YaHei}是不怕困难，语气正面。
+Dialogue: 0,0:00:37.98,0:00:41.80,Main,,0,0,0,,{\fnYu Gothic}をよそに{\fnMicrosoft YaHei}是不理会别人的担心，常带批评。
+Dialogue: 0,0:00:42.20,0:00:44.33,Main,,0,0,0,,{\fnYu Gothic}彼は度重なる失敗を……\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他不畏屡次失败，继续挑战。
+Dialogue: 0,0:00:44.48,0:00:45.68,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.98,0:00:53.21,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，不怕失败、继续挑战，所以用{\fnYu Gothic}ものともせず

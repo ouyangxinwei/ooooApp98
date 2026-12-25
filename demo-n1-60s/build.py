@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """
-build.py —— 由 episodes/<名称>/content.json 一条命令生成语法短片。
+build.py —— 由 episodes/<名称>/content.json 生成语法短片，可一次生成多集。
 
 流程：分句配音（中日文各用各的音色）-> 按实际时长排时间轴 -> 字幕 -> 逐帧采集页面并合成 final.mp4
-用法：python build.py yoginaku-sareru
+用法：python build.py                    # 生成所有新增或改过的集
+      python build.py 名称1 名称2      # 只生成指定的集
+      python build.py --check          # 只检查内容，不配音、不生成
 依赖：仓库根目录 requirements.txt；Chrome 或 Edge；新文案首次配音需联网
 """
-import argparse, asyncio, base64, hashlib, json, os, shutil, subprocess, tempfile, time, urllib.request, wave
+import argparse, asyncio, base64, hashlib, json, os, shutil, subprocess, sys, tempfile, time, urllib.request, wave
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -15,12 +17,15 @@ import imageio_ffmpeg
 import numpy as np
 import websocket
 
+from content import expand
+
 BASE = Path(__file__).resolve().parent
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 VOICES = {"zh": "zh-CN-XiaoxiaoNeural", "ja": "ja-JP-NanamiNeural"}
 FONTS = {"zh": "Microsoft YaHei", "ja": "Yu Gothic"}
 RATE = 48000
 FPS = 30
+TARGET = (45, 75)  # 期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
 CHROME = [
@@ -199,6 +204,9 @@ def capture(url, indexes):
     """采集一段连续的帧；画面没变就复用上一张。"""
     page = Page(url)
     try:
+        overflow = page.eval("check()")
+        if overflow:
+            raise RuntimeError("画面放不下：" + "；".join(overflow))
         frames, last, shots = [], None, 0
         for i in indexes:
             sig = page.eval(f"render({i / FPS})")
@@ -229,17 +237,62 @@ def render_video(ep, content):
     (ep / "final.tmp.mp4").replace(ep / "final.mp4")
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("episode", help="episodes/ 下的目录名")
-    ep = BASE / "episodes" / ap.parse_args().episode
-    content = json.loads((ep / "content.json").read_text(encoding="utf-8"))
+def build_key(ep):
+    h = hashlib.sha1()
+    for f in (ep / "content.json", BASE / "template.html", BASE / "build.py", BASE / "content.py"):
+        h.update(f.read_bytes().replace(b"\r\n", b"\n"))
+    return h.hexdigest()[:12]
+
+
+def up_to_date(ep):
+    try:
+        done = json.loads((ep / "timeline.json").read_text(encoding="utf-8")).get("key")
+    except (OSError, ValueError):
+        return False
+    return (ep / "final.mp4").exists() and done == build_key(ep)
+
+
+def build(ep, content):
+    began = time.time()
     asyncio.run(synthesize(ep, [p for s in content["slides"] for c in s["cues"] for p in c["parts"]]))
     build_timeline(ep, content)
     build_subtitles(ep, content)
-    print(f"时长：{content['total']:.1f} 秒")
     render_video(ep, content)
-    print(f"完成：{ep / 'final.mp4'}")
+    # 成片完成后才写入 key，中途失败的下次会重新生成
+    path = ep / "timeline.json"
+    data = {"key": build_key(ep), **json.loads(path.read_text(encoding="utf-8"))}
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"完成：{ep.name}，片长 {content['total']:.1f} 秒，生成用时 {time.time() - began:.0f} 秒")
+    if not TARGET[0] <= content["total"] <= TARGET[1]:
+        print(f"提醒：片长不在 {TARGET[0]}～{TARGET[1]} 秒之间")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("episodes", nargs="*", help="episodes/ 下的目录名；不写则生成所有新增或改过的集")
+    ap.add_argument("--check", action="store_true", help="只检查内容")
+    args = ap.parse_args()
+    every = sorted(p.parent for p in (BASE / "episodes").glob("*/content.json"))
+    eps = [BASE / "episodes" / n for n in args.episodes] or (every if args.check else [e for e in every if not up_to_date(e)])
+
+    failed, ready = [], []
+    for ep in eps:  # 先检查全部内容，有问题就不浪费时间生成
+        try:
+            content, problems = expand(json.loads((ep / "content.json").read_text(encoding="utf-8")))
+        except (OSError, ValueError, KeyError) as e:
+            content, problems = None, [f"content.json 无法读取：{e!r}"]
+        for p in problems:
+            print(f"[{ep.name}] {p}")
+        (failed if problems else ready).append((ep, content))
+    print(f"检查：{len(ready)} 集通过，{len(failed)} 集有问题")
+    if not args.check:
+        for ep, content in ready:
+            try:
+                build(ep, content)
+            except Exception as e:
+                print(f"[{ep.name}] 生成失败：{e}")
+                failed.append((ep, content))
+    sys.exit(1 if failed else 0)
 
 
 if __name__ == "__main__":

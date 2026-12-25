@@ -1,0 +1,95 @@
+# -*- coding: utf-8 -*-
+"""content.py —— 读取精简格式的 content.json，检查内容，并展开成画面块和旁白。格式见 README.md。"""
+import re
+
+RUBY = re.compile(r"\{([^|{}]+)\|([^{}!]+)(!?)\}")  # {漢字|かな}；{漢字|かな!} 表示配音时也读假名
+KANJI = re.compile(r"[\u4e00-\u9fff々]")
+KANA = re.compile(r"[\u3040-\u30ff]")
+FIELDS = {"hero": ["ja"], "example": ["ja"], "pair": ["ja"], "wrong": ["ja"], "right": ["ja"],
+          "formula": ["left", "right"], "chips": ["items"], "options": ["items", "answer"]}
+SUB_MAX, TR_MAX = 32, 43  # 字幕主行、翻译行最多容纳的全角字数
+
+
+def plain(s):
+    return RUBY.sub(r"\1", s).replace("**", "")
+
+
+def ja_part(s):
+    part = {"ja": plain(s)}
+    read = RUBY.sub(lambda m: m[2] if m[3] else m[1], s).replace("**", "")
+    return part if read == part["ja"] else {**part, "read": read}
+
+
+def parse_say(say, ja):
+    """[...] 里是日语，其余是中文；[] 代表本行的 ja。"""
+    parts = []
+    for i, seg in enumerate(re.split(r"\[(.*?)\]", say)):
+        if i % 2:
+            if not (seg or ja):
+                raise ValueError("say 里用了 []，但本行没有 ja")
+            parts.append(ja_part(seg or ja))
+        elif re.search(r"\w", seg):
+            parts.append({"zh": seg})
+        elif seg.strip() and parts:  # 只有标点：并入前一段
+            for k in parts[-1]:
+                parts[-1][k] += seg
+    return parts
+
+
+def width(s):
+    return sum(0.5 if ord(c) < 128 else 1 for c in s)
+
+
+def expand_line(line, n, blocks, problems):
+    show, ja = line.get("show"), line.get("ja")
+    if show:
+        missing = [k for k in FIELDS.get(show, []) if k not in line]
+        if show not in FIELDS or missing:
+            raise ValueError(f"show 类型未知: {show}" if show not in FIELDS else f"{show} 缺少 {missing}")
+        block = {"type": show, "cue": n}
+        for k in ("ja", "zh", "left", "right", "items", "answer"):
+            if k in line:
+                strip = lambda s: RUBY.sub(r"{\1|\2}", s)
+                v = line[k]
+                block[k] = strip(v) if isinstance(v, str) else [strip(x) for x in v] if isinstance(v, list) else v
+        items = line.get("items", [])
+        if show == "chips":
+            block["ja"] = any(RUBY.search(x) or KANA.search(x) for x in items)
+        for s in ([ja] if ja else []) + (items if show == "options" or block.get("ja") is True else []):
+            bare = "".join(KANJI.findall(RUBY.sub("", s)))
+            if bare:
+                problems.append(f"「{bare}」没有注音：{plain(s)}")
+        if show == "options" and not 0 <= line["answer"] < len(items):
+            raise ValueError("answer 超出选项范围")
+        blocks.append(block)
+    if line.get("reveal"):
+        next(b for b in reversed(blocks) if b["type"] == "options")["answerCue"] = n
+    if not (line.get("say") or ja):
+        raise ValueError("没有 say，也没有可以朗读的 ja")
+    cue = {"parts": parse_say(line.get("say") or "[]", ja)}
+    tr = line.get("tr") or (line.get("zh") if "[]" in line.get("say", "[]") else None)
+    if tr:
+        cue["tr"] = tr
+    if "pause" in line:
+        cue["pause"] = line["pause"]
+    text = "".join(p.get("ja") or p["zh"] for p in cue["parts"])
+    if width(text) > SUB_MAX:
+        problems.append(f"字幕过长（{width(text):.0f}/{SUB_MAX} 字）：{text}")
+    if tr and width(tr) > TR_MAX:
+        problems.append(f"翻译过长（{width(tr):.0f}/{TR_MAX} 字）：{tr}")
+    return cue
+
+
+def expand(raw):
+    """返回 (展开后的内容, 问题列表)。"""
+    out, problems = {"title": raw["title"], "tag": raw.get("tag", "JLPT N1 语法 · 1 分钟"), "slides": []}, []
+    for i, s in enumerate(raw["slides"], 1):
+        blocks, cues = [], []
+        for n, line in enumerate(s["lines"]):
+            try:
+                cues.append(expand_line(line, n, blocks, problems))
+            except (ValueError, StopIteration) as e:
+                problems.append(f"第 {i} 页第 {n + 1} 行：{e or 'reveal 之前没有 options'}")
+        problems += [f"第 {i} 页的 options 没有 reveal 行" for b in blocks if b["type"] == "options" and "answerCue" not in b]
+        out["slides"].append({"heading": s["heading"], "blocks": blocks, "cues": cues})
+    return out, problems

@@ -1,0 +1,60 @@
+# -*- coding: utf-8 -*-
+"""
+post.py —— 把一个视频里的文字整理成适合发社交媒体的 md（无注音、无空行），并统计字数。
+
+用法：python post.py 1      # 生成 videos/n1-01/n1-01.md
+"""
+import json, re, sys
+from pathlib import Path
+
+from content import plain
+
+BASE = Path(__file__).resolve().parent
+NUMS = "①②③④⑤⑥⑦⑧⑨⑩"
+text = lambda s: re.sub(r"（　+）", "（＿＿）", plain(s))
+quote = lambda s: re.sub(r" ?([^\s：]*[ぁ-ヶ][^\s：]*) ?", r"「\1」", s) if " " in s else s  # 标题里用空格隔开的日语改用引号
+with_zh = lambda l: text(l["ja"]) + (f"（{l['zh'].rstrip('。')}）" if l.get("zh") else "")
+
+
+def grammar(no, raw):
+    """返回 (正文各行, 练习, 答案)。"""
+    out, quiz, answer = [f"{no}{plain(raw['title'])}｜{raw['slides'][0]['heading']}"], "", ""
+    for s in raw["slides"][1:]:
+        by = lambda *kinds: [l for l in s["lines"] if l.get("show") in kinds]
+        head = quote(s["heading"])
+        if by("options"):
+            o = by("options")[0]
+            quiz = f"{no}{text(by('example')[0]['ja'])} " + " ".join(plain(i).replace("　", ".") for i in o["items"])
+            answer = no + plain(o["items"][o["answer"]])[0]
+            continue
+        if by("formula"):
+            out += ["接续：" + "；".join([f"{plain(l['left'])}＋{plain(l['right'])}" for l in by("formula")] + [with_zh(l) for l in by("pair")])]
+        elif by("pair"):
+            out += [f"{head}：" + "；".join(f"{text(l['ja'])}＝{l['zh']}" for l in by("pair"))]
+        out += ["例：" + with_zh(l) for l in by("example")]
+        if by("wrong", "right"):
+            out += [f"{head}", *({"wrong": "❌", "right": "✅"}[l["show"]] + with_zh(l) for l in by("wrong", "right"))]
+    return out, quiz, answer
+
+
+def main():
+    no = int(sys.argv[1])
+    video = next(v for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) if v["no"] == no)
+    lines, quizzes, answers = [f"日语N1语法 第{no}期：{video['theme']}"], [], []
+    for i, item in enumerate(video["items"]):
+        raw = json.loads((BASE / "episodes" / item["name"] / "content.json").read_text(encoding="utf-8"))
+        body, quiz, answer = grammar(NUMS[i], raw)
+        lines += body
+        quizzes.append(quiz)
+        answers.append(answer)
+    lines += ["小练习", *quizzes, "答案：" + " ".join(answers), "#日语学习 #日语语法 #JLPT #N1"]
+    out = BASE / "videos" / f"n1-{no:02}" / f"n1-{no:02}.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    result = "\n".join(lines)
+    out.write_text(result + "\n", encoding="utf-8")
+    print(result)
+    print(f"---\n{out.relative_to(BASE)}：{len(''.join(result.split()))} 字（不含空格换行），{len(result)} 字符（全部计入），{len(lines)} 行")
+
+
+if __name__ == "__main__":
+    main()

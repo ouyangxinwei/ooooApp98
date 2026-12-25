@@ -3,21 +3,14 @@
 assemble.py —— 按 catalog.json 把 5 条语法拼成一个视频，并自动加片头。
 
 用法：python assemble.py 1            # 生成视频 01；其中没做好或改过的语法会先生成
-      python assemble.py 1 --check    # 只检查文案
+      python assemble.py 1 --check    # 只检查文案和排版
 产物：videos/n1-01/n1-01.mp4、chapters.txt（每条语法的开始时间，可贴到视频简介）
 """
 import argparse, json, subprocess, sys, wave
-from pathlib import Path
 
 import build as b
-from content import expand
 
 MAX_TOTAL = 360  # 整个视频的期望上限（秒），超出只提醒
-
-
-def load(ep):
-    content, problems = expand(json.loads((ep / "content.json").read_text(encoding="utf-8")))
-    return content, [f"[{ep.name}] {p}" for p in problems]
 
 
 def write_intro(ep, video, titles):
@@ -63,7 +56,7 @@ def join(out, eps):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("no", type=int, help="catalog.json 里的视频编号")
-    ap.add_argument("--check", action="store_true", help="只检查文案")
+    ap.add_argument("--check", action="store_true", help="只检查文案和排版")
     args = ap.parse_args()
     video = next((v for v in json.loads((b.BASE / "catalog.json").read_text(encoding="utf-8")) if v["no"] == args.no), None)
     if not video:
@@ -75,16 +68,16 @@ def main():
 
     name = f"n1-{args.no:02}"
     intro = b.BASE / "videos" / name / "intro"
-    loaded = [load(ep) for ep in eps]
-    write_intro(intro, video, [c["title"] for c, _ in loaded])
-    eps, loaded = [intro] + eps, [load(intro)] + loaded
-    problems = [p for _, ps in loaded for p in ps]
-    print("\n".join(problems) or "检查：文案全部通过")
+    contents = [b.load(ep)[0] for ep in eps]
+    if all(contents):  # 有读不出来的文案就先不做片头，下面会报告
+        write_intro(intro, video, [c["title"] for c in contents])
+        eps = [intro] + eps
+    ready, problems = b.check_all(eps)
     if problems or args.check:
         sys.exit(1 if problems else 0)
 
     failed = False
-    for ep, (content, _) in zip(eps, loaded):
+    for ep, content in ready:
         if not b.up_to_date(ep):
             try:
                 b.build(ep, content, (0, 30) if ep == intro else b.TARGET)

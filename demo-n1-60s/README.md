@@ -9,11 +9,13 @@
 3. 运行：
 
 ```powershell
-python demo-n1-60s/assemble.py 1 --check   # 只检查文案
+python demo-n1-60s/assemble.py 1 --check   # 只检查文案和排版，几秒钟
 python demo-n1-60s/assemble.py 1           # 生成视频 01，没做好的语法会先生成
 ```
 
 成片是 `videos/n1-01/n1-01.mp4`，同目录的 `chapters.txt` 是每条语法的开始时间。片头由脚本自动生成。
+
+`python demo-n1-60s/post.py 1` 把视频里的文字整理成适合发社交媒体的 `n1-01.md`，并显示字数。
 
 编排原则：
 
@@ -30,7 +32,7 @@ python demo-n1-60s/assemble.py 1           # 生成视频 01，没做好的语�
 
 ```powershell
 python demo-n1-60s/build.py            # 生成所有新增或改过的集
-python demo-n1-60s/build.py --check    # 只检查内容，几乎不花时间
+python demo-n1-60s/build.py --check    # 只检查文案和排版，几秒钟
 python demo-n1-60s/build.py --force    # 全部重新生成
 ```
 
@@ -81,6 +83,8 @@ python demo-n1-60s/build.py --force    # 全部重新生成
 
 ## 自动检查
 
-内容有问题时不会生成：格式错误、画面上的日语汉字漏注音、字幕过长、画面放不下。单条不在 40～120 秒之间、整个视频超过 6 分钟只提醒。检查不了日语是否正确、配音是否自然。
+内容有问题时不会生成：格式错误、画面上的日语汉字漏注音、字幕过长、画面放不下、标题和 `catalog.json` 不一致。单条不在 40～120 秒之间、整个视频超过 6 分钟只提醒。检查不了日语是否正确、配音是否自然。
 
 配音按文案缓存在 `narration/`，改哪句就只重新生成哪句（需联网）。停顿时间在 `build.py` 顶部，音色和字体在 `common/video.py`。
+
+只有文案、`template.html`、音色字体或停顿设置变了才会重新生成。如果改的是 `build.py` 里会影响成片的代码（字幕样式、编码参数等），把其中的 `VERSION` 加 1。

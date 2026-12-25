@@ -87,14 +87,14 @@
     {"name": "061-taru", "ja": "〜に足る", "level": "简单", "source": "N1-092"},
     {"name": "062-kiwamaru", "ja": "〜極まる／〜極まりない", "level": "简单", "source": "N1-096"},
     {"name": "063-to-ittara-nai", "ja": "〜といったらない", "level": "中等", "source": "N1-094"},
-    {"name": "064-to-wa", "ja": "〜とは（感情、意外）", "level": "中等", "source": "N1-097"},
-    {"name": "065-taeru", "ja": "〜に堪える／〜に堪えない（含感情义 N1-099）", "level": "较难", "source": "N1-093"}
+    {"name": "064-to-wa", "ja": "〜とは", "note": "只讲感情、意外的用法", "level": "中等", "source": "N1-097"},
+    {"name": "065-taeru", "ja": "〜に堪える／〜に堪えない", "note": "含感情义，即题库 N1-099", "level": "较难", "source": "N1-093"}
   ]},
   {"no": 14, "theme": "依据与基准", "items": [
     {"name": "066-soku-shite", "ja": "〜に即して", "level": "简单", "source": "N1-028"},
     {"name": "067-terashite", "ja": "〜に照らして", "level": "简单", "source": "N1-029"},
     {"name": "068-ikan-da", "ja": "〜いかんだ", "level": "中等", "source": "N1-021"},
-    {"name": "069-ikan-ni-kakawarazu", "ja": "〜いかんにかかわらず（含〜いかんによらず N1-022）", "level": "中等", "source": "N1-023"},
+    {"name": "069-ikan-ni-kakawarazu", "ja": "〜いかんにかかわらず", "note": "顺带讲 〜いかんによらず，即题库 N1-022", "level": "中等", "source": "N1-023"},
     {"name": "070-motte", "ja": "〜をもって", "level": "较难", "source": "N1-010"}
   ]}
 ]

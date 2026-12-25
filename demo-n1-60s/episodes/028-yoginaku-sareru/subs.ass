@@ -10,16 +10,16 @@ Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.30,0:00:03.81,Main,,0,0,0,,{\fnMicrosoft YaHei}一分钟学会一个N1语法：{\fnYu Gothic}を余儀なくされる
-Dialogue: 0,0:00:03.96,0:00:08.37,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是被迫、不得不，常见于新闻和书面语。
-Dialogue: 0,0:00:08.77,0:00:11.77,Main,,0,0,0,,{\fnMicrosoft YaHei}接续很简单，前面直接接名词。
-Dialogue: 0,0:00:11.92,0:00:16.84,Main,,0,0,0,,{\fnMicrosoft YaHei}多是表示动作的名词，比如：{\fnYu Gothic}中止、変更、撤退。
-Dialogue: 0,0:00:17.24,0:00:21.19,Main,,0,0,0,,{\fnYu Gothic}台風の影響で、イベントは中止を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}受台风影响，活动被迫取消。
-Dialogue: 0,0:00:21.34,0:00:24.59,Main,,0,0,0,,{\fnYu Gothic}怪我により、彼は引退を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为受伤，他不得不退役。
-Dialogue: 0,0:00:24.99,0:00:27.75,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，前面不能直接接动词。
-Dialogue: 0,0:00:27.90,0:00:32.15,Main,,0,0,0,,{\fnMicrosoft YaHei}要变成名词，说：{\fnYu Gothic}計画の変更を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}被迫变更计划。
-Dialogue: 0,0:00:32.55,0:00:35.43,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是被迫的一方，用{\fnYu Gothic}される
-Dialogue: 0,0:00:35.58,0:00:37.97,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是原因，用{\fnYu Gothic}させる
-Dialogue: 0,0:00:38.37,0:00:41.25,Main,,0,0,0,,{\fnYu Gothic}地震で、多くの住民が避難を……\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为地震，许多居民被迫避难。
-Dialogue: 0,0:00:41.40,0:00:42.60,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
-Dialogue: 0,0:00:44.90,0:00:49.82,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，居民是被迫的一方，所以用{\fnYu Gothic}余儀なくされた
+Dialogue: 0,0:00:00.30,0:00:02.64,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}を余儀なくされる
+Dialogue: 0,0:00:02.79,0:00:07.20,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是被迫、不得不，常见于新闻和书面语。
+Dialogue: 0,0:00:07.60,0:00:10.60,Main,,0,0,0,,{\fnMicrosoft YaHei}接续很简单，前面直接接名词。
+Dialogue: 0,0:00:10.75,0:00:15.67,Main,,0,0,0,,{\fnMicrosoft YaHei}多是表示动作的名词，比如：{\fnYu Gothic}中止、変更、撤退。
+Dialogue: 0,0:00:16.07,0:00:20.02,Main,,0,0,0,,{\fnYu Gothic}台風の影響で、イベントは中止を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}受台风影响，活动被迫取消。
+Dialogue: 0,0:00:20.18,0:00:23.43,Main,,0,0,0,,{\fnYu Gothic}怪我により、彼は引退を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为受伤，他不得不退役。
+Dialogue: 0,0:00:23.83,0:00:26.58,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，前面不能直接接动词。
+Dialogue: 0,0:00:26.73,0:00:30.98,Main,,0,0,0,,{\fnMicrosoft YaHei}要变成名词，说：{\fnYu Gothic}計画の変更を余儀なくされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}被迫变更计划。
+Dialogue: 0,0:00:31.38,0:00:34.26,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是被迫的一方，用{\fnYu Gothic}される
+Dialogue: 0,0:00:34.41,0:00:36.81,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是原因，用{\fnYu Gothic}させる
+Dialogue: 0,0:00:37.21,0:00:40.08,Main,,0,0,0,,{\fnYu Gothic}地震で、多くの住民が避難を……\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为地震，许多居民被迫避难。
+Dialogue: 0,0:00:40.23,0:00:41.43,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.73,0:00:48.65,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，居民是被迫的一方，所以用{\fnYu Gothic}余儀なくされた

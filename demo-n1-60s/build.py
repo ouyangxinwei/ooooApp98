@@ -9,7 +9,7 @@ build.py —— 由 episodes/<名称>/content.json 生成语法短片，可一�
       python build.py --force          # 全部重新生成（改过 common/video.py 且想应用到旧集时用）
 依赖：仓库根目录 requirements.txt；Chrome 或 Edge；新文案首次配音需联网
 """
-import argparse, asyncio, hashlib, json, re, subprocess, sys, time
+import argparse, asyncio, copy, hashlib, json, re, subprocess, sys, tempfile, time
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -17,11 +17,12 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
-from content import expand
-from video import FF, FONTS, FPS, RATE, Page, lang_of, load_audio, stamp, synthesize, voice_file, write_wav
+from content import expand, plain
+from video import FF, FONTS, FPS, RATE, VOICES, Page, lang_of, load_audio, stamp, synthesize, voice_file, write_wav
 
 BASE = Path(__file__).resolve().parent
 NAME = re.compile(r"(\d{3}[a-z]?)-[a-z0-9]+(-[a-z0-9]+)*")  # 命名规约见 README
+VERSION = 1  # 改了字幕样式、编码参数等会影响成片的代码时加 1，所有语法会重新生成；改提示文字、检查规则等不用动
 TARGET = (40, 120)  # 单条语法的期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
@@ -78,6 +79,76 @@ def build_subtitles(ep, content):
     (ep / "subs.srt").write_text("\n".join(srt), encoding="utf-8")
 
 
+def page_html(content):
+    data = json.dumps(content, ensure_ascii=False).replace("</", "<\\/")
+    return (BASE / "template.html").read_text(encoding="utf-8").replace("__DATA__", data)
+
+
+def load(ep):
+    """读取并检查一条语法的文案，返回 (展开后的内容, 问题列表)；读不出来时内容为 None。"""
+    try:
+        content, problems = expand(json.loads((ep / "content.json").read_text(encoding="utf-8")))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+        return None, [f"content.json 无法读取：{e!r}"]
+    listed = {i["name"]: i["ja"] for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) for i in v["items"]}
+    title = plain(content["title"])
+    if listed.get(ep.name, title) != title:
+        problems.append(f"标题「{title}」和 catalog.json 的「{listed[ep.name]}」不一致")
+    return content, problems
+
+
+def layout_problems(contents):
+    """不配音，用假的时间轴量一遍排版；一个浏览器依次打开所有内容。返回每份内容的问题列表。"""
+    results, page = [], None
+    with tempfile.TemporaryDirectory(prefix="n1-layout-") as tmp:
+        try:
+            for n, content in enumerate(contents):
+                content, t = copy.deepcopy(content), 0
+                for slide in content["slides"]:
+                    slide["start"] = t
+                    for cue in slide["cues"]:
+                        cue["start"], cue["end"] = t, t + 1
+                        t += 1
+                    t += 1  # 翻页前留空，否则量到的是下一页
+                content["total"] = t
+                f = Path(tmp) / f"{n}.html"
+                f.write_text(page_html(content), encoding="utf-8")
+                url = f.as_uri() + "#capture"
+                if page:
+                    page.call("Page.navigate", url=url)
+                    deadline = time.time() + 20
+                    while not page.eval(f"location.pathname.endsWith('/{n}.html') && document.readyState === 'complete' && typeof check === 'function'"):
+                        if time.time() > deadline:
+                            raise RuntimeError("排版检查：页面加载超时")
+                        time.sleep(0.05)
+                    page.eval("document.fonts.ready.then(() => true)")
+                else:
+                    page = Page(url)
+                results.append([f"画面放不下：{x}" for x in page.eval("check()")])
+        finally:
+            if page:
+                page.close()
+    return results
+
+
+def check_all(eps):
+    """检查文案和排版并打印问题；返回 (通过的 [(目录, 内容)], 有问题的目录)。"""
+    loaded = [(ep, *load(ep)) for ep in eps]
+    good = [(ep, content) for ep, content, problems in loaded if not problems]
+    layout = dict(zip([ep for ep, _ in good], layout_problems([content for _, content in good])))
+    ready, failed = [], []
+    for ep, content, problems in loaded:
+        problems = problems or layout[ep]
+        for p in problems:
+            print(f"[{ep.name}] {p}")
+        if problems:
+            failed.append(ep)
+        else:
+            ready.append((ep, content))
+    print(f"检查：{len(ready)} 条通过，{len(failed)} 条有问题")
+    return ready, failed
+
+
 def capture(url, indexes):
     """采集一段连续的帧；画面没变就复用上一张。"""
     page = Page(url)
@@ -111,9 +182,7 @@ def name_warnings(names):
 
 
 def render_video(ep, content):
-    html = (BASE / "template.html").read_text(encoding="utf-8")
-    data = json.dumps(content, ensure_ascii=False).replace("</", "<\\/")
-    (ep / "index.html").write_text(html.replace("__DATA__", data), encoding="utf-8")
+    (ep / "index.html").write_text(page_html(content), encoding="utf-8")
     url = (ep / "index.html").as_uri() + "#capture"
     chunks = np.array_split(range(round(content["total"] * FPS)), WORKERS)
     with ThreadPoolExecutor(WORKERS) as pool:
@@ -130,10 +199,10 @@ def render_video(ep, content):
 
 
 def build_key(ep):
-    h = hashlib.sha1()
-    for f in (ep / "content.json", BASE / "template.html", BASE / "build.py", BASE / "content.py"):
-        h.update(f.read_bytes().replace(b"\r\n", b"\n"))
-    return h.hexdigest()[:12]
+    """只由影响成片的内容决定：展开后的文案、画面模板、音色字体和停顿设置。"""
+    settings = [VERSION, FPS, RATE, VOICES, FONTS, PART_GAP, CUE_GAP, SLIDE_GAP]
+    data = json.dumps([load(ep)[0], settings], ensure_ascii=False, sort_keys=True)
+    return hashlib.sha1((data + (BASE / "template.html").read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
 
 
 def up_to_date(ep):
@@ -170,23 +239,14 @@ def main():
 
     for w in name_warnings([e.name for e in every]):
         print(f"提醒：{w}")
-    failed, ready = [], []
-    for ep in eps:  # 先检查全部内容，有问题就不浪费时间生成
-        try:
-            content, problems = expand(json.loads((ep / "content.json").read_text(encoding="utf-8")))
-        except (OSError, ValueError, KeyError) as e:
-            content, problems = None, [f"content.json 无法读取：{e!r}"]
-        for p in problems:
-            print(f"[{ep.name}] {p}")
-        (failed if problems else ready).append((ep, content))
-    print(f"检查：{len(ready)} 集通过，{len(failed)} 集有问题")
+    ready, failed = check_all(eps)
     if not args.check:
         for ep, content in ready:
             try:
                 build(ep, content)
             except Exception as e:
                 print(f"[{ep.name}] 生成失败：{e}")
-                failed.append((ep, content))
+                failed.append(ep)
     sys.exit(1 if failed else 0)
 
 

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.18,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}をよそに
+Dialogue: 0,0:00:02.33,0:00:07.34,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是不理会别人的感受或周围的状况，自己做自己的。
+Dialogue: 0,0:00:07.74,0:00:09.52,Main,,0,0,0,,{\fnMicrosoft YaHei}前面直接接名词。
+Dialogue: 0,0:00:09.67,0:00:15.61,Main,,0,0,0,,{\fnMicrosoft YaHei}多接表示心情或评价的词，比如：{\fnYu Gothic}心配、反対、期待、批判。
+Dialogue: 0,0:00:16.01,0:00:20.70,Main,,0,0,0,,{\fnYu Gothic}親の心配をよそに、娘は一人で旅に出た。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}女儿不顾父母的担心，独自去旅行了。
+Dialogue: 0,0:00:20.90,0:00:25.24,Main,,0,0,0,,{\fnYu Gothic}住民の反対をよそに、工事が始まった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}工程不顾居民的反对，开工了。
+Dialogue: 0,0:00:25.69,0:00:30.91,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，不理会的是担心、反对这些态度，一般不直接接人。
+Dialogue: 0,0:00:31.06,0:00:36.73,Main,,0,0,0,,{\fnMicrosoft YaHei}要说出具体的态度：{\fnYu Gothic}親の心配をよそに、遊んでばかりいる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不顾父母的担心，整天只知道玩。
+Dialogue: 0,0:00:37.18,0:00:40.94,Main,,0,0,0,,{\fnYu Gothic}にもかかわらず{\fnMicrosoft YaHei}只是客观说明前后不一致。
+Dialogue: 0,0:00:41.09,0:00:44.57,Main,,0,0,0,,{\fnYu Gothic}をよそに{\fnMicrosoft YaHei}强调不当回事，常带批评。
+Dialogue: 0,0:00:44.97,0:00:49.24,Main,,0,0,0,,{\fnYu Gothic}家族の心配……、彼は毎晩飲み歩いている。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他不顾家人的担心，每晚都到处喝酒。
+Dialogue: 0,0:00:49.44,0:00:50.64,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:52.94,0:00:58.02,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，不理会家人的担心，带有批评，用{\fnYu Gothic}をよそに

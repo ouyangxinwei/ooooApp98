@@ -1,8 +1,6 @@
-# Core 01–10 内容卡索引
+# Core 01–22 内容卡索引
 
-**批次：** Stage 3 / Batch 1  
-**状态：** 初稿完成，待逐条语言终校  
-**目标：** 为后续 60 秒教学脚本提供准确、可复核的语法底稿。
+**状态：** 22 张内容卡初稿已建立；全库终校尚未完成。
 
 | ID | 主题 | 文件 |
 |---|---|---|
@@ -16,22 +14,17 @@
 | C1-008 | Wh-Cleft and Pseudo-Cleft | [C1-008.md](./C1-008.md) |
 | C1-009 | Emphatic Auxiliaries | [C1-009.md](./C1-009.md) |
 | C1-010 | Reporting Passives | [C1-010.md](./C1-010.md) |
+| C1-011 | Gerund/Infinitive Meaning Contrasts | [C1-011.md](./C1-011.md) |
+| C1-012 | Complex Complementation | [C1-012.md](./C1-012.md) |
+| C1-013 | Reporting Verb Patterns | [C1-013.md](./C1-013.md) |
+| C1-014 | Participle Clauses | [C1-014.md](./C1-014.md) |
+| C1-015 | Reduced Relative Clauses | [C1-015.md](./C1-015.md) |
+| C1-016 | Advanced Relative Clauses | [C1-016.md](./C1-016.md) |
+| C1-017 | Nominal Relative Clauses | [C1-017.md](./C1-017.md) |
+| C1-018 | Embedded Questions | [C1-018.md](./C1-018.md) |
+| C1-019 | Concession and Contrast | [C1-019.md](./C1-019.md) |
+| C1-020 | Ellipsis and Substitution | [C1-020.md](./C1-020.md) |
+| C1-021 | Unreal Past | [C1-021.md](./C1-021.md) |
+| C1-022 | Mandative Subjunctive | [C1-022.md](./C1-022.md) |
 
-## 统一内容卡字段
-
-每张卡包括：学习目标、结构、核心语义、语域、例句、易错点、辨析练习、答案解析、来源。
-
-## 使用说明
-
-- 本批是**教学内容初稿**，不是已完成的母语级终校或语料频率研究。
-- 例句为项目原创示例，不冒充语料库引文。
-- 参考来源用于核对语法规则与教学范围；如不同来源对语域或变体描述不同，应在卡片中保留说明。
-- 后续脚本必须以审核通过的内容卡为准，不能为了时长删掉会改变句意的限制条件。
-
-## 批次状态
-
-- [x] C1-001 至 C1-010 内容卡初稿
-- [ ] 逐条语法准确性与自然度终校
-- [ ] 例句多样性和语域复核
-- [ ] 练习题答案唯一性复核
-- [ ] 转换为 60 秒视频脚本
+**质量说明：** 所有卡片目前均为内容初稿。C1-002、C1-008、C1-010 已有专项编辑修订；其他卡片仍待完整审核。正式脚本只能基于审核通过的卡片制作。

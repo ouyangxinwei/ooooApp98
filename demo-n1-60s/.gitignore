@@ -1,0 +1,4 @@
+__pycache__/
+*.wav
+*.part
+*.tmp.mp4

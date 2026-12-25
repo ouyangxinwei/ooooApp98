@@ -4,11 +4,13 @@ assemble.py —— 按 catalog.json 把 5 条语法拼成一个视频，并自�
 
 用法：python assemble.py 1            # 生成视频 01；其中没做好或改过的语法会先生成
       python assemble.py 1 --check    # 只检查文案和排版
-产物：videos/n1-01/n1-01.mp4、chapters.txt（每条语法的开始时间，可贴到视频简介）
+产物：videos/n1-01/n1-01.mp4、chapters.txt（每条语法的开始时间，可贴到视频简介）、
+      n1-01.md（社交媒体文字，见 post.py）
 """
 import argparse, json, subprocess, sys, wave
 
 import build as b
+import post
 
 MAX_TOTAL = 360  # 整个视频的期望上限（秒），超出只提醒
 
@@ -76,15 +78,7 @@ def main():
     if problems or args.check:
         sys.exit(1 if problems else 0)
 
-    failed = False
-    for ep, content in ready:
-        if not b.up_to_date(ep):
-            try:
-                b.build(ep, content, (0, 30) if ep == intro else b.TARGET)
-            except Exception as e:  # 先做完其余的，问题一次报全
-                print(f"[{ep.name}] 生成失败：{e}")
-                failed = True
-    if failed:
+    if b.build_all([(ep, content, (0, 30) if ep == intro else b.TARGET) for ep, content in ready if not b.up_to_date(ep)]):
         sys.exit(1)
     out = intro.parent / f"{name}.mp4"
     starts, total = join(out, eps)
@@ -94,6 +88,7 @@ def main():
     print(f"{chapters}\n完成：{out.relative_to(b.BASE)}，片长 {int(total) // 60} 分 {int(total) % 60:02} 秒")
     if total > MAX_TOTAL:
         print(f"提醒：超过 {MAX_TOTAL // 60} 分钟")
+    print("文字：" + post.export(args.no)[1])
 
 
 if __name__ == "__main__":

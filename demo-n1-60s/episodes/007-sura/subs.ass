@@ -11,15 +11,15 @@ Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.30,0:00:01.92,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}すら
-Dialogue: 0,0:00:02.07,0:00:05.24,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是连什么都，后面多接否定。
-Dialogue: 0,0:00:05.64,0:00:07.04,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词。
-Dialogue: 0,0:00:07.19,0:00:09.95,Main,,0,0,0,,{\fnMicrosoft YaHei}强调主语时，常说{\fnYu Gothic}ですら。
-Dialogue: 0,0:00:10.35,0:00:12.93,Main,,0,0,0,,{\fnYu Gothic}忙しくて、寝る時間すらない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}忙得连睡觉的时间都没有。
-Dialogue: 0,0:00:13.08,0:00:15.90,Main,,0,0,0,,{\fnYu Gothic}専門家ですら、答えられなかった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}连专家都没能答上来。
-Dialogue: 0,0:00:16.30,0:00:19.61,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，“只要就”的意思，不能用{\fnYu Gothic}すら。
-Dialogue: 0,0:00:19.76,0:00:23.60,Main,,0,0,0,,{\fnMicrosoft YaHei}这时要用{\fnYu Gothic}さえ：{\fnYu Gothic}お金さえあれば、幸せだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只要有钱就幸福。
-Dialogue: 0,0:00:24.00,0:00:26.47,Main,,0,0,0,,{\fnYu Gothic}さえ{\fnMicrosoft YaHei}口语和书面都常用。
-Dialogue: 0,0:00:26.62,0:00:29.41,Main,,0,0,0,,{\fnYu Gothic}すら{\fnMicrosoft YaHei}更书面，语气也更强。
-Dialogue: 0,0:00:29.81,0:00:32.46,Main,,0,0,0,,{\fnYu Gothic}足が痛くて、立つこと……できない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}脚疼得连站都站不起来。
-Dialogue: 0,0:00:32.61,0:00:33.81,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
-Dialogue: 0,0:00:36.11,0:00:40.96,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，站立是极端的例子，不是数量，用{\fnYu Gothic}すら
+Dialogue: 0,0:00:02.07,0:00:05.27,Main,,0,0,0,,{\fnMicrosoft YaHei}它举出极端的例子，后面多接否定。
+Dialogue: 0,0:00:05.67,0:00:07.07,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词。
+Dialogue: 0,0:00:07.22,0:00:09.98,Main,,0,0,0,,{\fnMicrosoft YaHei}强调主语时，常说{\fnYu Gothic}ですら。
+Dialogue: 0,0:00:10.38,0:00:13.76,Main,,0,0,0,,{\fnYu Gothic}忙しくて、寝る時間すらない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}忙得连睡觉的时间都没有。
+Dialogue: 0,0:00:13.96,0:00:17.58,Main,,0,0,0,,{\fnYu Gothic}専門家ですら、答えられなかった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}连专家都没能答上来。
+Dialogue: 0,0:00:18.03,0:00:22.26,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，表示“只要有”的条件时，不能用{\fnYu Gothic}すら。
+Dialogue: 0,0:00:22.41,0:00:27.05,Main,,0,0,0,,{\fnMicrosoft YaHei}这时要用{\fnYu Gothic}さえ：{\fnYu Gothic}お金さえあれば、幸せだ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只要有钱就幸福。
+Dialogue: 0,0:00:27.50,0:00:29.97,Main,,0,0,0,,{\fnYu Gothic}さえ{\fnMicrosoft YaHei}口语和书面都常用。
+Dialogue: 0,0:00:30.12,0:00:32.92,Main,,0,0,0,,{\fnYu Gothic}すら{\fnMicrosoft YaHei}更书面，语气也更强。
+Dialogue: 0,0:00:33.32,0:00:36.77,Main,,0,0,0,,{\fnYu Gothic}足が痛くて、立つこと……できない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}脚疼得连站都站不起来。
+Dialogue: 0,0:00:36.97,0:00:38.17,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:40.47,0:00:45.32,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，站立是极端的例子，不是数量，用{\fnYu Gothic}すら

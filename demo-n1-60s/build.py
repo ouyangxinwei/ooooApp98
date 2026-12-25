@@ -22,10 +22,11 @@ from video import FF, FONTS, FPS, RATE, VOICES, Page, lang_of, load_audio, stamp
 
 BASE = Path(__file__).resolve().parent
 NAME = re.compile(r"(\d{3}[a-z]?)-[a-z0-9]+(-[a-z0-9]+)*")  # 命名规约见 README
-VERSION = 1  # 改了字幕样式、编码参数等会影响成片的代码时加 1，所有语法会重新生成；改提示文字、检查规则等不用动
+VERSION = 2  # 改了字幕样式、编码参数等会影响成片的代码时加 1，所有语法会重新生成；改提示文字、检查规则等不用动
 TARGET = (40, 120)  # 单条语法的期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
+READ_GAP = 1.2  # 带翻译的日语句子读完后的停顿秒数，留给观众看翻译
 
 
 def build_timeline(ep, content):
@@ -41,7 +42,9 @@ def build_timeline(ep, content):
                 clips.append((t, audio))
                 t += len(audio) / RATE
             cue["end"] = round(t, 3)
-            t += cue.get("pause", CUE_GAP)
+            pause = cue.get("pause", READ_GAP if cue.get("tr") else CUE_GAP)
+            cue["hold"] = min(pause, 1.0) if cue.get("tr") else 0.2  # 字幕在读完后多留的秒数
+            t += pause
         t += SLIDE_GAP - CUE_GAP
     content["slides"][0]["start"] = 0
     content["total"] = round(t, 3)
@@ -73,8 +76,8 @@ def build_subtitles(ep, content):
         if c.get("tr"):
             line += f"\\N{{\\fn{FONTS['zh']}\\fs40\\b0\\c&HD8E2F4&}}{c['tr']}"
             plain += "\n" + c["tr"]
-        ass.append(f"Dialogue: 0,{stamp(c['start'])},{stamp(c['end'] + 0.2)},Main,,0,0,0,,{line}")
-        srt.append(f"{n}\n{stamp(c['start'], True)} --> {stamp(c['end'] + 0.2, True)}\n{plain}\n")
+        ass.append(f"Dialogue: 0,{stamp(c['start'])},{stamp(c['end'] + c['hold'])},Main,,0,0,0,,{line}")
+        srt.append(f"{n}\n{stamp(c['start'], True)} --> {stamp(c['end'] + c['hold'], True)}\n{plain}\n")
     (ep / "subs.ass").write_text("\n".join(ass) + "\n", encoding="utf-8")
     (ep / "subs.srt").write_text("\n".join(srt), encoding="utf-8")
 
@@ -200,7 +203,7 @@ def render_video(ep, content):
 
 def build_key(ep):
     """只由影响成片的内容决定：展开后的文案、画面模板、音色字体和停顿设置。"""
-    settings = [VERSION, FPS, RATE, VOICES, FONTS, PART_GAP, CUE_GAP, SLIDE_GAP]
+    settings = [VERSION, FPS, RATE, VOICES, FONTS, PART_GAP, CUE_GAP, SLIDE_GAP, READ_GAP]
     data = json.dumps([load(ep)[0], settings], ensure_ascii=False, sort_keys=True)
     return hashlib.sha1((data + (BASE / "template.html").read_text(encoding="utf-8")).encode("utf-8")).hexdigest()[:12]
 
@@ -213,9 +216,13 @@ def up_to_date(ep):
     return final_path(ep).exists() and done == build_key(ep)
 
 
-def build(ep, content, target=TARGET):
-    began = time.time()
+def make_voice(ep, content):
     asyncio.run(synthesize(ep, [p for s in content["slides"] for c in s["cues"] for p in c["parts"]]))
+
+
+def build(ep, content, target=TARGET):
+    """配音就绪后生成一条语法。"""
+    began = time.time()
     build_timeline(ep, content)
     build_subtitles(ep, content)
     render_video(ep, content)
@@ -226,6 +233,21 @@ def build(ep, content, target=TARGET):
     print(f"完成：{ep.name}，片长 {content['total']:.1f} 秒，生成用时 {time.time() - began:.0f} 秒")
     if not target[0] <= content["total"] <= target[1]:
         print(f"提醒：片长不在 {target[0]}～{target[1]} 秒之间")
+
+
+def build_all(jobs):
+    """依次生成 [(目录, 内容, 期望时长)]；录画面时后台准备后面几条的配音。一条出错不影响其余，返回失败的目录。"""
+    failed = []
+    with ThreadPoolExecutor(1) as pool:
+        voices = [pool.submit(make_voice, ep, content) for ep, content, _ in jobs]
+        for (ep, content, target), voice in zip(jobs, voices):
+            try:
+                voice.result()
+                build(ep, content, target)
+            except Exception as e:
+                print(f"[{ep.name}] 生成失败：{e}")
+                failed.append(ep)
+    return failed
 
 
 def main():
@@ -241,12 +263,7 @@ def main():
         print(f"提醒：{w}")
     ready, failed = check_all(eps)
     if not args.check:
-        for ep, content in ready:
-            try:
-                build(ep, content)
-            except Exception as e:
-                print(f"[{ep.name}] 生成失败：{e}")
-                failed.append(ep)
+        failed += build_all([(ep, content, TARGET) for ep, content in ready])
     sys.exit(1 if failed else 0)
 
 

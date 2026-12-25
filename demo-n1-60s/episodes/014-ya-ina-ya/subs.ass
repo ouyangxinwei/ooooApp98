@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.17,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}や否や
+Dialogue: 0,0:00:02.32,0:00:06.05,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是前面一发生，后面马上跟着发生。
+Dialogue: 0,0:00:06.45,0:00:09.99,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词原形，有时只说一个{\fnYu Gothic}や。
+Dialogue: 0,0:00:10.39,0:00:14.28,Main,,0,0,0,,{\fnYu Gothic}店が開くや否や、客が押し寄せた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}店门一开，顾客就蜂拥而至。
+Dialogue: 0,0:00:14.48,0:00:18.72,Main,,0,0,0,,{\fnYu Gothic}その本は発売されるや否や、売り切れた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那本书一发售，就卖光了。
+Dialogue: 0,0:00:19.17,0:00:21.95,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，前面不能用{\fnYu Gothic}た{\fnMicrosoft YaHei}形。
+Dialogue: 0,0:00:22.10,0:00:27.36,Main,,0,0,0,,{\fnMicrosoft YaHei}要用动词原形：{\fnYu Gothic}空港に着くや否や、電話が鳴った。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}一到机场，电话就响了。
+Dialogue: 0,0:00:27.81,0:00:29.84,Main,,0,0,0,,{\fnYu Gothic}なり{\fnMicrosoft YaHei}前后是同一个人。
+Dialogue: 0,0:00:29.99,0:00:32.20,Main,,0,0,0,,{\fnYu Gothic}や否や{\fnMicrosoft YaHei}前后可以不同。
+Dialogue: 0,0:00:32.60,0:00:35.89,Main,,0,0,0,,{\fnYu Gothic}幕が上がる……、拍手が起こった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}幕布一升起，就响起了掌声。
+Dialogue: 0,0:00:36.09,0:00:37.30,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:39.60,0:00:44.54,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，幕布和掌声，前后主语不同，用{\fnYu Gothic}や否や

@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.68,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}てからというもの
+Dialogue: 0,0:00:02.83,0:00:07.53,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是自从某事以后，情况变了，而且一直持续。
+Dialogue: 0,0:00:07.93,0:00:12.57,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词的{\fnYu Gothic}て{\fnMicrosoft YaHei}形，最后的{\fnYu Gothic}は{\fnMicrosoft YaHei}可以省略。
+Dialogue: 0,0:00:12.97,0:00:17.52,Main,,0,0,0,,{\fnYu Gothic}子どもが生まれてからというもの、毎日が忙しい。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}自从孩子出生以后，每天都很忙。
+Dialogue: 0,0:00:17.72,0:00:21.91,Main,,0,0,0,,{\fnYu Gothic}彼女は留学してからというもの、明るくなった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}自从留学以后，她变得开朗了。
+Dialogue: 0,0:00:22.36,0:00:25.80,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面不能接只发生一次的事。
+Dialogue: 0,0:00:25.96,0:00:31.05,Main,,0,0,0,,{\fnMicrosoft YaHei}要接持续的状态：{\fnYu Gothic}引っ越してからというもの、よく眠れる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}自从搬家以后，一直睡得很好。
+Dialogue: 0,0:00:31.50,0:00:33.77,Main,,0,0,0,,{\fnYu Gothic}てから{\fnMicrosoft YaHei}只说先后顺序。
+Dialogue: 0,0:00:33.92,0:00:38.03,Main,,0,0,0,,{\fnYu Gothic}てからというもの{\fnMicrosoft YaHei}强调从此变了，并一直持续。
+Dialogue: 0,0:00:38.43,0:00:42.22,Main,,0,0,0,,{\fnYu Gothic}スマホを買って……、本を読まなくなった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}自从买了手机，就不再看书了。
+Dialogue: 0,0:00:42.42,0:00:43.62,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.92,0:00:50.41,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，变化一直持续，用{\fnYu Gothic}てからというもの

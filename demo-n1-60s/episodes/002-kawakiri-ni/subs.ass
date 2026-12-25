@@ -14,12 +14,12 @@ Dialogue: 0,0:00:00.30,0:00:02.47,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\
 Dialogue: 0,0:00:02.62,0:00:06.30,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是以某事为开端，后面接连展开。
 Dialogue: 0,0:00:06.70,0:00:10.30,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，也可以说{\fnYu Gothic}を皮切りとして。
 Dialogue: 0,0:00:10.46,0:00:15.75,Main,,0,0,0,,{\fnMicrosoft YaHei}多接第一场活动或第一个动作，比如：{\fnYu Gothic}東京公演、発言。
-Dialogue: 0,0:00:16.15,0:00:20.06,Main,,0,0,0,,{\fnYu Gothic}東京公演を皮切りに、全国ツアーが始まる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}以东京演出为开端，全国巡演即将开始。
-Dialogue: 0,0:00:20.21,0:00:23.98,Main,,0,0,0,,{\fnYu Gothic}彼の発言を皮切りに、次々と意見が出た。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从他的发言开始，大家纷纷提出意见。
-Dialogue: 0,0:00:24.38,0:00:27.90,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面只发生一件事，就不能用。
-Dialogue: 0,0:00:28.05,0:00:32.92,Main,,0,0,0,,{\fnMicrosoft YaHei}要有接连的发展：{\fnYu Gothic}大阪を皮切りに、各地に店を出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从大阪开始，陆续在各地开了店。
-Dialogue: 0,0:00:33.32,0:00:36.99,Main,,0,0,0,,{\fnYu Gothic}をきっかけに{\fnMicrosoft YaHei}是契机，因为它发生了变化。
-Dialogue: 0,0:00:37.14,0:00:40.97,Main,,0,0,0,,{\fnYu Gothic}を皮切りに{\fnMicrosoft YaHei}是开端，同类的事接着发生。
-Dialogue: 0,0:00:41.37,0:00:44.68,Main,,0,0,0,,{\fnYu Gothic}札幌を……、全国で展覧会が開かれる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从札幌开始，将在全国举办展览。
-Dialogue: 0,0:00:44.83,0:00:46.03,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
-Dialogue: 0,0:00:48.33,0:00:53.38,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，展览从札幌起接连举办，用{\fnYu Gothic}皮切りに
+Dialogue: 0,0:00:16.15,0:00:20.86,Main,,0,0,0,,{\fnYu Gothic}東京公演を皮切りに、全国ツアーが始まる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}以东京演出为开端，全国巡演即将开始。
+Dialogue: 0,0:00:21.06,0:00:25.63,Main,,0,0,0,,{\fnYu Gothic}彼の発言を皮切りに、次々と意見が出た。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从他的发言开始，大家纷纷提出意见。
+Dialogue: 0,0:00:26.08,0:00:29.60,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面只发生一件事，就不能用。
+Dialogue: 0,0:00:29.75,0:00:35.42,Main,,0,0,0,,{\fnMicrosoft YaHei}要有接连的发展：{\fnYu Gothic}大阪を皮切りに、各地に店を出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从大阪开始，陆续在各地开了店。
+Dialogue: 0,0:00:35.87,0:00:39.54,Main,,0,0,0,,{\fnYu Gothic}をきっかけに{\fnMicrosoft YaHei}是契机，因为它发生了变化。
+Dialogue: 0,0:00:39.69,0:00:43.52,Main,,0,0,0,,{\fnYu Gothic}を皮切りに{\fnMicrosoft YaHei}是开端，同类的事接着发生。
+Dialogue: 0,0:00:43.92,0:00:48.03,Main,,0,0,0,,{\fnYu Gothic}札幌を……、全国で展覧会が開かれる。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}从札幌开始，将在全国举办展览。
+Dialogue: 0,0:00:48.23,0:00:49.43,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:51.73,0:00:56.78,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，展览从札幌起接连举办，用{\fnYu Gothic}皮切りに

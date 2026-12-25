@@ -2,7 +2,7 @@
 """
 post.py —— 把一个视频里的文字整理成适合发社交媒体的 md（无注音、无空行），并统计字数。
 
-用法：python post.py 1      # 生成 videos/n1-01/n1-01.md
+生成视频时会自动运行；也可以单独用：python post.py 1      # 生成 videos/n1-01/n1-01.md
 """
 import json, re, sys
 from pathlib import Path
@@ -38,8 +38,8 @@ def grammar(no, raw):
     return out, quiz, answer
 
 
-def main():
-    no = int(sys.argv[1])
+def export(no):
+    """写入 md，返回 (全文, 字数说明)。"""
     video = next(v for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) if v["no"] == no)
     lines, quizzes, answers = [f"日语N1语法 第{no}期：{video['theme']}"], [], []
     for i, item in enumerate(video["items"]):
@@ -53,9 +53,8 @@ def main():
     out.parent.mkdir(parents=True, exist_ok=True)
     result = "\n".join(lines)
     out.write_text("  \n".join(lines) + "\n", encoding="utf-8")  # 行尾两个空格：md 预览里才会换行
-    print(result)
-    print(f"---\n{out.relative_to(BASE)}：{len(''.join(result.split()))} 字（不含空格换行），{len(result)} 字符（全部计入），{len(lines)} 行")
+    return result, (f"{out.relative_to(BASE)}：{len(''.join(result.split()))} 字（不含空格换行），{len(result)} 字符（全部计入），{len(lines)} 行")
 
 
 if __name__ == "__main__":
-    main()
+    print("\n---\n".join(export(int(sys.argv[1]))))

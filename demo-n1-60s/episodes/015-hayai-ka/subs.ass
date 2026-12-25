@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.35,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}が早いか
+Dialogue: 0,0:00:02.50,0:00:06.15,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是动作接得很快，强调几乎同时。
+Dialogue: 0,0:00:06.55,0:00:10.33,Main,,0,0,0,,{\fnMicrosoft YaHei}前面多接动词原形，后面多用过去式。
+Dialogue: 0,0:00:10.73,0:00:14.97,Main,,0,0,0,,{\fnYu Gothic}彼は布団に入るが早いか、眠ってしまった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他一钻进被窝就睡着了。
+Dialogue: 0,0:00:15.17,0:00:19.35,Main,,0,0,0,,{\fnYu Gothic}チャイムが鳴るが早いか、彼は席を立った。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}铃声刚响，他就离开了座位。
+Dialogue: 0,0:00:19.80,0:00:22.83,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面不能接命令或请求。
+Dialogue: 0,0:00:22.98,0:00:27.53,Main,,0,0,0,,{\fnMicrosoft YaHei}这时用{\fnYu Gothic}たらすぐ：{\fnYu Gothic}起きたらすぐ、出かけなさい。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}起床后马上出门。
+Dialogue: 0,0:00:27.98,0:00:31.53,Main,,0,0,0,,{\fnMicrosoft YaHei}最后总结一下，{\fnYu Gothic}そばから{\fnMicrosoft YaHei}是反复发生。
+Dialogue: 0,0:00:31.68,0:00:34.34,Main,,0,0,0,,{\fnYu Gothic}なり{\fnMicrosoft YaHei}是同一个人，出人意料。
+Dialogue: 0,0:00:34.74,0:00:38.02,Main,,0,0,0,,{\fnYu Gothic}や否や{\fnMicrosoft YaHei}主语可以不同，紧接着发生。
+Dialogue: 0,0:00:38.17,0:00:41.95,Main,,0,0,0,,{\fnYu Gothic}が早いか{\fnMicrosoft YaHei}和它很像，更强调几乎同时。
+Dialogue: 0,0:00:42.35,0:00:45.64,Main,,0,0,0,,{\fnYu Gothic}彼はパンをつかむ……、走り出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他一抓起面包，就跑了出去。
+Dialogue: 0,0:00:45.84,0:00:47.04,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:49.34,0:00:54.22,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，只发生一次，动作很快，用{\fnYu Gothic}が早いか

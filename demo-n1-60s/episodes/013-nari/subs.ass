@@ -1,0 +1,24 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:01.88,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}なり
+Dialogue: 0,0:00:02.03,0:00:05.51,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是刚一做完，就突然做了另一件事。
+Dialogue: 0,0:00:05.91,0:00:09.27,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接动词原形，后面多用过去式。
+Dialogue: 0,0:00:09.67,0:00:13.90,Main,,0,0,0,,{\fnYu Gothic}彼は部屋に入るなり、大声で笑い出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他一进房间，就大声笑了起来。
+Dialogue: 0,0:00:14.10,0:00:17.94,Main,,0,0,0,,{\fnYu Gothic}母は電話を切るなり、家を飛び出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}妈妈一挂电话，就冲出了家门。
+Dialogue: 0,0:00:18.39,0:00:20.88,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，前后不能是不同的人。
+Dialogue: 0,0:00:21.03,0:00:26.62,Main,,0,0,0,,{\fnMicrosoft YaHei}要是同一个人的动作：{\fnYu Gothic}先生は来るなり、窓を全部開けた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}老师一来，就把窗户全打开了。
+Dialogue: 0,0:00:27.07,0:00:29.28,Main,,0,0,0,,{\fnYu Gothic}そばから{\fnMicrosoft YaHei}是反复发生。
+Dialogue: 0,0:00:29.43,0:00:32.32,Main,,0,0,0,,{\fnYu Gothic}なり{\fnMicrosoft YaHei}是只有这一次，出人意料。
+Dialogue: 0,0:00:32.72,0:00:35.93,Main,,0,0,0,,{\fnYu Gothic}彼女は手紙を読む……、泣き出した。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她一读信，就哭了起来。
+Dialogue: 0,0:00:36.13,0:00:37.33,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:39.63,0:00:43.83,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，同一个人，只发生一次，用{\fnYu Gothic}なり

@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.12,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ところを
+Dialogue: 0,0:00:02.26,0:00:06.05,Main,,0,0,0,,{\fnMicrosoft YaHei}它有两种用法，第一种是客套话，很常用。
+Dialogue: 0,0:00:06.45,0:00:11.35,Main,,0,0,0,,{\fnMicrosoft YaHei}用法一，在对方不方便的时候打扰，表示歉意或感谢。
+Dialogue: 0,0:00:11.50,0:00:15.72,Main,,0,0,0,,{\fnMicrosoft YaHei}常见的说法有：{\fnYu Gothic}お忙しいところを、お休みのところを。
+Dialogue: 0,0:00:16.12,0:00:19.70,Main,,0,0,0,,{\fnYu Gothic}お忙しいところを、ありがとうございます。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}百忙之中，非常感谢。
+Dialogue: 0,0:00:19.90,0:00:23.46,Main,,0,0,0,,{\fnYu Gothic}お休みのところを、失礼いたします。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}在您休息的时候打扰了。
+Dialogue: 0,0:00:23.90,0:00:28.04,Main,,0,0,0,,{\fnMicrosoft YaHei}用法二，正当某个状态时，受到了别人的动作。
+Dialogue: 0,0:00:28.18,0:00:32.06,Main,,0,0,0,,{\fnMicrosoft YaHei}后面常接：{\fnYu Gothic}見つかる、助けられる、起こされる。
+Dialogue: 0,0:00:32.46,0:00:36.08,Main,,0,0,0,,{\fnYu Gothic}寝ているところを、電話で起こされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}睡得正香时，被电话吵醒了。
+Dialogue: 0,0:00:36.28,0:00:39.98,Main,,0,0,0,,{\fnYu Gothic}危ないところを、友人に助けられた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}危急关头，被朋友救了。
+Dialogue: 0,0:00:40.43,0:00:44.15,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，直接对这个人做动作时，不用{\fnYu Gothic}に。
+Dialogue: 0,0:00:44.30,0:00:48.94,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnYu Gothic}を：{\fnYu Gothic}寝ているところを、母に起こされた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正在睡觉时，被妈妈叫醒了。
+Dialogue: 0,0:00:49.39,0:00:52.12,Main,,0,0,0,,{\fnYu Gothic}ところに{\fnMicrosoft YaHei}，后面是另一件事发生了。
+Dialogue: 0,0:00:52.27,0:00:55.66,Main,,0,0,0,,{\fnYu Gothic}ところを{\fnMicrosoft YaHei}，后面的动作直接作用于这个人。
+Dialogue: 0,0:00:56.06,0:00:59.58,Main,,0,0,0,,{\fnYu Gothic}居眠りしている……、先生に見つかった。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正在打瞌睡时，被老师发现了。
+Dialogue: 0,0:00:59.78,0:01:00.98,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:01:03.28,0:01:07.65,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，正当打瞌睡时被发现，用{\fnYu Gothic}ところを

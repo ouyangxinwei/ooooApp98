@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.01,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}ものを
+Dialogue: 0,0:00:02.16,0:00:05.54,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是明明可以更好，却没有那样做。
+Dialogue: 0,0:00:05.94,0:00:07.59,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接普通形。
+Dialogue: 0,0:00:07.74,0:00:11.78,Main,,0,0,0,,{\fnMicrosoft YaHei}常和{\fnYu Gothic}ば{\fnMicrosoft YaHei}搭配，先假设，再表示惋惜。
+Dialogue: 0,0:00:12.18,0:00:16.53,Main,,0,0,0,,{\fnYu Gothic}早く言えば手伝ったものを、なぜ黙っていたの。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}早点说我就帮忙了，你为什么不吭声呢？
+Dialogue: 0,0:00:16.73,0:00:20.95,Main,,0,0,0,,{\fnYu Gothic}薬を飲めば治るものを、彼は飲もうとしない。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}明明吃药就能好，他却不肯吃。
+Dialogue: 0,0:00:21.40,0:00:24.62,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，没有遗憾或不满时，不能用。
+Dialogue: 0,0:00:24.77,0:00:30.56,Main,,0,0,0,,{\fnMicrosoft YaHei}普通的转折，用{\fnYu Gothic}が{\fnMicrosoft YaHei}就好：{\fnYu Gothic}高かったが、満足している。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}虽然贵，但很满意。
+Dialogue: 0,0:00:31.01,0:00:34.08,Main,,0,0,0,,{\fnYu Gothic}のに{\fnMicrosoft YaHei}是日常说法，使用范围广。
+Dialogue: 0,0:00:34.23,0:00:37.54,Main,,0,0,0,,{\fnYu Gothic}ものを{\fnMicrosoft YaHei}更书面，遗憾或责备更强。
+Dialogue: 0,0:00:37.94,0:00:41.94,Main,,0,0,0,,{\fnYu Gothic}一言謝れば許した……、彼は黙っていた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只要道个歉我就原谅了，他却不吭声。
+Dialogue: 0,0:00:42.14,0:00:43.34,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.64,0:00:50.36,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，前面有假设，后面是不满，用{\fnYu Gothic}ものを

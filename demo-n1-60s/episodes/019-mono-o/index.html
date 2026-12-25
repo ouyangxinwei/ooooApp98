@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- 画面模板：build.py 会在此填入内容和时间轴。画面只由 render(t) 决定，便于逐帧采集；直接打开会自动播放（无声）。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>JLPT N1</title>
+<style>
+  :root{--bg:#0e1524;--panel:#1a2540;--text:#eef2fa;--muted:#a9b6d0;--accent:#6fb1ff;--good:#45d497;--bad:#f58080;--gold:#f7cb63;--border:#2f4068}
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:var(--text);
+    font-family:"Microsoft YaHei",sans-serif;background:radial-gradient(1300px 800px at 75% -10%,#20335f,var(--bg))}
+  [lang=ja]{font-family:"Yu Gothic","Meiryo",sans-serif;font-weight:700}
+  header{display:flex;align-items:center;padding:44px 90px 24px;font-size:34px}
+  header .tag{margin-left:32px;color:var(--accent);font-size:28px}
+  #no{margin-left:auto;color:var(--muted);font-size:28px}
+  .progress{height:8px;margin:0 90px;background:#22304f;border-radius:4px;overflow:hidden}
+  #bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--good))}
+  .slide{position:absolute;left:90px;right:90px;top:165px;height:690px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+  h2{margin:0;font-size:52px;color:var(--accent)}
+  rt{font-size:.42em;font-weight:500;color:var(--muted)}
+  b{color:var(--gold)}
+  .zh{font-size:38px;color:var(--muted);margin-top:16px}
+  .hero .ja{font-size:120px;line-height:1.6}
+  .hero .zh{font-size:46px}
+  .chips{display:flex;gap:28px}
+  .chips span{background:var(--panel);border:2px solid var(--border);border-radius:60px;padding:16px 46px;font-size:42px;line-height:1.6}
+  .formula{display:flex;align-items:center;gap:36px;font-size:76px;line-height:1.7}
+  .formula>*{background:var(--panel);border:2px solid var(--border);border-radius:24px;padding:20px 56px}
+  .formula i{background:none;border:0;padding:0;font-style:normal;color:var(--muted)}
+  .card{background:var(--panel);border-left:10px solid var(--accent);border-radius:20px;padding:24px 48px 30px}
+  .card .ja{font-size:58px;line-height:1.75}
+  .wrong{border-color:var(--bad)} .wrong .ja{color:var(--bad)}
+  .right{border-color:var(--good)} .right .ja{color:var(--good)}
+  .list div{font-size:50px;line-height:1.55;padding:10px 0;border-bottom:2px solid var(--border)}
+  .list i{display:inline-block;width:90px;font-style:normal;color:var(--accent)}
+  .options{display:flex;gap:40px}
+  .options div{flex:1;background:var(--panel);border:4px solid var(--border);border-radius:20px;padding:18px 48px;font-size:54px;line-height:1.75}
+  .options .ok{border-color:var(--good);color:var(--good)}
+</style>
+</head>
+<body>
+<header><span lang="ja" id="title"></span><span class="tag" id="tag"></span><span id="no"></span></header>
+<div class="progress"><div id="bar"></div></div>
+<div id="slides"></div>
+<script>
+const DATA = {"title": "〜ものを", "tag": "JLPT N1 语法", "slides": [{"heading": "明明……，却……", "blocks": [{"type": "hero", "cue": 0, "ja": "〜ものを", "zh": "对没能实现的事感到遗憾或不满"}, {"type": "chips", "cue": 1, "items": ["遗憾或责备", "多和假设搭配"], "ja": false}], "cues": [{"parts": [{"zh": "N1语法："}, {"ja": "ものを"}], "start": 0.3, "end": 1.808, "hold": 0.2}, {"parts": [{"zh": "意思是明明可以更好，却没有那样做。"}], "start": 2.158, "end": 5.337, "hold": 0.2}], "start": 0}, {"heading": "接续", "blocks": [{"type": "formula", "cue": 0, "left": "普通形", "right": "ものを"}, {"type": "pair", "cue": 1, "ja": "〜**ば**〜**ものを**", "zh": "要是……就……了，却……"}], "cues": [{"parts": [{"zh": "前面接普通形。"}], "start": 5.937, "end": 7.387, "hold": 0.2}, {"parts": [{"zh": "常和"}, {"ja": "ば"}, {"zh": "搭配，先假设，再表示惋惜。"}], "start": 7.737, "end": 11.579, "hold": 0.2}], "start": 5.937}, {"heading": "例句", "blocks": [{"type": "example", "cue": 0, "ja": "{早|はや}く{言|い}えば{手伝|てつだ}った**ものを**、なぜ{黙|だま}っていたの。", "zh": "早点说我就帮忙了，你为什么不吭声呢？"}, {"type": "example", "cue": 1, "ja": "{薬|くすり}を{飲|の}めば{治|なお}る**ものを**、{彼|かれ}は{飲|の}もうとしない。", "zh": "明明吃药就能好，他却不肯吃。"}], "cues": [{"parts": [{"ja": "早く言えば手伝ったものを、なぜ黙っていたの。"}], "tr": "早点说我就帮忙了，你为什么不吭声呢？", "start": 12.179, "end": 15.532, "hold": 1.0}, {"parts": [{"ja": "薬を飲めば治るものを、彼は飲もうとしない。"}], "tr": "明明吃药就能好，他却不肯吃。", "start": 16.732, "end": 19.946, "hold": 1.0}], "start": 12.179}, {"heading": "易错点：没有遗憾就不能用", "blocks": [{"type": "wrong", "cue": 0, "ja": "{高|たか}かったものを、{満足|まんぞく}している。"}, {"type": "right", "cue": 1, "ja": "{高|たか}かった**が**、{満足|まんぞく}している。", "zh": "虽然贵，但很满意。"}], "cues": [{"parts": [{"zh": "注意，没有遗憾或不满时，不能用。"}], "start": 21.396, "end": 24.421, "hold": 0.2}, {"parts": [{"zh": "普通的转折，用"}, {"ja": "が"}, {"zh": "就好："}, {"ja": "高かったが、満足している。"}], "tr": "虽然贵，但很满意。", "start": 24.771, "end": 29.561, "hold": 1.0}], "start": 21.396}, {"heading": "和 のに 的区别", "blocks": [{"type": "pair", "cue": 0, "ja": "〜**のに**", "zh": "日常说法，使用范围广"}, {"type": "pair", "cue": 1, "ja": "〜**ものを**", "zh": "更书面，遗憾或责备更强"}], "cues": [{"parts": [{"ja": "のに"}, {"zh": "是日常说法，使用范围广。"}], "start": 31.011, "end": 33.883, "hold": 0.2}, {"parts": [{"ja": "ものを"}, {"zh": "更书面，遗憾或责备更强。"}], "start": 34.233, "end": 37.339, "hold": 0.2}], "start": 31.011}, {"heading": "小练习", "blocks": [{"type": "example", "cue": 0, "ja": "{一言|ひとこと}{謝|あやま}れば{許|ゆる}した（　　　）、{彼|かれ}は{黙|だま}っていた。", "zh": "只要道个歉我就原谅了，他却不吭声。"}, {"type": "options", "cue": 1, "items": ["A　といえども", "B　ものを"], "answer": 1, "answerCue": 2}], "cues": [{"parts": [{"ja": "一言謝れば許した……、彼は黙っていた。", "read": "ひとこと謝れば許した……、彼は黙っていた。"}], "tr": "只要道个歉我就原谅了，他却不吭声。", "start": 37.939, "end": 40.944, "hold": 1.0}, {"parts": [{"zh": "该选哪一个？"}], "pause": 2.5, "start": 42.144, "end": 43.144, "hold": 0.2}, {"parts": [{"zh": "答案是B，前面有假设，后面是不满，用"}, {"ja": "ものを"}], "pause": 1.2, "start": 45.644, "end": 50.159, "hold": 0.2}], "start": 37.939}], "total": 51.609};
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+// {漢字|かな} -> 注音；**文字** -> 强调
+const fmt = s => esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const ja = s => `<div class="ja" lang="ja">${fmt(s)}</div>`;
+const zh = s => s ? `<div class="zh">${fmt(s)}</div>` : "";
+const mark = {wrong: "✗ ", right: "✓ "};
+function block(b) {
+  if (b.type === "hero") return `<div class="hero">${ja(b.ja)}${zh(b.zh)}</div>`;
+  if (b.type === "chips") return `<div class="chips"${b.ja ? ' lang="ja"' : ""}>${b.items.map(x => `<span>${fmt(x)}</span>`).join("")}</div>`;
+  if (b.type === "formula") return `<div class="formula"><span>${fmt(b.left)}</span><i>+</i><span lang="ja">${fmt(b.right)}</span></div>`;
+  if (b.type === "list") return `<div class="list" lang="ja">${b.items.map((x, i) => `<div><i>${i + 1}</i>${fmt(x)}</div>`).join("")}</div>`;
+  if (b.type === "options") return `<div class="options" lang="ja">${b.items.map(x => `<div>${fmt(x)}</div>`).join("")}</div>`;
+  if (["example", "pair", "wrong", "right"].includes(b.type)) return `<div class="card ${b.type}">${ja((mark[b.type] || "") + b.ja)}${zh(b.zh)}</div>`;
+  throw new Error("未知的 block 类型: " + b.type);
+}
+const $ = id => document.getElementById(id);
+$("title").innerHTML = fmt(DATA.title); $("tag").textContent = DATA.tag;
+const items = [];
+DATA.slides.forEach(s => {
+  const el = document.createElement("section");
+  el.className = "slide"; el.innerHTML = `<h2>${fmt(s.heading)}</h2>`;
+  s.blocks.forEach(b => {
+    const w = document.createElement("div"); w.innerHTML = block(b); el.append(w);
+    items.push({el: w, at: s.cues[b.cue].start, ok: b.type === "options" ? w.querySelectorAll(".options div")[b.answer] : null,
+                okAt: b.type === "options" ? s.cues[b.answerCue].start : 0});
+  });
+  $("slides").append(el); s.el = el;
+});
+const FADE = 0.4;
+// 返回画面状态签名；签名不变就说明画面不变，采集时可复用上一帧
+function render(t) {
+  let cur = 0;
+  DATA.slides.forEach((s, i) => { if (t >= s.start) cur = i; });
+  DATA.slides.forEach((s, i) => s.el.style.display = i === cur ? "flex" : "none");
+  const p = Math.floor(t) / DATA.total;
+  $("bar").style.width = p * 100 + "%";
+  $("no").textContent = `${cur + 1} / ${DATA.slides.length}`;
+  const sig = [cur, p];
+  items.forEach(x => {
+    const o = Math.min(1, Math.max(0, (t - x.at) / FADE));
+    x.el.style.opacity = o; x.el.style.transform = `translateY(${(1 - o) * 16}px)`;
+    if (x.ok) x.ok.classList.toggle("ok", t >= x.okAt);
+    sig.push(o.toFixed(3), x.ok && t >= x.okAt ? 1 : 0);
+  });
+  return sig.join();
+}
+// 返回放不下的页；内容区为 x 90～1830、y 165～855，下方留给字幕
+function check() {
+  const bad = [];
+  DATA.slides.forEach((s, i) => {
+    render(s.cues[s.cues.length - 1].end);
+    const out = [...s.el.querySelectorAll("*")].some(e => {
+      const r = e.getBoundingClientRect();
+      return r.width && (r.left < 89 || r.right > 1831 || r.top < 164 || r.bottom > 856);
+    });
+    if (out) bad.push(`第 ${i + 1} 页「${s.heading}」`);
+  });
+  return bad;
+}
+render(0);
+if (!location.hash.includes("capture")) {
+  const t0 = performance.now();
+  (function tick() { render(Math.min(DATA.total, (performance.now() - t0) / 1000)); requestAnimationFrame(tick); })();
+}
+</script>
+</body>
+</html>

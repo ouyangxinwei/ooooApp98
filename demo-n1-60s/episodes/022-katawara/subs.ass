@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.17,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}かたわら
+Dialogue: 0,0:00:02.32,0:00:06.37,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是做主要工作的同时，还长期做别的事。
+Dialogue: 0,0:00:06.77,0:00:10.19,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词加{\fnYu Gothic}の{\fnMicrosoft YaHei}，或者动词原形。
+Dialogue: 0,0:00:10.34,0:00:14.55,Main,,0,0,0,,{\fnMicrosoft YaHei}多和工作、职责有关，比如：{\fnYu Gothic}仕事、家事。
+Dialogue: 0,0:00:14.95,0:00:19.54,Main,,0,0,0,,{\fnYu Gothic}彼は会社に勤めるかたわら、小説を書いている。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他在公司上班，同时还写小说。
+Dialogue: 0,0:00:19.74,0:00:23.71,Main,,0,0,0,,{\fnYu Gothic}母は家事のかたわら、英語を教えている。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}妈妈做家务之余，还在教英语。
+Dialogue: 0,0:00:24.16,0:00:27.24,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，只做一次的小事，不能用。
+Dialogue: 0,0:00:27.39,0:00:31.86,Main,,0,0,0,,{\fnMicrosoft YaHei}这时用{\fnYu Gothic}がてら：{\fnYu Gothic}散歩がてら、パンを買った。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}散步时顺便买了面包。
+Dialogue: 0,0:00:32.31,0:00:35.10,Main,,0,0,0,,{\fnYu Gothic}がてら{\fnMicrosoft YaHei}是一次行动，顺便做。
+Dialogue: 0,0:00:35.25,0:00:38.46,Main,,0,0,0,,{\fnYu Gothic}かたわら{\fnMicrosoft YaHei}是长期兼顾，有主有次。
+Dialogue: 0,0:00:38.85,0:00:42.61,Main,,0,0,0,,{\fnYu Gothic}大学で教える……、店も経営している。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}在大学教书的同时，还经营着一家店。
+Dialogue: 0,0:00:42.81,0:00:44.01,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.31,0:00:50.45,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，长期兼顾两份工作，用{\fnYu Gothic}かたわら

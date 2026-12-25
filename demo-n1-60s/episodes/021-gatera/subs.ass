@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.00,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}がてら
+Dialogue: 0,0:00:02.15,0:00:05.77,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是做一件事的同时，顺便做另一件事。
+Dialogue: 0,0:00:06.17,0:00:10.54,Main,,0,0,0,,{\fnMicrosoft YaHei}前面接名词，或者动词{\fnYu Gothic}ます{\fnMicrosoft YaHei}形去掉{\fnYu Gothic}ます。
+Dialogue: 0,0:00:10.69,0:00:15.38,Main,,0,0,0,,{\fnMicrosoft YaHei}多接外出的动作，比如：{\fnYu Gothic}散歩、買い物、見物。
+Dialogue: 0,0:00:15.78,0:00:18.89,Main,,0,0,0,,{\fnYu Gothic}散歩がてら、パンを買ってきた。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}散步时顺便买了面包回来。
+Dialogue: 0,0:00:19.08,0:00:23.32,Main,,0,0,0,,{\fnYu Gothic}友人を駅まで送りがてら、買い物をした。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}送朋友去车站，顺便买了东西。
+Dialogue: 0,0:00:23.77,0:00:27.37,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，只是两个动作同时进行，不能用。
+Dialogue: 0,0:00:27.52,0:00:32.27,Main,,0,0,0,,{\fnMicrosoft YaHei}这时用{\fnYu Gothic}ながら：{\fnYu Gothic}音楽を聞きながら、勉強する。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}边听音乐边学习。
+Dialogue: 0,0:00:32.72,0:00:36.38,Main,,0,0,0,,{\fnYu Gothic}ついでに{\fnMicrosoft YaHei}是做主要的事时，附带做别的。
+Dialogue: 0,0:00:36.53,0:00:39.89,Main,,0,0,0,,{\fnYu Gothic}がてら{\fnMicrosoft YaHei}是一次行动，两个目的都兼顾。
+Dialogue: 0,0:00:40.29,0:00:43.36,Main,,0,0,0,,{\fnYu Gothic}運動……、歩いて会社へ行く。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}走路去公司，顺便当作运动。
+Dialogue: 0,0:00:43.56,0:00:44.76,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.06,0:00:51.32,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，走路兼顾上班和运动，用{\fnYu Gothic}がてら

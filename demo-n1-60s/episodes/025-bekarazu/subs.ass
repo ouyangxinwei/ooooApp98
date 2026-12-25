@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.22,Main,,0,0,0,,{\fnMicrosoft YaHei}N1语法：{\fnYu Gothic}べからず
+Dialogue: 0,0:00:02.37,0:00:06.50,Main,,0,0,0,,{\fnMicrosoft YaHei}意思是禁止、不可以，常见于告示和标语。
+Dialogue: 0,0:00:06.90,0:00:10.76,Main,,0,0,0,,{\fnMicrosoft YaHei}放在句尾，前面接动词原形，表示禁止。
+Dialogue: 0,0:00:11.16,0:00:13.76,Main,,0,0,0,,{\fnYu Gothic}芝生に入るべからず。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}禁止进入草坪。
+Dialogue: 0,0:00:13.96,0:00:17.09,Main,,0,0,0,,{\fnYu Gothic}働かざる者、食うべからず。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不劳动者不得食。
+Dialogue: 0,0:00:17.54,0:00:20.94,Main,,0,0,0,,{\fnMicrosoft YaHei}后面接名词时，要变成{\fnYu Gothic}べからざる。
+Dialogue: 0,0:00:21.34,0:00:24.41,Main,,0,0,0,,{\fnYu Gothic}それは許すべからざる行為だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那是不可原谅的行为。
+Dialogue: 0,0:00:24.61,0:00:28.02,Main,,0,0,0,,{\fnYu Gothic}彼女は会社に欠くべからざる人だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她是公司不可缺少的人。
+Dialogue: 0,0:00:28.47,0:00:32.20,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，后面有名词时，不能用{\fnYu Gothic}べからず。
+Dialogue: 0,0:00:32.35,0:00:36.12,Main,,0,0,0,,{\fnMicrosoft YaHei}要说：{\fnYu Gothic}それは許すべからざる行為だ。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那是不可原谅的行为。
+Dialogue: 0,0:00:36.57,0:00:39.77,Main,,0,0,0,,{\fnYu Gothic}危険！ 中に入る……。\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}危险！禁止入内。
+Dialogue: 0,0:00:39.97,0:00:41.17,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.47,0:00:47.63,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，放在句尾表示禁止，用{\fnYu Gothic}べからず

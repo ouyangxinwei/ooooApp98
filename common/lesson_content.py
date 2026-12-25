@@ -6,7 +6,8 @@
 import json, re
 
 # 各项目的差异，由 lesson.setup() 改写；默认是日语 N1
-CONFIG = {"lang": "ja", "label": "N1语法", "tag": "JLPT N1 语法", "blank": "（　　　）", "blank_say": "……"}
+CONFIG = {"lang": "ja", "label": "N1语法", "tag": "JLPT N1 语法", "blank": "（　　　）", "blank_say": "……",
+          "answer_last": False}  # True：译文和完整句子等公布答案后才出现，避免提前泄露答案
 
 RUBY = re.compile(r"\{([^|{}]+)\|([^{}!]+)(!?)\}")  # {漢字|かな}；{漢字|かな!} 表示配音时也读假名
 KANJI = re.compile(r"[\u4e00-\u9fff々]")
@@ -41,14 +42,20 @@ def full(raw):
         raise ValueError("quiz 的答案应为 A 或 B")
     quiz = quiz.replace("（）", CONFIG["blank"])
     ending = raw.get("ending")  # 可选：[页标题, 行……]，放在小练习后面
+    question = {"show": "example", "ja": quiz, "zh": tr, "say": f"[{quiz.replace(CONFIG['blank'], CONFIG['blank_say'])}]", "tr": tr}
+    reveal = [{"reveal": True, "say": f"答案是{answer}，{why}", "pause": 1.2}]
+    if CONFIG["answer_last"]:
+        del question["zh"], question["tr"]
+        reveal[0]["pause"] = 0.35
+        reveal.append({"show": "right", "ja": quiz.replace(CONFIG["blank"], f"**{a if answer == 'A' else b}**"), "zh": tr})
     return {"title": raw["title"], "slides": [
         {"heading": raw["meaning"], "lines": [{"show": "hero", "ja": ja, "zh": zh, "say": f"{CONFIG['label']}：[{read}]"},
                                               full_line(["c", raw["chips"], raw["say"]])]},
         *({"heading": head, "lines": [full_line(x) for x in lines]} for head, *lines in raw["slides"]),
         {"heading": "小练习", "lines": [
-            {"show": "example", "ja": quiz, "zh": tr, "say": f"[{quiz.replace(CONFIG['blank'], CONFIG['blank_say'])}]", "tr": tr},
+            question,
             {"show": "options", "items": [f"A　{a}", f"B　{b}"], "answer": "AB".index(answer), "say": "该选哪一个？", "pause": 2.5},
-            {"reveal": True, "say": f"答案是{answer}，{why}", "pause": 1.2}]},
+            *reveal]},
         *([{"heading": ending[0], "lines": [full_line(x) for x in ending[1:]]}] if ending else [])]}
 
 
@@ -106,7 +113,7 @@ def expand_line(line, n, blocks, problems):
                 CONFIG["lang"] == "en" and all(x.isascii() for x in items))
         for s in ([ja] if ja else []) + (items if show in ("options", "list") or block.get("ja") is True else []):
             bare = "".join(KANJI.findall(RUBY.sub("", s)))
-            if bare:
+            if bare and CONFIG["lang"] == "ja":
                 problems.append(f"「{bare}」没有注音：{plain(s)}")
         if show == "options" and not 0 <= line["answer"] < len(items):
             raise ValueError("answer 超出选项范围")

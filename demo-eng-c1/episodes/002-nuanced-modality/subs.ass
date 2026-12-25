@@ -12,15 +12,16 @@ Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.30,0:00:02.76,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}nuanced modality
 Dialogue: 0,0:00:02.91,0:00:06.92,Main,,0,0,0,,{\fnMicrosoft YaHei}证据不够，话却说得太满？换个词就行。
-Dialogue: 0,0:00:07.32,0:00:10.44,Main,,0,0,0,,{\fnSegoe UI}prove{\fnMicrosoft YaHei}是断定，需要充分的证据。
-Dialogue: 0,0:00:10.60,0:00:14.36,Main,,0,0,0,,{\fnSegoe UI}suggest{\fnMicrosoft YaHei}加{\fnSegoe UI}may{\fnMicrosoft YaHei}，只说有这种可能。
-Dialogue: 0,0:00:14.76,0:00:18.34,Main,,0,0,0,,{\fnMicrosoft YaHei}很可能会：{\fnSegoe UI}Costs are likely to rise.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}成本很可能会上升。
-Dialogue: 0,0:00:18.54,0:00:22.72,Main,,0,0,0,,{\fnMicrosoft YaHei}看起来似乎：{\fnSegoe UI}The figures appear to be incomplete.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这些数字似乎不完整。
-Dialogue: 0,0:00:23.17,0:00:27.37,Main,,0,0,0,,{\fnMicrosoft YaHei}对人说话，{\fnSegoe UI}must{\fnMicrosoft YaHei}语气强，可能像在下命令。
-Dialogue: 0,0:00:27.52,0:00:32.46,Main,,0,0,0,,{\fnMicrosoft YaHei}用{\fnSegoe UI}could{\fnMicrosoft YaHei}，就像在提建议：{\fnSegoe UI}We could try another plan.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们可以试试别的方案。
-Dialogue: 0,0:00:32.90,0:00:35.97,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，叠太多，反而说不清结论。
-Dialogue: 0,0:00:36.12,0:00:39.02,Main,,0,0,0,,{\fnMicrosoft YaHei}一个就够了：{\fnSegoe UI}It might help.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这也许有帮助。
-Dialogue: 0,0:00:39.48,0:00:43.75,Main,,0,0,0,,{\fnSegoe UI}It's only a small study. It ... a link.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这只是一项小型研究，它提示两者可能有关联。
-Dialogue: 0,0:00:43.95,0:00:45.16,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
-Dialogue: 0,0:00:47.46,0:00:52.17,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，研究很小，证据还不够，用{\fnSegoe UI}suggests
-Dialogue: 0,0:00:53.42,0:00:56.53,Main,,0,0,0,,{\fnMicrosoft YaHei}对事看证据，对人看关系和场合。
+Dialogue: 0,0:00:07.32,0:00:12.38,Main,,0,0,0,,{\fnMicrosoft YaHei}断定，要有充分证据：{\fnSegoe UI}The data prove that the policy works.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}数据证明这项政策有效。
+Dialogue: 0,0:00:12.58,0:00:17.27,Main,,0,0,0,,{\fnMicrosoft YaHei}谨慎地推测：{\fnSegoe UI}The data suggest that the policy may work.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}数据表明，这项政策可能有效。
+Dialogue: 0,0:00:17.72,0:00:22.14,Main,,0,0,0,,{\fnMicrosoft YaHei}很可能会：{\fnSegoe UI}Costs are likely to rise in the coming months.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}未来几个月，成本很可能上升。
+Dialogue: 0,0:00:22.34,0:00:26.52,Main,,0,0,0,,{\fnMicrosoft YaHei}看起来似乎：{\fnSegoe UI}The figures appear to be incomplete.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这些数字似乎不完整。
+Dialogue: 0,0:00:26.97,0:00:32.22,Main,,0,0,0,,{\fnMicrosoft YaHei}对人说话，{\fnSegoe UI}must{\fnMicrosoft YaHei}语气强：{\fnSegoe UI}We must change the process.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们必须改流程。
+Dialogue: 0,0:00:32.42,0:00:36.60,Main,,0,0,0,,{\fnMicrosoft YaHei}委婉地提建议：{\fnSegoe UI}We might want to review the process.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们也许可以重新看看流程。
+Dialogue: 0,0:00:37.05,0:00:40.02,Main,,0,0,0,,{\fnMicrosoft YaHei}叠太多就啰嗦了，结论反而不清楚。
+Dialogue: 0,0:00:40.17,0:00:43.08,Main,,0,0,0,,{\fnMicrosoft YaHei}一个就够了：{\fnSegoe UI}It might help.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这也许有帮助。
+Dialogue: 0,0:00:43.53,0:00:47.01,Main,,0,0,0,,{\fnSegoe UI}It's only a small study. It ... a link.
+Dialogue: 0,0:00:47.16,0:00:48.36,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:50.66,0:00:55.38,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，研究很小，证据还不够，用{\fnSegoe UI}suggests
+Dialogue: 0,0:00:55.53,0:01:00.10,Main,,0,0,0,,{\fnSegoe UI}It's only a small study. It suggests a link.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这只是一项小型研究，它提示两者可能有关联。
+Dialogue: 0,0:01:00.55,0:01:03.65,Main,,0,0,0,,{\fnMicrosoft YaHei}对事看证据，对人看关系和场合。

@@ -1,8 +1,8 @@
 {
   "project": "demo-eng-c1",
   "title": "English C1 Grammar — 60s Learning Series",
-  "version": "0.3.0",
-  "status": "core-batch-01-content-drafts",
+  "version": "0.4.0",
+  "status": "all-topic-content-drafts-created-editorial-review-in-progress",
   "language": "en",
   "target_level": "C1",
   "priority_legend": {
@@ -253,9 +253,9 @@
     }
   ],
   "content_cards": {
-    "directory": "content/core",
-    "status": "initial-draft-needs-editorial-review",
-    "completed_topics": [
+    "core_directory": "content/core",
+    "supplementary_directory": "content/supplementary",
+    "core_topics_created": [
       "C1-001",
       "C1-002",
       "C1-003",
@@ -265,7 +265,70 @@
       "C1-007",
       "C1-008",
       "C1-009",
+      "C1-010",
+      "C1-011",
+      "C1-012",
+      "C1-013",
+      "C1-014",
+      "C1-015",
+      "C1-016",
+      "C1-017",
+      "C1-018",
+      "C1-019",
+      "C1-020",
+      "C1-021",
+      "C1-022"
+    ],
+    "supplementary_topics_created": [
+      "C1-023",
+      "C1-024",
+      "C1-025",
+      "C1-026",
+      "C1-027",
+      "C1-028",
+      "C1-029",
+      "C1-030",
+      "C1-031"
+    ],
+    "attached_modules_created": [
+      "C1-032"
+    ],
+    "editorial_review_status": "partial",
+    "reviewed_and_corrected": [
+      "C1-002",
+      "C1-008",
       "C1-010"
+    ],
+    "pending_full_editorial_review": [
+      "C1-001",
+      "C1-003",
+      "C1-004",
+      "C1-005",
+      "C1-006",
+      "C1-007",
+      "C1-009",
+      "C1-011",
+      "C1-012",
+      "C1-013",
+      "C1-014",
+      "C1-015",
+      "C1-016",
+      "C1-017",
+      "C1-018",
+      "C1-019",
+      "C1-020",
+      "C1-021",
+      "C1-022",
+      "C1-023",
+      "C1-024",
+      "C1-025",
+      "C1-026",
+      "C1-027",
+      "C1-028",
+      "C1-029",
+      "C1-030",
+      "C1-031",
+      "C1-032"
     ]
   }
 }

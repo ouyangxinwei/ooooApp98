@@ -2,14 +2,15 @@
 """
 build.py —— 由 episodes/<名称>/content.json 生成语法短片，可一次生成多集。
 
-流程：分句配音（中日文各用各的音色）-> 按实际时长排时间轴 -> 字幕 -> 逐帧采集页面并合成 final.mp4
+流程：分句配音（中日文各用各的音色）-> 按实际时长排时间轴 -> 字幕 -> 逐帧采集页面并合成 <名称>.mp4
 用法：python build.py                    # 生成所有新增或改过的集
       python build.py 名称1 名称2      # 只生成指定的集
       python build.py --check          # 只检查内容，不配音、不生成
       python build.py --force          # 全部重新生成（改过 common/video.py 且想应用到旧集时用）
 依赖：仓库根目录 requirements.txt；Chrome 或 Edge；新文案首次配音需联网
 """
-import argparse, asyncio, hashlib, json, subprocess, sys, time
+import argparse, asyncio, hashlib, json, re, subprocess, sys, time
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -20,6 +21,7 @@ from content import expand
 from video import FF, FONTS, FPS, RATE, Page, lang_of, load_audio, stamp, synthesize, voice_file, write_wav
 
 BASE = Path(__file__).resolve().parent
+NAME = re.compile(r"(\d{3}[a-z]?)-[a-z0-9]+(-[a-z0-9]+)*")  # 命名规约见 README
 TARGET = (45, 75)  # 期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
@@ -94,6 +96,20 @@ def capture(url, indexes):
         page.close()
 
 
+def final_path(ep):
+    """成片和目录同名，拷到一起也不会重名。"""
+    return ep / f"{ep.name}.mp4"
+
+
+def name_warnings(names):
+    """不合命名规约的目录、重复的序号；只提醒，不影响生成。"""
+    matches = {n: NAME.fullmatch(n) for n in names}
+    numbers = Counter(m[1] for m in matches.values() if m)
+    return ([f"{n} 不合命名规约，应为 三位序号-罗马字，如 001-yoginaku-sareru" for n, m in matches.items() if not m]
+            + [f"序号 {k} 重复：" + "、".join(n for n, m in matches.items() if m and m[1] == k)
+               for k, count in numbers.items() if count > 1])
+
+
 def render_video(ep, content):
     html = (BASE / "template.html").read_text(encoding="utf-8")
     data = json.dumps(content, ensure_ascii=False).replace("</", "<\\/")
@@ -110,7 +126,7 @@ def render_video(ep, content):
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
          "-movflags", "+faststart", "final.tmp.mp4"],
         cwd=ep, input=b"".join(f for frames, _ in results for f in frames), check=True)
-    (ep / "final.tmp.mp4").replace(ep / "final.mp4")
+    (ep / "final.tmp.mp4").replace(final_path(ep))
 
 
 def build_key(ep):
@@ -125,7 +141,7 @@ def up_to_date(ep):
         done = json.loads((ep / "timeline.json").read_text(encoding="utf-8")).get("key")
     except (OSError, ValueError):
         return False
-    return (ep / "final.mp4").exists() and done == build_key(ep)
+    return final_path(ep).exists() and done == build_key(ep)
 
 
 def build(ep, content):
@@ -152,6 +168,8 @@ def main():
     every = sorted(p.parent for p in (BASE / "episodes").glob("*/content.json"))
     eps = [BASE / "episodes" / n for n in args.episodes] or (every if args.check or args.force else [e for e in every if not up_to_date(e)])
 
+    for w in name_warnings([e.name for e in every]):
+        print(f"提醒：{w}")
     failed, ready = [], []
     for ep in eps:  # 先检查全部内容，有问题就不浪费时间生成
         try:

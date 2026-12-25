@@ -4,7 +4,7 @@
 
 ## 做新的一集
 
-1. 新建 `episodes/<名称>/content.json`，写法参照下文和 `episodes/yoginaku-sareru/content.json`。可以让 AI 写，发布前请懂日语的人确认内容和读音。
+1. 按[命名规约](#命名规约)新建 `episodes/<名称>/content.json`，写法参照下文和 `episodes/yoginaku-sareru/content.json`。可以让 AI 写，发布前请懂日语的人确认内容和读音。
 2. 激活 `.venv` 后生成：
 
 ```powershell
@@ -15,9 +15,25 @@ python demo-n1-60s/build.py --force    # 全部重新生成
 
 3. 把开销记到 [COSTS.md](../common/COSTS.md)：`python common/usage.py --add "第 N 集 xxx"`（统计最近一次提问以来的开销；一次做多集就合记一行）。
 
-成片是 `episodes/<名称>/final.mp4`（1920×1080，30fps），同目录的 `index.html` 可在浏览器预览画面（无声）。成片和配音只留在本地，不上传到仓库；换电脑后运行 `build.py` 会重新生成。
+成片是 `episodes/<名称>/<名称>.mp4`（1920×1080，30fps），同目录的 `index.html` 可在浏览器预览画面（无声）。成片和配音只留在本地，不上传到仓库；换电脑后运行 `build.py` 会重新生成。
 
 **省 token**：一次写好多集再统一生成；每批新视频开新会话；自动检查通过就不必让 AI 逐张看截图。
+
+## 命名规约
+
+| 对象 | 规约 | 例子 |
+|---|---|---|
+| 目录 `<名称>` | `三位序号-罗马字` | `001-yoginaku-sareru` |
+| 成片 | 和目录同名，由脚本决定 | `001-yoginaku-sareru.mp4` |
+| 其他文件 | 名字固定 | `content.json`、`index.html` |
+
+- **序号**：用语法清单里的号码，补足三位，定下后不再改。
+- **罗马字**：全小写，用连字符分隔，省略「〜」和开头的助词（を、に等）；省略后和别的语法重名时保留助词。
+- **一个语法拆成几集**：序号后加字母，如 `003a-tokoro-o`、`003b-tokoro-o`。
+- 日语原名不放进文件名。
+- 改目录名时把成片一起改名，否则脚本会重新生成。
+
+不合规约或序号重复时，脚本只提醒，照常生成。现有两集还没有序号，等清单确定后再改名。
 
 ## content.json 写法
 

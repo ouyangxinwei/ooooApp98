@@ -1,8 +1,8 @@
 {
   "project": "demo-eng-c1",
   "title": "English C1 Grammar — 60s Learning Series",
-  "version": "0.2.0",
-  "status": "second-review-complete",
+  "version": "0.3.0",
+  "status": "core-batch-01-content-drafts",
   "language": "en",
   "target_level": "C1",
   "priority_legend": {
@@ -251,5 +251,21 @@
       "priority": "Supplementary",
       "kind": "attached"
     }
-  ]
+  ],
+  "content_cards": {
+    "directory": "content/core",
+    "status": "initial-draft-needs-editorial-review",
+    "completed_topics": [
+      "C1-001",
+      "C1-002",
+      "C1-003",
+      "C1-004",
+      "C1-005",
+      "C1-006",
+      "C1-007",
+      "C1-008",
+      "C1-009",
+      "C1-010"
+    ]
+  }
 }

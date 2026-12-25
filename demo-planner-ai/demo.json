@@ -1,0 +1,59 @@
+{
+  "total": 60,
+  "today": "2026-12-25",
+  "month": "2027-01",
+  "product": "慢慢计划",
+  "repo": "daily_weekly_planner",
+  "source": "【一月学习活动汇总】\n大家好，一月有几场活动推荐给各位：\n\n1/16（六）下午两点到五点，AI 技术交流会，地点在东京演示会场 A 厅，免费参加，主要交流大模型的落地经验。\n\n软件开发专题讲座——1月20日晚 19:30～21:00 线上直播，参加费 1,000 日元，内容是代码评审与自动化测试。\n\n另外，人工智能行业研讨会将于 1/28～29 举行，10:00 开始，会场是横滨演示中心，线上同步直播，费用 3,000 日元。\n\n详情见 https://example.com/events",
+  "result": [
+    {"title": "AI 技术交流会", "start_date": "2027-01-16", "start_time": "14:00", "end_date": null, "end_time": "17:00", "location": "东京演示会场 A 厅", "cost": "免费", "fee_type": "free", "description": "交流大模型的落地经验。", "url": "https://example.com/events", "region": "tokyo", "format": "offline"},
+    {"title": "软件开发专题讲座", "start_date": "2027-01-20", "start_time": "19:30", "end_date": null, "end_time": "21:00", "location": "オンライン", "cost": "1,000円", "fee_type": "paid", "description": "代码评审与自动化测试。", "url": "https://example.com/events", "region": "online", "format": "live"},
+    {"title": "人工智能行业研讨会", "start_date": "2027-01-28", "start_time": "10:00", "end_date": "2027-01-29", "end_time": null, "location": "横滨演示中心", "cost": "3,000円", "fee_type": "paid", "description": "人工智能行业研讨，会场与线上同步举行。", "url": "https://example.com/events", "region": "yokohama", "format": "hybrid"}
+  ],
+  "narration": [
+    {"at": 0.5, "zh": "网页、邮件里有很多值得参加的学习活动，如何快速整理？"},
+    {"at": 7.2, "zh": "现在，只需要把活动信息复制到慢慢计划。"},
+    {"at": 15.6, "zh": "系统会自动生成整理提示词，"},
+    {"at": 18.8, "zh": "你可以直接交给 Claude 等 AI，提取活动名称、日期、时间、地点和费用等信息。"},
+    {"at": 28.2, "zh": "AI 会将原本杂乱的活动信息，整理成统一的数据格式。"},
+    {"at": 41.0, "zh": "经过预览和确认，就可以一次性导入多条学习会议，统一管理。"},
+    {"at": 54.4, "zh": "慢慢计划，让个人学习和工作管理更加简单。"}
+  ],
+  "panels": [
+    {"id": "hook", "from": 0, "to": 4.4},
+    {"id": "source", "bar": "收到的网页 / 邮件（示意）", "from": 6.6, "to": 11.4},
+    {"id": "handoff", "bar": "转到外部 AI 助手（示意）", "from": 22.6, "to": 27.2},
+    {"id": "json", "bar": "外部 AI 助手（示意）", "from": 27.2, "to": 40.2},
+    {"id": "end", "from": 54.0, "to": 61}
+  ],
+  "fields": [
+    {"key": "title", "name": "活动名称", "at": 30.0},
+    {"key": "start_date", "name": "开始日期", "at": 31.8},
+    {"key": "location", "name": "活动地点", "at": 33.6},
+    {"key": "cost", "name": "费用", "at": 35.4},
+    {"key": "format", "name": "活动形式", "at": 37.2}
+  ],
+  "steps": [
+    {"at": 3.9, "do": "zoom", "target": "#open-learning-meetings", "z": 1.35, "dur": 1.2},
+    {"at": 5.7, "do": "click", "target": "#open-learning-meetings"},
+    {"at": 5.9, "do": "zoom", "target": "#learning-meetings-workspace", "z": 1.25, "dur": 0.9},
+    {"at": 11.5, "do": "zoom", "target": "text=AI 解析助手", "z": 1.7, "dur": 1.1},
+    {"at": 13.4, "do": "click", "target": "text=AI 解析助手"},
+    {"at": 13.7, "do": "zoom", "target": "#meeting-input-text", "z": 1.35, "dur": 1.2},
+    {"at": 16.2, "do": "fill", "target": "#meeting-filter-month", "value": "$month"},
+    {"at": 18.2, "do": "fill", "target": "#meeting-input-text", "value": "$source"},
+    {"at": 18.9, "do": "zoom", "target": "text=复制提示词", "z": 1.55, "dur": 1.1},
+    {"at": 20.8, "do": "click", "target": "text=复制提示词"},
+    {"at": 21.1, "do": "zoom", "target": ".lm-message", "z": 1.35, "dur": 0.8},
+    {"at": 39.6, "do": "zoom", "target": ".lm-paste", "z": 1.35, "dur": 0.3},
+    {"at": 41.9, "do": "fill", "target": ".lm-paste", "value": "$result"},
+    {"at": 43.9, "do": "click", "target": "text=预览"},
+    {"at": 44.2, "do": "zoom", "target": ".lm-preview", "z": 1.35, "dur": 1.0},
+    {"at": 45.0, "do": "ring", "target": ".lm-preview", "dur": 1.4},
+    {"at": 46.3, "do": "zoom", "target": "text^=导入 3", "z": 1.8, "dur": 0.8},
+    {"at": 47.5, "do": "click", "target": "text^=导入 3"},
+    {"at": 47.6, "do": "zoom", "target": ".lm-message", "z": 1.35, "dur": 0.8},
+    {"at": 49.2, "do": "zoom", "target": ".lm-section", "z": 1.35, "dur": 1.2},
+    {"at": 51.4, "do": "zoom", "target": ".lm-section", "z": 1.05, "dur": 1.2}
+  ]
+}

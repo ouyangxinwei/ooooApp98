@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>功能演示舞台</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradient(1300px 800px at 75% 0,#22386b,#0c1428 70%);color:#eaf0ff;font-family:"Microsoft YaHei",sans-serif}
+#win{position:absolute;left:100px;top:36px;width:1720px;height:900px;border-radius:18px;overflow:clip;background:#fff;box-shadow:0 30px 80px #0009}
+#bar{height:46px;background:#e9edf6;color:#46526b;display:flex;align-items:center;gap:9px;padding:0 18px;font-size:19px}
+#bar i{width:13px;height:13px;border-radius:50%;background:#b9c3d8}#bar span{margin-left:12px}
+#view{position:relative;height:854px;overflow:clip}
+#app{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
+#ring{position:absolute;border:5px solid #ff8a2b;border-radius:14px;box-shadow:0 0 0 9px #ff8a2b33;opacity:0}
+#cursor{position:absolute;left:0;top:0;width:44px;height:52px;filter:drop-shadow(0 3px 5px #0007)}
+#ripple{position:absolute;width:90px;height:90px;margin:-45px;border-radius:50%;border:6px solid #ff8a2b;opacity:0}
+#sub{position:absolute;left:60px;right:60px;top:962px;height:90px;display:flex;align-items:center;justify-content:center;font-size:42px;font-weight:700;text-align:center;text-shadow:0 2px 8px #000a}
+.panel{position:absolute;inset:0;opacity:0;background:linear-gradient(140deg,#101b36,#1b2f5e);padding:44px 70px;height:854px}
+.tag{display:inline-block;font-size:22px;color:#a9bce6;border:1px solid #4a62a0;border-radius:99px;padding:5px 18px;margin-bottom:18px}
+#hook{background:#0b1430d9;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:82px;font-weight:800}
+#hook small{font-size:34px;color:#9fc0ff;margin-top:26px;font-weight:400}
+.paper{background:#fff;color:#27324a;border-radius:16px;padding:32px 44px;font-size:28px;line-height:1.7;white-space:pre-wrap;height:690px;overflow:hidden}
+.paper b{background:#fff0b8;border-radius:5px;padding:0 5px}
+#handoff .row{display:flex;align-items:center;gap:34px;margin-top:8px}
+#handoff .doc{width:900px;height:640px;font-size:21px;line-height:1.6}
+#arrow{font-size:80px;color:#7fb0ff;width:120px;text-align:center}
+#ai{flex:1;height:360px;border-radius:26px;border:2px solid #5c7cc8;background:#ffffff12;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:44px;font-weight:700}
+#ai small{font-size:25px;font-weight:400;color:#b6c7ee;margin-top:16px;line-height:1.7;text-align:center}
+#json .row{display:flex;gap:44px}
+#code{width:1080px;height:700px;overflow:hidden;background:#0a1226;border-radius:16px;padding:22px 32px;font:27px/45px Consolas,"Microsoft YaHei",monospace;color:#9fb0d4;white-space:pre}
+#code div{border-radius:8px;padding:0 12px}#code .on{background:#ff8a2b33;color:#fff;box-shadow:inset 5px 0 #ff8a2b}
+#chips{flex:1;display:flex;flex-direction:column;gap:20px;padding-top:6px}
+.chip{height:120px;border-radius:16px;background:#ffffff14;border:1px solid #ffffff22;padding:16px 24px;font-size:23px;color:#a9bce6}
+.chip b{display:block;font-size:33px;color:#fff;margin-top:5px;white-space:nowrap}
+#end{position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:170px}
+#end h1{font-size:112px;margin:0}#end h2{font-size:40px;font-weight:400;color:#9fc0ff;margin:12px 0 54px;font-family:Consolas,monospace}#end p{font-size:48px;font-weight:700;margin:0}
+</style></head><body>
+<div id="win"><div id="bar"><i></i><i></i><i></i><span id="name"></span></div><div id="view">
+<iframe id="app"></iframe><div id="ring"></div><div id="ripple"></div>
+<svg id="cursor" viewBox="0 0 22 26"><path d="M2 1v19l5-4.5 3.4 8 3.6-1.6-3.4-7.7H18z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
+<div class="panel" id="hook">学习会议太多，整理起来很麻烦？<small>让 AI 帮你整理学习会议，只需一分钟</small></div>
+<div class="panel" id="source"><div class="tag">网页 / 邮件里的活动信息 · 演示样例</div><div class="paper" id="mail"></div></div>
+<div class="panel" id="handoff"><div class="tag">由你复制并发送，应用不会自动调用 AI</div><div class="row"><div class="paper doc" id="prompt"></div><div id="arrow">➜</div><div id="ai">外部 AI 助手<small>Claude 等<br>粘贴提示词并发送</small></div></div></div>
+<div class="panel" id="json"><div class="tag">外部 AI 助手返回的 JSON · 演示样例</div><div class="row"><div id="code"></div><div id="chips"></div></div></div>
+</div></div>
+<div class="panel" id="end"><h1></h1><h2></h2><p>让 AI 帮助整理，让时间用在更重要的事情上。</p></div>
+<div id="sub"></div>
+<script>
+const $=id=>document.getElementById(id), app=$('app'), VW=1720, VH=854, BASE=1.5, PH=1800;
+let D, win, doc, prompt='', next=0, cam={from:{x:573,y:0,z:1},to:{x:573,y:0,z:1},t0:0,dur:1}, cur={x:800,y:480}, rings=[], clickT=-9;
+const wait=ms=>new Promise(r=>setTimeout(r,ms)), ease=p=>{p=Math.max(0,Math.min(1,p));return p*p*(3-2*p)};
+async function until(f,what){for(let i=0;i<150;i++){try{const v=f();if(v)return v}catch(e){}await wait(80)}throw Error('等待超时：'+what)}
+function find(s){
+  const m=/^text(\^?)=(.*)$/.exec(s);
+  const e=m?[...doc.querySelectorAll('button')].find(b=>b.getClientRects().length&&(m[1]?b.textContent.startsWith(m[2]):b.textContent===m[2])):doc.querySelector(s);
+  if(!e||!e.getClientRects().length)throw Error('应用里找不到：'+s); return e;
+}
+const box=s=>find(s).getBoundingClientRect(), mid=r=>({x:r.x+r.width/2,y:r.y+r.height/2});
+function setValue(e,v){e.focus({preventScroll:true});Object.getOwnPropertyDescriptor(Object.getPrototypeOf(e),'value').set.call(e,v);e.dispatchEvent(new win.Event('input',{bubbles:true}));e.dispatchEvent(new win.Event('change',{bubbles:true}))}
+async function prepare(){
+  D=await (await fetch('/__demo__.json')).json();
+  $('name').textContent=D.product+' · '+D.repo; document.querySelector('#end h1').textContent=D.product; document.querySelector('#end h2').textContent=D.repo;
+  $('mail').innerHTML=D.source.replace(/</g,'&lt;'); D.result.forEach(m=>{$('mail').innerHTML=$('mail').innerHTML.replace(m.title,'<b>$&</b>')});
+  JSON.stringify(D.result,null,2).split('\n').forEach(l=>{const d=document.createElement('div');d.textContent=l;$('code').append(d)});
+  D.fields.forEach(f=>{f.line=[...$('code').children].find(l=>l.textContent.includes('"'+f.key+'"'));const c=document.createElement('div');c.className='chip';c.textContent=f.name;const b=document.createElement('b');b.textContent=f.line.textContent.split(': ')[1].replace(/[",]/g,'');c.append(b);$('chips').append(c);f.chip=c});
+  app.style.width=VW/BASE+'px'; app.style.height=PH+'px';
+  // 与应用自带的自动化测试相同的隔离登录：假的公开密钥，不连接云端
+  localStorage.clear(); localStorage.setItem('planner:user_role','personal');
+  localStorage.setItem('personal-planner:active-workspace:v1','plan'); localStorage.setItem('personal-planner:active-module:v1','plan');
+  app.src='/index.html'; await new Promise(r=>app.onload=r); win=app.contentWindow; doc=app.contentDocument;
+  const real=win.fetch.bind(win);
+  win.fetch=(u,o)=>String(u.url||u).includes('/rpc/planner_login')?Promise.resolve(new win.Response('true',{status:200,headers:{'Content-Type':'application/json'}})):real(u,o);
+  Object.defineProperty(win.navigator,'clipboard',{value:{writeText:async s=>{prompt=s;$('prompt').textContent=s}}});
+  const offset=new Date(D.today+'T10:00:00+09:00')-Date.now(), RD=win.Date;   // 固定“今天”，以后重录结果一致
+  win.Date=class extends RD{constructor(...a){a.length?super(...a):super(RD.now()+offset)}static now(){return RD.now()+offset}};
+  const st=doc.createElement('style'); st.textContent='*,*::before,*::after{transition:none!important;animation:none!important;caret-color:transparent!important}'; doc.head.append(st);
+  await until(()=>{const c=doc.querySelector('#choose-personal');if(c&&c.getClientRects().length)c.click();return find('#access-form')&&doc.querySelector('#gate-key')},'登录表单');
+  for(const [s,v] of [['#gate-key','demo-public-key'],['#sync-url','https://example.supabase.co'],['#sync-key','demo-public-key'],['#gate-password','not-a-real-password']])doc.querySelector(s).value=v;
+  doc.querySelector('#access-form button[type="submit"]').click();
+  await until(()=>find('#app-shell')&&find('#open-learning-meetings'),'进入应用'); await wait(1500);
+  return true;
+}
+// 镜头左右不越出功能区；放得下时居中
+function keep(x,z){const w=doc.querySelector('#learning-meetings-workspace'),r=(w.getClientRects().length?w:doc.querySelector('#app-shell')).getBoundingClientRect(),h=VW/BASE/z/2,a=r.left-14+h,b=r.right+14-h;return a>=b?r.x+r.width/2:Math.max(a,Math.min(b,x))}
+function camAt(t){const p=ease((t-cam.t0)/cam.dur),m=k=>cam.from[k]+(cam.to[k]-cam.from[k])*p;return{x:m('x'),y:m('y'),z:m('z')}}
+async function run(s){
+  if(s.do==='zoom'){const r=box(s.target),c=mid(r),from=camAt(s.at);if(r.height>VH/BASE/s.z)c.y=r.y+VH/BASE/s.z/2-20;c.x=keep(c.x,s.z);cam={from,to:{...c,z:s.z},t0:s.at,dur:s.dur}}
+  else if(s.do==='ring')rings.push(s);
+  else{
+    const e=find(s.target);cur=mid(box(s.target));clickT=s.at;
+    if(s.do==='click')e.click();
+    else{let v=D[s.value.slice(1)];setValue(e,typeof v==='string'?v:JSON.stringify(v,null,2))}
+    await wait(60);
+  }
+}
+async function render(t){
+  while(next<D.steps.length&&D.steps[next].at<=t+1e-6)await run(D.steps[next++]);
+  const c=camAt(t),s=BASE*c.z,tx=Math.min(0,Math.max(VW-VW/BASE*s,VW/2-c.x*s)),ty=Math.min(0,VH/2-c.y*s);
+  app.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;
+  let p=cur;const n=D.steps.slice(next).find(x=>x.do==='click'||x.do==='fill');
+  if(n&&n.at-t<.8){let to=null;try{to=mid(box(n.target))}catch(e){}if(to){const k=ease(1-(n.at-t)/.8);p={x:cur.x+(to.x-cur.x)*k,y:cur.y+(to.y-cur.y)*k}}}
+  const px=p.x*s+tx,py=p.y*s+ty;
+  $('cursor').style.transform=`translate(${px}px,${py}px)`;
+  const q=(t-clickT)/.5;$('ripple').style.cssText=`left:${px}px;top:${py}px;opacity:${q>=0&&q<1?1-q:0};transform:scale(${.4+q})`;
+  $('ring').style.opacity=0;
+  for(const r of rings)if(t>=r.at&&t<r.at+r.dur){const b=box(r.target);$('ring').style.cssText=`left:${b.x*s+tx-8}px;top:${b.y*s+ty-8}px;width:${b.width*s+16}px;height:${b.height*s+16}px;opacity:1`}
+  const fade=[];let bar=D.product+' · '+D.repo;
+  for(const x of D.panels){const o=x.from===0?1:ease((t-x.from)/.45);const v=Math.min(o,1-ease((t-x.to+.45)/.45));fade.push(v.toFixed(3));$(x.id).style.opacity=v;if(x.bar&&v>.5)bar=x.bar}
+  $('name').textContent=bar;
+  $('arrow').style.transform=`translateX(${Math.sin(t*4)*12}px)`;
+  D.fields.forEach((f,i)=>{const on=t>=f.at,now=on&&(i===D.fields.length-1||t<D.fields[i+1].at);f.line.className=now?'on':'';f.chip.style.opacity=ease((t-f.at)/.4);f.chip.style.borderColor=now?'#ff8a2b':'#ffffff22'});
+  const cue=D.narration.find(c=>t>=c.at-.05&&t<c.end+.35);$('sub').textContent=cue?cue.zh.replace(/，$/,''):'';
+  void document.body.offsetHeight;
+  const moving=D.panels[2];
+  return [next,app.style.transform,px,py,q<1&&q>=0?q:'',$('ring').style.opacity,fade,cue?cue.at:'',t>=moving.from&&t<moving.to?t:'',D.fields.map(f=>f.chip.style.opacity+f.line.className)].join('|');
+}
+const state=()=>({prompt,meetings:JSON.parse(localStorage.getItem('planner:learning_meetings')||'[]')});
+</script></body></html>

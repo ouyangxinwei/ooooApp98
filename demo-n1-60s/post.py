@@ -51,7 +51,7 @@ def main():
     out = BASE / "videos" / f"n1-{no:02}" / f"n1-{no:02}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     result = "\n".join(lines)
-    out.write_text(result + "\n", encoding="utf-8")
+    out.write_text("  \n".join(lines) + "\n", encoding="utf-8")  # 行尾两个空格：md 预览里才会换行
     print(result)
     print(f"---\n{out.relative_to(BASE)}：{len(''.join(result.split()))} 字（不含空格换行），{len(result)} 字符（全部计入），{len(lines)} 行")
 

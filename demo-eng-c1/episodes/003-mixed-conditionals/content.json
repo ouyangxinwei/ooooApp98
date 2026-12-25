@@ -1,0 +1,21 @@
+{
+  "title": "Mixed Conditionals",
+  "meaning": "混合条件句：条件和结果不在同一时间",
+  "hero": ["had done → **would do**", "过去的条件，现在的结果", "mixed conditionals"],
+  "chips": "过去 → 现在|现在 → 过去",
+  "say": "当时没早出门，现在迟到了，英语怎么说？",
+  "slides": [
+    ["同一个条件，两种结果",
+      ["p", "If I **had left** early, I **would have caught** the bus.", "要是早出门，我当时就赶上车了。", "都在过去：[]"],
+      ["p", "If I **had left** early, I **wouldn't be** late now.", "要是早出门，我现在就不会迟到。", "过去影响现在：[]"]],
+    ["另一种常见的：一贯的情况影响过去",
+      ["p", "If she **were** less cautious, she **would have invested** earlier.", "她要是没那么谨慎，早就投资了。", "假设的是一贯的性格，结果在过去。"],
+      {"say": "[If she were less cautious, she would have invested earlier.]", "tr": "她要是没那么谨慎，早就投资了。"}],
+    ["易错点：if 从句里一般不用 would have",
+      ["w", "If I **would have known**, I would have called.", "注意，[if]从句里一般不用[would have]。"],
+      ["r", "If I **had known**, I would have called.", "我要是知道，就会打电话了。", "要用[had known]：[]"]]
+  ],
+  "quiz": ["If I had slept well, I （） tired now.", "昨晚要是睡好了，我现在就不会累。", "wouldn't be", "wouldn't have been", "A", "昨晚没睡好，影响的是现在，用[wouldn't be]"],
+  "ending": ["分开问两个问题",
+    {"show": "list", "items": ["条件在哪个时间？", "结果在哪个时间？"], "say": "条件和结果，要分别判断时间。"}]
+}

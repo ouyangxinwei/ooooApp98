@@ -6,7 +6,7 @@ build.py —— 生成英语 C1 语法短片。实际代码在 common/lesson.py�
       python build.py 名称1 名称2      # 只生成指定的条目
       python build.py --check          # 只检查内容，不配音、不生成
 """
-import sys
+import json, sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -18,9 +18,13 @@ CSS = """
   .hero .ja{font-size:120px} .hero .zh{font-size:52px} .chips span{font-size:50px}
   .card .ja{font-size:66px;line-height:1.35} .card .zh{font-size:44px;margin-top:12px}
   .options div{font-size:60px;line-height:1.4} .list div{font-size:76px;line-height:1.5;padding:22px 0}
+  .list:has(div:nth-child(5)) div{font-size:60px;padding:6px 0}
   h2{font-size:58px}
 """
-lesson.setup(BASE, css=CSS, lang="en", label="C1语法", tag="英语 C1 语法", blank="_____", blank_say="...", answer_last=True)
+TITLES = {i["name"]: i["title"] for v in json.loads((BASE / "videos.json").read_text(encoding="utf-8")) for i in v["items"]}
+lesson.setup(BASE, TITLES, css=CSS, lang="en", label="C1语法", tag="英语 C1 语法", blank="_____", blank_say="...", answer_last=True,
+             video={"list": "videos.json", "prefix": "c1", "title": "English C1 Grammar", "series": "英语C1语法",
+                    "start": "一共{n}条，我们开始吧。", "tags": "#英语学习 #英语语法 #C1", "one_per_line": True})
 
 if __name__ == "__main__":
     lesson.main()

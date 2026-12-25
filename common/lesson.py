@@ -26,6 +26,7 @@ HERE = Path(__file__).resolve().parent
 BASE = None  # 项目目录，由 setup() 填入
 TITLES = {}  # 目录名 -> 标题，用来核对 content.json；没有列出的不核对
 CSS = ""  # 项目自己的样式，加在模板样式之后
+VIDEO = {}  # 拼接成一个视频时用的设置，见各项目的 build.py
 NAME = re.compile(r"(\d{3}[a-z]?)-[a-z0-9]+(-[a-z0-9]+)*")  # 命名规约见 README
 VERSION = 2  # 改了字幕样式、编码参数等会影响成片的代码时加 1，所有语法会重新生成；改提示文字、检查规则等不用动
 TARGET = (40, 120)  # 单条语法的期望时长范围（秒），超出只提醒
@@ -34,10 +35,15 @@ PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 
 READ_GAP = 1.2  # 带翻译的日语句子读完后的停顿秒数，留给观众看翻译
 
 
-def setup(base, titles=None, css="", **config):
+def videos():
+    """拼接清单：[{no, theme, items: [{name, ja 或 title}]}]"""
+    return json.loads((BASE / VIDEO["list"]).read_text(encoding="utf-8"))
+
+
+def setup(base, titles=None, css="", video=None, **config):
     """填入项目目录、标题和语言设置；config 的字段见 lesson_content.CONFIG。"""
-    global BASE, TITLES, CSS
-    BASE, TITLES, CSS = Path(base), titles or {}, css
+    global BASE, TITLES, CSS, VIDEO
+    BASE, TITLES, CSS, VIDEO = Path(base), titles or {}, css, video or {}
     lesson_content.CONFIG.update(config)
 
 

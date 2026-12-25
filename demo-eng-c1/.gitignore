@@ -5,3 +5,5 @@ __pycache__/
 # 视频和配音只留在本地，可用脚本重新生成
 *.mp4
 *.mp3
+# 片头由 assemble.py 自动生成
+videos/*/intro/

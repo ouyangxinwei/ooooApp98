@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.02,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}conditional alternatives
+Dialogue: 0,0:00:03.17,0:00:07.38,Main,,0,0,0,,{\fnMicrosoft YaHei}除了{\fnSegoe UI}if{\fnMicrosoft YaHei}，还有很多说法，但逻辑各不相同。
+Dialogue: 0,0:00:07.78,0:00:12.13,Main,,0,0,0,,{\fnMicrosoft YaHei}必须满足：{\fnSegoe UI}You can borrow it provided that you return it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只要你会归还，就可以借走。
+Dialogue: 0,0:00:12.33,0:00:17.23,Main,,0,0,0,,{\fnMicrosoft YaHei}结果不变：{\fnSegoe UI}Even if costs rise, the project will go ahead.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}即使成本上升，项目也会继续。
+Dialogue: 0,0:00:17.68,0:00:21.81,Main,,0,0,0,,{\fnMicrosoft YaHei}除非：{\fnSegoe UI}We can't proceed unless the data is verified.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}除非数据经过核实，否则不能继续。
+Dialogue: 0,0:00:22.01,0:00:27.03,Main,,0,0,0,,{\fnMicrosoft YaHei}要不是，后接名词：{\fnSegoe UI}But for your advice, I would have failed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}要不是你的建议，我就失败了。
+Dialogue: 0,0:00:27.48,0:00:30.73,Main,,0,0,0,,{\fnMicrosoft YaHei}注意，{\fnSegoe UI}unless{\fnMicrosoft YaHei}里已经有否定的意思。
+Dialogue: 0,0:00:30.88,0:00:35.54,Main,,0,0,0,,{\fnMicrosoft YaHei}不要再加{\fnSegoe UI}don't：{\fnSegoe UI}Unless you hurry, you'll miss the train.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你不快点，就会错过火车。
+Dialogue: 0,0:00:35.99,0:00:39.87,Main,,0,0,0,,{\fnSegoe UI}Rain won't stop us. We'll play ... it rains.
+Dialogue: 0,0:00:40.02,0:00:41.22,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.52,0:00:47.64,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，下雨也不影响结果，用{\fnSegoe UI}even if
+Dialogue: 0,0:00:47.79,0:00:52.67,Main,,0,0,0,,{\fnSegoe UI}Rain won't stop us. We'll play even if it rains.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}雨拦不住我们，就算下雨也照样比赛。
+Dialogue: 0,0:00:53.12,0:00:55.58,Main,,0,0,0,,{\fnMicrosoft YaHei}先想清楚逻辑，再选词。

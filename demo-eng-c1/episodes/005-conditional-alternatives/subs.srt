@@ -1,0 +1,57 @@
+1
+00:00:00,300 --> 00:00:03,023
+C1语法：conditional alternatives
+
+2
+00:00:03,173 --> 00:00:07,382
+除了if，还有很多说法，但逻辑各不相同。
+
+3
+00:00:07,782 --> 00:00:12,129
+必须满足：You can borrow it provided that you return it.
+只要你会归还，就可以借走。
+
+4
+00:00:12,329 --> 00:00:17,230
+结果不变：Even if costs rise, the project will go ahead.
+即使成本上升，项目也会继续。
+
+5
+00:00:17,680 --> 00:00:21,811
+除非：We can't proceed unless the data is verified.
+除非数据经过核实，否则不能继续。
+
+6
+00:00:22,011 --> 00:00:27,033
+要不是，后接名词：But for your advice, I would have failed.
+要不是你的建议，我就失败了。
+
+7
+00:00:27,483 --> 00:00:30,726
+注意，unless里已经有否定的意思。
+
+8
+00:00:30,876 --> 00:00:35,540
+不要再加don't：Unless you hurry, you'll miss the train.
+你不快点，就会错过火车。
+
+9
+00:00:35,990 --> 00:00:39,871
+Rain won't stop us. We'll play ... it rains.
+
+10
+00:00:40,021 --> 00:00:41,225
+该选哪一个？
+
+11
+00:00:43,525 --> 00:00:47,643
+答案是B，下雨也不影响结果，用even if
+
+12
+00:00:47,793 --> 00:00:52,666
+Rain won't stop us. We'll play even if it rains.
+雨拦不住我们，就算下雨也照样比赛。
+
+13
+00:00:53,116 --> 00:00:55,575
+先想清楚逻辑，再选词。

@@ -1,0 +1,71 @@
+{
+  "key": "a4da09cb8012",
+  "total": 52.03,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.605,
+      "text": "C1语法：mixed conditionals"
+    },
+    {
+      "start": 2.955,
+      "end": 6.564,
+      "text": "当时没早出门，现在迟到了，英语怎么说？"
+    },
+    {
+      "start": 7.164,
+      "end": 10.579,
+      "text": "都在过去：If I had left early, I would have caught the bus."
+    },
+    {
+      "start": 11.779,
+      "end": 15.56,
+      "text": "过去影响现在：If I had left early, I wouldn't be late now."
+    },
+    {
+      "start": 17.01,
+      "end": 19.957,
+      "text": "假设的是一贯的性格，结果在过去。"
+    },
+    {
+      "start": 20.307,
+      "end": 23.294,
+      "text": "If she were less cautious, she would have invested earlier."
+    },
+    {
+      "start": 24.744,
+      "end": 28.072,
+      "text": "注意，if从句里一般不用would have。"
+    },
+    {
+      "start": 28.422,
+      "end": 31.776,
+      "text": "要用had known：If I had known, I would have called."
+    },
+    {
+      "start": 33.226,
+      "end": 35.623,
+      "text": "If I had slept well, I ... tired now."
+    },
+    {
+      "start": 35.973,
+      "end": 36.977,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 39.477,
+      "end": 44.351,
+      "text": "答案是A，昨晚没睡好，影响的是现在，用wouldn't be"
+    },
+    {
+      "start": 44.701,
+      "end": 47.294,
+      "text": "If I had slept well, I wouldn't be tired now."
+    },
+    {
+      "start": 48.744,
+      "end": 51.43,
+      "text": "条件和结果，要分别判断时间。"
+    }
+  ]
+}

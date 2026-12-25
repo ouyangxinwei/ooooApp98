@@ -1,0 +1,21 @@
+{
+  "title": "Conditional Alternatives",
+  "meaning": "不用 if，也能说条件",
+  "hero": ["if → **unless / even if**", "逻辑不同，不能随便互换", "conditional alternatives"],
+  "chips": "provided that|even if|unless|but for",
+  "say": "除了[if]，还有很多说法，但逻辑各不相同。",
+  "slides": [
+    ["必须满足，还是不受影响？",
+      ["p", "You can borrow it **provided that** you return it.", "只要你会归还，就可以借走。", "必须满足：[]"],
+      ["p", "**Even if** costs rise, the project will go ahead.", "即使成本上升，项目也会继续。", "结果不变：[]"]],
+    ["除非，和要不是",
+      ["p", "We can't proceed **unless** the data is verified.", "除非数据经过核实，否则不能继续。", "除非：[]"],
+      ["p", "**But for** your advice, I would have failed.", "要不是你的建议，我就失败了。", "要不是，后接名词：[]"]],
+    ["易错点：unless 已经有否定的意思",
+      ["w", "**Unless** you **don't** hurry, you'll miss the train.", "注意，[unless]里已经有否定的意思。"],
+      ["r", "**Unless** you hurry, you'll miss the train.", "你不快点，就会错过火车。", "不要再加[don't]：[]"]]
+  ],
+  "quiz": ["Rain won't stop us. We'll play （） it rains.", "雨拦不住我们，就算下雨也照样比赛。", "unless", "even if", "B", "下雨也不影响结果，用[even if]"],
+  "ending": ["先想清楚逻辑",
+    {"show": "list", "items": ["必须满足：provided that", "除非、要不是：unless、but for", "不受影响：even if"], "say": "先想清楚逻辑，再选词。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Inverted Conditionals",
+  "meaning": "省略 if 的正式条件句",
+  "hero": ["If you should → **Should you**", "去掉 if，把 should / were / had 提前", "inverted conditionals"],
+  "chips": "Should|Were|Had",
+  "say": "邮件里的[Should you need help]，是什么意思？",
+  "slides": [
+    ["可能发生的事，和纯粹的假设",
+      ["p", "**Should you need** any help, please contact us.", "如需帮助，请联系我们。", "邮件通知常用：[]"],
+      ["p", "**Were the plan to fail**, we would lose everything.", "假如计划失败，我们会失去一切。", "假设性更强：[]"]],
+    ["与事实相反",
+      ["p", "**Were I** in your position, I would wait.", "我要是你，就会再等等。", "和现在相反：[]"],
+      ["p", "**Had we known**, we would have left earlier.", "早知道的话，我们就早点出发了。", "和过去相反：[]"]],
+    ["易错点：否定时不能缩写",
+      ["w", "**Hadn't we known**, we would have waited.", "注意，不能把缩写的[hadn't]提到前面。"],
+      ["r", "**Had we not known**, we would have waited.", "要不是知道了，我们就会一直等。", "[not]放在主语后面：[]"],
+      {"say": "这些说法很正式，日常说话用[if]就好。"}]
+  ],
+  "quiz": ["（） I known the truth, I would have told you.", "我要是知道真相，早就告诉你了。", "If", "Had", "B", "后面是[known]，说明省略了[if]，用[Had]"],
+  "ending": ["三个词，三种假设",
+    {"show": "list", "items": ["Should：可能发生", "Were：与现在相反，或纯粹假设", "Had：与过去相反"], "say": "三个词，三种假设，语气都比较正式。"}]
+}

@@ -1,0 +1,76 @@
+{
+  "key": "1f2dd33ae36b",
+  "total": 59.72,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.647,
+      "text": "C1语法：inverted conditionals"
+    },
+    {
+      "start": 2.997,
+      "end": 6.192,
+      "text": "邮件里的Should you need help，是什么意思？"
+    },
+    {
+      "start": 6.792,
+      "end": 10.804,
+      "text": "邮件通知常用：Should you need any help, please contact us."
+    },
+    {
+      "start": 12.004,
+      "end": 15.895,
+      "text": "假设性更强：Were the plan to fail, we would lose everything."
+    },
+    {
+      "start": 17.345,
+      "end": 20.556,
+      "text": "和现在相反：Were I in your position, I would wait."
+    },
+    {
+      "start": 21.756,
+      "end": 25.123,
+      "text": "和过去相反：Had we known, we would have left earlier."
+    },
+    {
+      "start": 26.573,
+      "end": 30.005,
+      "text": "注意，不能把缩写的hadn't提到前面。"
+    },
+    {
+      "start": 30.355,
+      "end": 34.363,
+      "text": "not放在主语后面：Had we not known, we would have waited."
+    },
+    {
+      "start": 35.563,
+      "end": 39.589,
+      "text": "这些说法很正式，日常说话用if就好。"
+    },
+    {
+      "start": 40.189,
+      "end": 42.212,
+      "text": "... I known the truth, I would have told you."
+    },
+    {
+      "start": 42.562,
+      "end": 43.562,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.062,
+      "end": 51.604,
+      "text": "答案是B，后面是known，说明省略了if，用Had"
+    },
+    {
+      "start": 51.954,
+      "end": 54.161,
+      "text": "Had I known the truth, I would have told you."
+    },
+    {
+      "start": 55.611,
+      "end": 59.12,
+      "text": "三个词，三种假设，语气都比较正式。"
+    }
+  ]
+}

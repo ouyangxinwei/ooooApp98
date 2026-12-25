@@ -1,0 +1,71 @@
+{
+  "key": "3d8602dac766",
+  "total": 55.975,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.823,
+      "text": "C1语法：conditional alternatives"
+    },
+    {
+      "start": 3.173,
+      "end": 7.182,
+      "text": "除了if，还有很多说法，但逻辑各不相同。"
+    },
+    {
+      "start": 7.782,
+      "end": 11.129,
+      "text": "必须满足：You can borrow it provided that you return it."
+    },
+    {
+      "start": 12.329,
+      "end": 16.23,
+      "text": "结果不变：Even if costs rise, the project will go ahead."
+    },
+    {
+      "start": 17.68,
+      "end": 20.811,
+      "text": "除非：We can't proceed unless the data is verified."
+    },
+    {
+      "start": 22.011,
+      "end": 26.033,
+      "text": "要不是，后接名词：But for your advice, I would have failed."
+    },
+    {
+      "start": 27.483,
+      "end": 30.526,
+      "text": "注意，unless里已经有否定的意思。"
+    },
+    {
+      "start": 30.876,
+      "end": 34.54,
+      "text": "不要再加don't：Unless you hurry, you'll miss the train."
+    },
+    {
+      "start": 35.99,
+      "end": 39.671,
+      "text": "Rain won't stop us. We'll play ... it rains."
+    },
+    {
+      "start": 40.021,
+      "end": 41.025,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.525,
+      "end": 47.443,
+      "text": "答案是B，下雨也不影响结果，用even if"
+    },
+    {
+      "start": 47.793,
+      "end": 51.666,
+      "text": "Rain won't stop us. We'll play even if it rains."
+    },
+    {
+      "start": 53.116,
+      "end": 55.375,
+      "text": "先想清楚逻辑，再选词。"
+    }
+  ]
+}

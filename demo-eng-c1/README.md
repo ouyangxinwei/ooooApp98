@@ -30,7 +30,7 @@
 
 ## 生成短片
 
-目前做了两条试看：`001-past-modals` 和 `002-nuanced-modality`（在 `episodes/` 下）。文案写法和 [N1 的 content.json](../demo-n1-60s/README.md#contentjson-写法) 相同，区别如下：
+视频和条目的对应关系写在 [videos.json](./videos.json)，条目在 `episodes/` 下。文案写法和 [N1 的 content.json](../demo-n1-60s/README.md#contentjson-写法) 相同，区别如下：
 
 - 写日语的位置改写英语，不用注音；`[...]` 里用英语音色，画面上的 `（）` 空格自动变成下划线。
 - 可以加 `ending`：`[页标题, 行……]`，放在小练习后面，用 `list` 列出两三点总结。
@@ -43,9 +43,10 @@
 ```powershell
 python demo-eng-c1/build.py --check            # 只检查文案和排版
 python demo-eng-c1/build.py 001-past-modals    # 生成一条
+python demo-eng-c1/assemble.py 1               # 拼成视频 01，没做好的条目会先生成
 ```
 
-成片只留在本地。共用代码在 `common/lesson.py`；多条拼成一个视频的功能还没做。
+成片只留在本地。共用代码在 `common/lesson.py`。
 
 ## 单条内容卡标准
 

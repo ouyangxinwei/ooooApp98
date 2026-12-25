@@ -14,7 +14,9 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE.parent / "common"))
 import lesson
 
-lesson.setup(BASE, {i["name"]: i["ja"] for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) for i in v["items"]})
+lesson.setup(BASE, {i["name"]: i["ja"] for v in json.loads((BASE / "catalog.json").read_text(encoding="utf-8")) for i in v["items"]},
+             video={"list": "catalog.json", "prefix": "n1", "title": "{日本語|にほんご} N1 {文法|ぶんぽう}", "series": "日语N1语法",
+                    "start": "一共{n}条，从简单到难，我们开始吧。", "tags": "#日语学习 #日语语法 #JLPT #N1"})
 
 if __name__ == "__main__":
     lesson.main()

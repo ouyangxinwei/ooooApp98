@@ -14,7 +14,7 @@ python demo-n1-60s/build.py --check    # 只检查内容，几乎不花时间
 
 3. 把开销记到 [COSTS.md](COSTS.md)：`python demo-n1-60s/usage.py --add "第 N 集 xxx"`（统计最近一次提问以来的开销；一次做多集就合记一行）。
 
-成片是 `episodes/<名称>/final.mp4`（1920×1080，30fps），同目录的 `index.html` 可在浏览器预览画面（无声）。
+成片是 `episodes/<名称>/final.mp4`（1920×1080，30fps），同目录的 `index.html` 可在浏览器预览画面（无声）。成片和配音只留在本地，不上传到仓库；换电脑后运行 `build.py` 会重新生成。
 
 **省 token**：一次写好多集再统一生成；每批新视频开新会话；自动检查通过就不必让 AI 逐张看截图。
 

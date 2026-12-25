@@ -39,7 +39,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--seconds", type=float, default=300.0)
     ap.add_argument("--out", default="recordings/headless-full.mp4")
-    ap.add_argument("--url", default="file:///C:/Users/shiniouyou/Dola/chats/2026-12-25/new-chat/demo-5min-dashboard/index.html")
+    ap.add_argument("--url", default=(Path(__file__).resolve().parent.parent / "index.html").as_uri())
     args = ap.parse_args()
 
     out = Path(args.out); out.parent.mkdir(parents=True, exist_ok=True)

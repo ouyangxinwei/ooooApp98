@@ -4,18 +4,14 @@ build_video.py —— 把浏览器真实操作截图按顺序合成带中文字�
 说明：本环境没有实时屏幕录制器，本片由“真实运行页面的连续状态帧”合成，
 每一帧都是 todo.html 在浏览器里真实操作后的截图，不是 AI 生成画面。
 """
-import os
-import shutil
 from pathlib import Path
 
 import imageio
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-BASE = Path(r"C:\Users\shiniouyou\Dola\chats\2026-12-25\new-chat\demo-todo-html")
+BASE = Path(__file__).resolve().parent
 FRAME_DIR = BASE / "frames"
-FRAME_DIR.mkdir(exist_ok=True)
-TEMP = Path(os.environ["TEMP"])
 OUT = BASE / "todo-demo.mp4"
 
 FPS = 10
@@ -48,8 +44,7 @@ def font(size, bold=False):
 
 
 def add_caption(path, caption, seconds):
-    src = TEMP / path
-    shutil.copy(src, FRAME_DIR / path)
+    src = FRAME_DIR / path
     img = Image.open(src).convert("RGB")
     ratio = W / img.width
     img = img.resize((W, int(img.height * ratio)), Image.LANCZOS)

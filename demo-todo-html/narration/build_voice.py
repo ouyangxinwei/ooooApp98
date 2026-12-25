@@ -10,7 +10,7 @@ from pathlib import Path
 import edge_tts
 import imageio_ffmpeg
 
-BASE = Path(r"C:\Users\shiniouyou\Dola\chats\2026-12-25\new-chat\demo-todo-html")
+BASE = Path(__file__).resolve().parent.parent
 NAR = BASE / "narration"
 CUE_DIR = NAR / "cues"
 CUE_DIR.mkdir(parents=True, exist_ok=True)

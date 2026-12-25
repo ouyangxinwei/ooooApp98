@@ -9,8 +9,10 @@ python demo-planner-ai/make.py
 ```
 
 - 先激活 `.venv`；`daily_weekly_planner` 仓库要放在本仓库旁边（或用 `--app` 指定位置），脚本只读取它。
+- 只检查、不录制（约 5 秒）：`python demo-planner-ai/make.py --check`。
 - 只看某几秒的画面：`python demo-planner-ai/make.py --still 9 25 46 --out 目录`。
 - 重新生成不花 token；旁白改了文字才需要联网配音。
+- 只会重新截取变化的画面，缓存在 `.cache/`（约 200 MB，可随时删除，删后下次完整录制）。
 
 ## 改内容只改 demo.json
 
@@ -25,6 +27,12 @@ python demo-planner-ai/make.py
 
 要演示应用的其他功能，可复制本目录后改 `demo.json`；邮件、JSON 等说明画面在 `stage.html` 里。
 
+## 自动检查
+
+录制前会快速走一遍全部操作，有问题就停止并指出是第几秒：按钮或框选区超出画面、点击时被说明画面挡住、镜头没停稳就进入下一步、文字放不下、字幕超过一行、应用里找不到目标。
+
+检查不了配音是否自然、画面是否好看；镜头特写时旁边的文字被裁掉属于正常，不会提示。
+
 ## 哪些是真的，哪些是示意
 
 - **真实**：慢慢计划的全部界面、点击、生成的提示词、预览和导入结果。
@@ -32,4 +40,4 @@ python demo-planner-ai/make.py
 - 登录沿用应用自动化测试的隔离方式，不使用真实账号；录制时禁止页面访问外部网络。
 - “今天”固定为 2026-12-25，以后重录结果一致。
 
-开销记录见 [COSTS.md](../demo-n1-60s/COSTS.md)。
+开销记录见 [COSTS.md](../common/COSTS.md)。

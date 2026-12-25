@@ -22,7 +22,12 @@ def is_prompt(d):
     c = (d.get("message") or {}).get("content")
     if d.get("type") != "user" or d.get("isMeta") or d.get("isSidechain"):
         return False
-    return isinstance(c, str) or isinstance(c, list) and not any(x.get("type") == "tool_result" for x in c)
+    if isinstance(c, list):
+        if any(x.get("type") == "tool_result" for x in c):
+            return False
+        c = "".join(x.get("text", "") for x in c)
+    # 后台任务通知、工具加载提示和图片说明不是用户的提问
+    return bool(c) and not re.match(r"\s*(<system-reminder>\s*)?(<task-notification|\[SYSTEM NOTIFICATION|Tool loaded\.|\[Image: )", c)
 
 
 def main():

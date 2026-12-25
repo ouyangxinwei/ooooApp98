@@ -10,9 +10,10 @@
 ```powershell
 python demo-n1-60s/build.py            # 生成所有新增或改过的集
 python demo-n1-60s/build.py --check    # 只检查内容，几乎不花时间
+python demo-n1-60s/build.py --force    # 全部重新生成
 ```
 
-3. 把开销记到 [COSTS.md](COSTS.md)：`python demo-n1-60s/usage.py --add "第 N 集 xxx"`（统计最近一次提问以来的开销；一次做多集就合记一行）。
+3. 把开销记到 [COSTS.md](../common/COSTS.md)：`python common/usage.py --add "第 N 集 xxx"`（统计最近一次提问以来的开销；一次做多集就合记一行）。
 
 成片是 `episodes/<名称>/final.mp4`（1920×1080，30fps），同目录的 `index.html` 可在浏览器预览画面（无声）。成片和配音只留在本地，不上传到仓库；换电脑后运行 `build.py` 会重新生成。
 
@@ -44,7 +45,7 @@ python demo-n1-60s/build.py --check    # 只检查内容，几乎不花时间
 
 内容有问题时不会生成：格式错误、画面上的日语汉字漏注音、字幕过长、画面放不下。片长不在 45～75 秒之间只提醒。检查不了日语是否正确、配音是否自然。
 
-配音按文案缓存在 `narration/`，改哪句就只重新生成哪句（需联网）。音色、字体、停顿时间在 `build.py` 顶部。
+配音按文案缓存在 `narration/`，改哪句就只重新生成哪句（需联网）。停顿时间在 `build.py` 顶部，音色和字体在 `common/video.py`。
 
 ## 以后的计划：按语法复杂度分级（尚未实现）
 

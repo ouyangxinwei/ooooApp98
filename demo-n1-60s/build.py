@@ -6,73 +6,23 @@ build.py —— 由 episodes/<名称>/content.json 生成语法短片，可一�
 用法：python build.py                    # 生成所有新增或改过的集
       python build.py 名称1 名称2      # 只生成指定的集
       python build.py --check          # 只检查内容，不配音、不生成
+      python build.py --force          # 全部重新生成（改过 common/video.py 且想应用到旧集时用）
 依赖：仓库根目录 requirements.txt；Chrome 或 Edge；新文案首次配音需联网
 """
-import argparse, asyncio, base64, hashlib, json, os, shutil, subprocess, sys, tempfile, time, urllib.request, wave
+import argparse, asyncio, hashlib, json, subprocess, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import edge_tts
-import imageio_ffmpeg
 import numpy as np
-import websocket
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "common"))
 from content import expand
+from video import FF, FONTS, FPS, RATE, Page, lang_of, load_audio, stamp, synthesize, voice_file, write_wav
 
 BASE = Path(__file__).resolve().parent
-FF = imageio_ffmpeg.get_ffmpeg_exe()
-VOICES = {"zh": "zh-CN-XiaoxiaoNeural", "ja": "ja-JP-NanamiNeural"}
-FONTS = {"zh": "Microsoft YaHei", "ja": "Yu Gothic"}
-RATE = 48000
-FPS = 30
 TARGET = (45, 75)  # 期望时长范围（秒），超出只提醒
 WORKERS = 2  # 并行采集画面的浏览器数；截图本身很吃 CPU，再多不会更快
 PART_GAP, CUE_GAP, SLIDE_GAP = 0.12, 0.35, 0.6  # 句内切换语言 / 句间 / 翻页的停顿秒数
-CHROME = [
-    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
-    r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
-    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-]
-
-
-def lang_of(part):
-    return "ja" if "ja" in part else "zh"
-
-
-def voice_file(ep, part):
-    """文件名取自音色和文案：改了文案会自动重新配音，没改则复用。"""
-    lang = lang_of(part)
-    text = part.get("read", part[lang])  # read 可指定读法，不影响字幕
-    key = hashlib.sha1(f"{VOICES[lang]}|{text}".encode("utf-8")).hexdigest()[:12]
-    return ep / "narration" / f"{lang}-{key}.mp3", text, VOICES[lang]
-
-
-async def synthesize(ep, parts):
-    limit = asyncio.Semaphore(4)
-
-    async def one(path, text, voice):
-        async with limit:
-            tmp = path.with_suffix(".part")
-            await edge_tts.Communicate(text, voice).save(str(tmp))
-            tmp.replace(path)
-
-    (ep / "narration").mkdir(exist_ok=True)
-    jobs = {f[0]: f for f in (voice_file(ep, p) for p in parts) if not f[0].exists()}
-    await asyncio.gather(*(one(*j) for j in jobs.values()))
-    print(f"配音：新生成 {len(jobs)} 条")
-
-
-def load_audio(path):
-    """解码、去掉首尾静音，并统一音量。"""
-    raw = subprocess.run([FF, "-loglevel", "error", "-i", str(path), "-f", "s16le", "-ac", "1", "-ar", str(RATE), "-"],
-                         capture_output=True, check=True).stdout
-    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
-    loud = np.flatnonzero(np.abs(a) > 0.01)
-    if not len(loud):
-        raise RuntimeError(f"配音没有声音: {path}")
-    pad = int(0.04 * RATE)
-    a = a[max(0, loud[0] - pad):loud[-1] + pad]
-    return a * min(0.1 / np.sqrt(np.mean(a ** 2)), 0.95 / np.abs(a).max())
 
 
 def build_timeline(ep, content):
@@ -97,21 +47,11 @@ def build_timeline(ep, content):
     for start, audio in clips:
         i = int(start * RATE)
         track[i:i + len(audio)] += audio
-    with wave.open(str(ep / "voice.wav"), "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
-        w.writeframes((track[:int(t * RATE)] * 32767).astype("<i2").tobytes())
+    write_wav(ep / "voice.wav", track[:int(t * RATE)])
     (ep / "timeline.json").write_text(json.dumps(
         {"total": content["total"], "cues": [
             {"start": c["start"], "end": c["end"], "text": "".join(p[lang_of(p)] for p in c["parts"])}
             for s in content["slides"] for c in s["cues"]]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-
-
-def stamp(t, srt=False):
-    n = round(t * (1000 if srt else 100))
-    unit = 1000 if srt else 100
-    s, frac = divmod(n, unit)
-    h, m, s = s // 3600, s // 60 % 60, s % 60
-    return f"{h:02d}:{m:02d}:{s:02d},{frac:03d}" if srt else f"{h}:{m:02d}:{s:02d}.{frac:02d}"
 
 
 def build_subtitles(ep, content):
@@ -134,70 +74,6 @@ def build_subtitles(ep, content):
         srt.append(f"{n}\n{stamp(c['start'], True)} --> {stamp(c['end'] + 0.2, True)}\n{plain}\n")
     (ep / "subs.ass").write_text("\n".join(ass) + "\n", encoding="utf-8")
     (ep / "subs.srt").write_text("\n".join(srt), encoding="utf-8")
-
-
-class Page:
-    """用 DevTools 协议控制一个独立的无头浏览器。"""
-
-    def __init__(self, url):
-        exe = next((p for p in CHROME if os.path.exists(p)), None)
-        if not exe:
-            raise RuntimeError("未找到 Chrome / Edge")
-        self.profile = tempfile.mkdtemp(prefix="n1-video-")
-        self.proc = subprocess.Popen(
-            [exe, "--headless=new", "--disable-gpu", "--remote-debugging-port=0", "--hide-scrollbars", "--no-first-run",
-             f"--user-data-dir={self.profile}", url], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        self.ws, self.n = None, 0
-        try:
-            port_file = Path(self.profile) / "DevToolsActivePort"
-            deadline = time.time() + 20
-            target = None
-            while not target:
-                if time.time() > deadline:
-                    raise RuntimeError("浏览器启动超时")
-                time.sleep(0.2)
-                try:
-                    port = port_file.read_text().split()[0]
-                    with urllib.request.urlopen(f"http://127.0.0.1:{port}/json/list", timeout=5) as r:
-                        target = next((p for p in json.load(r) if p["type"] == "page" and p["url"].startswith("file:")), None)
-                except (OSError, IndexError):
-                    pass
-            self.ws = websocket.create_connection(target["webSocketDebuggerUrl"], timeout=30, suppress_origin=True)
-            self.call("Emulation.setDeviceMetricsOverride", width=1920, height=1080, deviceScaleFactor=1, mobile=False)
-            while not self.eval("document.readyState === 'complete' && typeof render === 'function'"):
-                if time.time() > deadline:
-                    raise RuntimeError("页面加载失败，请在浏览器中打开 index.html 查看报错")
-                time.sleep(0.1)
-            self.eval("document.fonts.ready.then(() => true)")
-        except BaseException:
-            self.close()
-            raise
-
-    def call(self, method, **params):
-        self.n += 1
-        self.ws.send(json.dumps({"id": self.n, "method": method, "params": params}))
-        while True:
-            msg = json.loads(self.ws.recv())
-            if msg.get("id") == self.n:
-                if "error" in msg:
-                    raise RuntimeError(f"{method}: {msg['error']}")
-                return msg["result"]
-
-    def eval(self, js):
-        r = self.call("Runtime.evaluate", expression=js, awaitPromise=True, returnByValue=True)
-        if "exceptionDetails" in r:
-            raise RuntimeError(f"页面脚本出错: {r['exceptionDetails']}")
-        return r["result"].get("value")
-
-    def shot(self):
-        return base64.b64decode(self.call("Page.captureScreenshot", format="jpeg", quality=95)["data"])
-
-    def close(self):
-        if self.ws:
-            self.ws.close()
-        self.proc.terminate()
-        self.proc.wait(10)
-        shutil.rmtree(self.profile, ignore_errors=True)
 
 
 def capture(url, indexes):
@@ -271,9 +147,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episodes", nargs="*", help="episodes/ 下的目录名；不写则生成所有新增或改过的集")
     ap.add_argument("--check", action="store_true", help="只检查内容")
+    ap.add_argument("--force", action="store_true", help="没改过的集也重新生成")
     args = ap.parse_args()
     every = sorted(p.parent for p in (BASE / "episodes").glob("*/content.json"))
-    eps = [BASE / "episodes" / n for n in args.episodes] or (every if args.check else [e for e in every if not up_to_date(e)])
+    eps = [BASE / "episodes" / n for n in args.episodes] or (every if args.check or args.force else [e for e in every if not up_to_date(e)])
 
     failed, ready = [], []
     for ep in eps:  # 先检查全部内容，有问题就不浪费时间生成

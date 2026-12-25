@@ -11,8 +11,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-sys.path.insert(0, str(BASE.parent / "demo-n1-60s"))
-from build import CHROME
+sys.path.insert(0, str(BASE.parent / "common"))
+from video import CHROME
 
 
 def parse_frames(s):

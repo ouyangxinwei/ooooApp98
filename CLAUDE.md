@@ -8,7 +8,14 @@
 ## 日语 N1 语法短片
 
 - 做新的一集先读 `demo-n1-60s/README.md`，按它写 `content.json`，不需要读脚本源码。
-- 每次做完都用 `usage.py --add` 把时间和 token 开销记到 `demo-n1-60s/COSTS.md`。
+
+## 产品功能演示视频
+
+- 做新的演示先读 `demo-planner-ai/README.md`，尽量只改 `demo.json`；先跑 `--check`，通过后再录制。
+
+## 开销记录
+
+- 每个视频做完都用 `common/usage.py --add` 把时间和 token 开销记到 `common/COSTS.md`。
 
 ## 选题偏好
 

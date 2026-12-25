@@ -37,8 +37,8 @@ body{margin:0;width:1920px;height:1080px;overflow:hidden;background:radial-gradi
 <svg id="cursor" viewBox="0 0 22 26"><path d="M2 1v19l5-4.5 3.4 8 3.6-1.6-3.4-7.7H18z" fill="#fff" stroke="#111" stroke-width="1.6"/></svg>
 <div class="panel" id="hook">学习会议太多，整理起来很麻烦？<small>让 AI 帮你整理学习会议，只需一分钟</small></div>
 <div class="panel" id="source"><div class="tag">网页 / 邮件里的活动信息 · 演示样例</div><div class="paper" id="mail"></div></div>
-<div class="panel" id="handoff"><div class="tag">由你复制并发送，应用不会自动调用 AI</div><div class="row"><div class="paper doc" id="prompt"></div><div id="arrow">➜</div><div id="ai">外部 AI 助手<small>Claude 等<br>粘贴提示词并发送</small></div></div></div>
-<div class="panel" id="json"><div class="tag">外部 AI 助手返回的 JSON · 演示样例</div><div class="row"><div id="code"></div><div id="chips"></div></div></div>
+<div class="panel" id="handoff"><div class="tag">由你复制并发送，应用不会自动调用 AI</div><div class="row"><div class="paper doc" id="prompt" data-crop></div><div id="arrow">➜</div><div id="ai">外部 AI 助手<small>Claude 等<br>粘贴提示词并发送</small></div></div></div>
+<div class="panel" id="json"><div class="tag">外部 AI 助手返回的 JSON · 演示样例</div><div class="row"><div id="code" data-crop></div><div id="chips"></div></div></div>
 </div></div>
 <div class="panel" id="end"><h1></h1><h2></h2><p>让 AI 帮助整理，让时间用在更重要的事情上。</p></div>
 <div id="sub"></div>
@@ -68,8 +68,6 @@ async function prepare(){
   const real=win.fetch.bind(win);
   win.fetch=(u,o)=>String(u.url||u).includes('/rpc/planner_login')?Promise.resolve(new win.Response('true',{status:200,headers:{'Content-Type':'application/json'}})):real(u,o);
   Object.defineProperty(win.navigator,'clipboard',{value:{writeText:async s=>{prompt=s;$('prompt').textContent=s}}});
-  const offset=new Date(D.today+'T10:00:00+09:00')-Date.now(), RD=win.Date;   // 固定“今天”，以后重录结果一致
-  win.Date=class extends RD{constructor(...a){a.length?super(...a):super(RD.now()+offset)}static now(){return RD.now()+offset}};
   const st=doc.createElement('style'); st.textContent='*,*::before,*::after{transition:none!important;animation:none!important;caret-color:transparent!important}'; doc.head.append(st);
   await until(()=>{const c=doc.querySelector('#choose-personal');if(c&&c.getClientRects().length)c.click();return find('#access-form')&&doc.querySelector('#gate-key')},'登录表单');
   for(const [s,v] of [['#gate-key','demo-public-key'],['#sync-url','https://example.supabase.co'],['#sync-key','demo-public-key'],['#gate-password','not-a-real-password']])doc.querySelector(s).value=v;
@@ -108,8 +106,49 @@ async function render(t){
   D.fields.forEach((f,i)=>{const on=t>=f.at,now=on&&(i===D.fields.length-1||t<D.fields[i+1].at);f.line.className=now?'on':'';f.chip.style.opacity=ease((t-f.at)/.4);f.chip.style.borderColor=now?'#ff8a2b':'#ffffff22'});
   const cue=D.narration.find(c=>t>=c.at-.05&&t<c.end+.35);$('sub').textContent=cue?cue.zh.replace(/，$/,''):'';
   void document.body.offsetHeight;
-  const moving=D.panels[2];
-  return [next,app.style.transform,px,py,q<1&&q>=0?q:'',$('ring').style.opacity,fade,cue?cue.at:'',t>=moving.from&&t<moving.to?t:'',D.fields.map(f=>f.chip.style.opacity+f.line.className)].join('|');
+  return fingerprint();
+}
+// 画面指纹：可见元素的内容和内联样式 + 命中的样式规则 + 应用内容。改了哪里，只有受影响的帧会重录
+let appKey='',appCss='',appStep=-1;const rulesOf={};
+function hash(s){let a=0xdeadbeef,b=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);a=Math.imul(a^c,2654435761);b=Math.imul(b^c,1597334677)}return (a>>>0).toString(36)+(b>>>0).toString(36)+s.length}
+function fingerprint(){
+  if(appStep!==next){
+    appStep=next;
+    appCss=appCss||hash([...doc.styleSheets].map(x=>{try{return [...x.cssRules].map(r=>r.cssText).join('')}catch(e){return x.href}}).join(''));
+    const act=doc.activeElement;
+    appKey=hash(appCss+doc.documentElement.className+doc.body.className+find('#app-shell').outerHTML.replace(/ data-meeting-id="[^"]*"/g,'')+[...doc.querySelectorAll('#app-shell input,#app-shell textarea,#app-shell select')].map(e=>e.value+(e===act?'*':'')).join('|'));
+  }
+  const seen=[...document.body.children].filter(e=>e.tagName!=='SCRIPT'),hidden=e=>e.style.opacity==='0';
+  const strip=e=>{if(hidden(e))return'';const c=e.cloneNode(false);if(e.id==='app')c.removeAttribute('src');const o=c.outerHTML||'';return o+[...e.childNodes].map(n=>n.nodeType===1?strip(n):n.nodeType===3?n.data:'').join('')};
+  const html=seen.map(strip).join(''),ctx=[...document.querySelectorAll('.panel')].filter(e=>!hidden(e)).map(e=>e.id).join();
+  const rule=r=>{const m=[...document.querySelectorAll(r.selectorText)].some(e=>{for(;e&&e!==document;e=e.parentNode)if(hidden(e))return false;return true});return m?r.cssText:''};
+  const css=rulesOf[ctx+$('ring').style.opacity+hidden($('ripple'))+'/'+D.fields.filter(f=>f.line.className).length]??=hash([...document.styleSheets[0].cssRules].map(rule).join(''));
+  return hash(html)+'.'+css+'.'+appKey;
+}
+// 录制前检查：目标是否完整露出、有没有被说明画面挡住、文字是否放得下
+async function check(){
+  const bad=[],view=$('view').getBoundingClientRect(),say=(t,m)=>bad.push(t.toFixed(1)+' 秒：'+m);
+  const place=target=>{const a=app.getBoundingClientRect(),s=a.width/app.offsetWidth,b=box(target);return{l:a.x+b.x*s-view.x,t:a.y+b.y*s-view.y,r:a.x+b.right*s-view.x,b:a.y+b.bottom*s-view.y}};
+  const covered=()=>D.panels.some(p=>+$(p.id).style.opacity>.05);
+  const inside=(t,target)=>{const p=place(target),o=[];if(p.l<0)o.push('左');if(p.t<0)o.push('上');if(p.r>VW)o.push('右');if(p.b>VH)o.push('下');if(o.length)say(t,`「${target}」超出画面${o.join('、')}侧`);if(covered())say(t,`「${target}」被说明画面挡住`)};
+  const marks=[];
+  D.steps.forEach((s,i)=>{
+    if(s.do==='click'||s.do==='fill')marks.push([s.at-.02,s.target]);
+    if(s.do==='ring')marks.push([s.at+s.dur-.05,s.target]);
+    if(s.do==='zoom'){const e=s.at+s.dur,later=D.steps.slice(i+1).find(x=>x.do!=='ring');if(later&&later.at<e-.01)say(s.at,`镜头还没停稳，${later.at} 秒就开始下一步`)}
+  });
+  D.panels.forEach(p=>marks.push([Math.min((p.from+p.to)/2,D.total-.1),null,p]));
+  D.narration.forEach(c=>marks.push([(c.at+c.end)/2,null,null,c]));
+  marks.sort((a,b)=>a[0]-b[0]);
+  for(const [t,target,panel,cue] of marks){
+    try{
+      await render(t);
+      if(target)inside(t,target);
+      if(panel){for(const e of [$(panel.id),...$(panel.id).querySelectorAll('*')]){if(e.dataset.crop===undefined&&(e.scrollWidth>e.clientWidth+1||e.scrollHeight>e.clientHeight+1)&&getComputedStyle(e).display!=='inline')say(t,`${panel.id} 画面的文字放不下：${e.textContent.trim().slice(0,12)}`)}}
+      if(cue){const r=document.createRange();r.selectNodeContents($('sub'));if(r.getClientRects().length>1)say(t,'字幕超过一行：'+cue.zh)}
+    }catch(e){say(t,e.message);break}
+  }
+  return bad;
 }
 const state=()=>({prompt,meetings:JSON.parse(localStorage.getItem('planner:learning_meetings')||'[]')});
 </script></body></html>

@@ -9,8 +9,8 @@ import argparse, asyncio, subprocess, wave
 
 import numpy as np
 
-from render import BASE, render  # 同时把 demo-n1-60s 加入搜索路径
-from build import FF, FONTS, RATE, load_audio, stamp, synthesize, voice_file
+from render import BASE, render  # 同时把 common 加入搜索路径
+from video import FF, FONTS, RATE, load_audio, stamp, synthesize, voice_file
 
 FPS, DUR = 30, 8.5
 LINES = ["记住不要用锅铲翻搅，用铲背轻轻推动，", "中小火焖煮五分钟，让豆腐吸满麻辣汤汁。"]

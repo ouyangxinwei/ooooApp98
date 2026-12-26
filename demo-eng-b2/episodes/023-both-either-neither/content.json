@@ -1,0 +1,24 @@
+{
+  "title": "Both, Either, Neither",
+  "meaning": "两者都、任一、都不",
+  "hero": ["both / either / **neither**", "说的都是两个", "both, either, neither"],
+  "chips": "两个都|任一个|两个都不",
+  "say": "两个都不对，英语用单数还是复数？",
+  "slides": [
+    ["两个都，还是两个都不？",
+      ["p", "**Both** hotels are near the station.", "两家酒店都在车站附近。", "两个都：[]"],
+      ["p", "**Neither** hotel is cheap.", "两家酒店都不便宜。", "两个都不：[]"]],
+    ["哪个都行：either",
+      ["p", "You can pay by card or in cash. **Either** is fine.", "可以刷卡或付现金，哪种都行。", "哪个都行：[]"]],
+    ["易错点：neither 直接接单数名词",
+      ["w", "**Neither answers** is correct.", "直接接名词时，不能用复数。"],
+      ["r", "**Neither answer** is correct.", "两个答案都不对。", "要用单数：[]"],
+      {"say": "但[neither of]后面，要用复数名词。"}],
+    ["成对使用",
+      ["p", "**Both** the design **and** the price are excellent.", "设计和价格都很出色。", "两者都：[]"],
+      ["p", "**Neither** the bus **nor** the train was on time.", "公交和火车都没准点。", "两者都不：[]"]]
+  ],
+  "quiz": ["（） of my parents speaks French.", "我父母都不会说法语。", "Neither", "Both", "A", "动词是单数[speaks]，不能用[both]"],
+  "ending": ["说的都是两个",
+    {"show": "list", "items": ["both + 复数", "either / neither + 单数", "both … and，neither … nor"], "say": "[both]接复数，另外两个直接接单数名词。"}]
+}

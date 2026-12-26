@@ -1,0 +1,21 @@
+{
+  "title": "I Wish You Would",
+  "meaning": "希望别人改变，或者抱怨",
+  "hero": ["I wish you **would**…", "真希望你能……", "I wish you would"],
+  "chips": "希望改变|抱怨|祝愿用 hope",
+  "say": "邻居太吵，想抱怨一句，怎么说？",
+  "slides": [
+    ["希望别人改变，或者抱怨",
+      ["p", "I wish you **would listen** to me.", "真希望你能听我说。", "希望对方改变：[]"],
+      ["p", "I wish they **would stop** making so much noise at night.", "真希望他们晚上别那么吵。", "抱怨：[]"]],
+    ["天气也可以，祝愿就用 hope",
+      ["p", "I wish it **would stop** raining.", "真希望雨能停。", "天气也可以：[]"],
+      ["p", "I **hope** you **pass** the exam.", "希望你考试通过。", "祝愿用[hope]：[]"]],
+    ["易错点：说自己的状态，不用 would",
+      ["w", "I wish I **would have** a bigger flat.", "说自己的状态，不用[would]。"],
+      ["r", "I wish I **had** a bigger flat.", "要是我的公寓大一点就好了。", "要用过去式：[]"]]
+  ],
+  "quiz": ["I wish he （） smoking. I hate the smell.", "真希望他别抽烟了，我受不了那个味道。", "would stop", "will stop", "A", "希望别人改变，用[would]"],
+  "ending": ["先问：希望谁改变？",
+    {"show": "list", "items": ["希望别人改变：wish … would", "希望自己情况不同：wish + 过去式", "祝愿：hope"], "say": "先想清楚希望的是什么，再选说法。"}]
+}

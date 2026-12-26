@@ -1,0 +1,24 @@
+{
+  "title": "Present Perfect or Past Simple",
+  "meaning": "和现在有关，还是只说过去？",
+  "hero": ["I've lost / **I lost**", "先看这件事和现在有没有关系", "present perfect or past simple"],
+  "chips": "影响现在|只说过去|时间词",
+  "say": "钥匙丢了，说[I've lost]还是[I lost]？",
+  "slides": [
+    ["影响现在，还是只说过去？",
+      ["p", "I**'ve lost** my keys. I can't get in.", "我钥匙丢了，进不了门。", "影响现在：[]"],
+      ["p", "I **lost** my keys yesterday, but I found them.", "我昨天丢了钥匙，不过找到了。", "只说过去：[]"]],
+    ["到现在还在继续吗？",
+      ["p", "She **has worked** here since 2020.", "她从2020年起就在这里工作。", "一直到现在：[]"],
+      ["p", "She **worked** here for two years, and then she left.", "她在这里工作了两年，后来离开了。", "已经结束：[]"]],
+    ["易错点：有明确的过去时间",
+      ["w", "I **have seen** him yesterday.", "有[yesterday]，就不用现在完成时。"],
+      ["r", "I **saw** him yesterday.", "我昨天见到他了。", "要用过去式：[]"]],
+    ["地区差别：两种都对",
+      ["p", "**Have** you **eaten** yet?", "你吃了吗？", "英式常见：[]"],
+      ["p", "**Did** you **eat** yet?", "你吃了吗？", "美式口语也说：[]"]]
+  ],
+  "quiz": ["We （） to Rome in 2019.", "我们2019年去了罗马。", "have been", "went", "B", "有明确的过去时间，用[went]"],
+  "ending": ["先问：和现在有关吗？",
+    {"show": "list", "items": ["有关：have done", "只说过去：过去式", "有 yesterday：过去式"], "say": "先看和现在有没有关系，再看时间词。"}]
+}

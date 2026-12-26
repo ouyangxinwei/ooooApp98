@@ -1,0 +1,23 @@
+{
+  "title": "In Case or If",
+  "meaning": "事先防备，还是发生了才做？",
+  "hero": ["in case / **if**", "“以防”和“如果”，不能互换", "in case or if"],
+  "chips": "in case|if|in case of",
+  "say": "以防下雨，带上伞，能用[if]吗？",
+  "slides": [
+    ["先带上，还是下雨才带？",
+      ["p", "Take an umbrella **in case** it rains.", "带把伞，以防下雨。", "先带上，以防万一：[]"],
+      ["p", "I'll take an umbrella **if** it rains.", "要是下雨，我就带伞。", "下雨才带：[]"]],
+    ["放到工作里看",
+      ["p", "Save a copy of the file **in case** the system crashes.", "存一份文件备份，以防系统崩溃。", "事先防备：[]"],
+      ["p", "Call the help desk **if** the system crashes.", "系统崩溃的话，就打给服务台。", "发生了才打：[]"]],
+    ["易错点：in case 后面不用 will",
+      ["w", "Take a coat in case it **will get** cold.", "[in case]后面说将来，不用[will]。"],
+      ["r", "Take a coat in case it **gets** cold.", "带件外套，以防天冷。", "用一般现在时：[]"]],
+    ["in case of + 名词",
+      ["p", "**In case of** fire, use the stairs.", "如遇火灾，请走楼梯。", "通知里常见：[]"]]
+  ],
+  "quiz": ["I'll write it down now （） I forget.", "我现在就写下来，以防忘记。", "if", "in case", "B", "事先防备，用[in case]"],
+  "ending": ["先问：什么时候做？",
+    {"show": "list", "items": ["事先就做：in case", "发生了才做：if", "接名词：in case of"], "say": "事先防备用[in case]，发生了才做用[if]。"}]
+}

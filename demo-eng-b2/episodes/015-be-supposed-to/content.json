@@ -1,0 +1,23 @@
+{
+  "title": "Be Supposed To",
+  "meaning": "按理应该，实际未必",
+  "hero": ["be **supposed to**", "规定、计划，或者听说", "be supposed to"],
+  "chips": "按规定|本该|听说",
+  "say": "火车本该九点开，英语怎么说？",
+  "slides": [
+    ["按规定应该，还是本该却没有？",
+      ["p", "You**'re supposed to** sign in at the front desk.", "按规定，你要在前台登记。", "按规定：[]"],
+      ["p", "The train **was supposed to** leave at nine.", "火车本该九点出发。", "本该，其实没有：[]"]],
+    ["不允许，或者听说",
+      ["p", "You**'re not supposed to** use your phone here.", "这里不该用手机。", "不允许：[]"],
+      ["p", "It**'s supposed to** be a great film.", "听说这部电影很棒。", "听说：[]"]],
+    ["易错点：别漏掉 d",
+      ["w", "I'm **suppose to** be there at six.", "写的时候，很容易漏掉最后的[d]。"],
+      ["r", "I'm **supposed to** be there at six.", "我应该六点到那里。", "要写[supposed]：[]"]],
+    ["放到工作里看",
+      ["p", "We **were supposed to** meet the client, but they cancelled.", "我们本来要见客户，但对方取消了。", "没见成：[]"]]
+  ],
+  "quiz": ["It （） sunny, but it's raining.", "本该是晴天，却在下雨。", "was supposed to be", "supposed to be", "A", "前面不能少了[was]"],
+  "ending": ["记住这三个意思",
+    {"show": "list", "items": ["按规定：be supposed to", "本该却没有：was supposed to", "听说：be supposed to be"], "say": "前面要有[be]，后面别漏掉[d]。"}]
+}

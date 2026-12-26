@@ -1,0 +1,23 @@
+{
+  "title": "Reported Statements",
+  "meaning": "转述别人的话，时态怎么变",
+  "hero": ["She said she **was**…", "时态通常往前推一步", "reported statements"],
+  "chips": "往前推|可以不推|say / tell",
+  "say": "她说她很忙，要用[is]还是[was]？",
+  "slides": [
+    ["转述时，时态通常往前推",
+      ["p", "She said, “I**'m** busy.”", "她说：“我很忙。”", "原话：[]"],
+      ["p", "She said she **was** busy.", "她说她很忙。", "转述：[]"]],
+    ["原话说过去：变成 had done",
+      ["p", "He said he **had finished** the report the day before.", "他说前一天就写完报告了。", "再往前推：[]"]],
+    ["这两种情况，可以不推",
+      ["p", "She said she **lives** near the airport.", "她说她住在机场附近。", "现在还住在那里：[]"],
+      ["p", "She **says** she can't come.", "她说来不了。", "前面用的是[says]：[]"]],
+    ["易错点：say 不直接接人",
+      ["w", "He **said me** that he was ill.", "[say]后面，不能直接接人。"],
+      ["r", "He **told me** that he was ill.", "他告诉我他病了。", "接人要用[tell]：[]"]]
+  ],
+  "quiz": ["Anna （） us that the shop was closed.", "Anna 告诉我们店关门了。", "told", "said", "A", "后面直接接人，用[told]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["时态通常往前推", "仍然成立：可以不推", "tell 接人，say 不直接接人"], "say": "先看还成不成立，再决定推不推。"}]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Used To and Be Used To",
+  "meaning": "过去常常，还是已经习惯？",
+  "hero": ["used to **do** / **doing**", "多一个 be，意思就不同", "used to and be used to"],
+  "chips": "used to|be used to|get used to",
+  "say": "[I used to]和[I'm used to]，差在哪里？",
+  "slides": [
+    ["过去的情况，还是已经习惯？",
+      ["p", "I **used to live** in London, but I moved last year.", "我以前住在伦敦，去年搬走了。", "过去的情况：[]"],
+      ["p", "I**'m used to living** alone.", "我已经习惯一个人住。", "已经习惯：[]"]],
+    ["正在习惯：get used to",
+      ["p", "She is slowly **getting used to working** at night.", "她在慢慢习惯上夜班。", "正在习惯：[]"]],
+    ["易错点：习惯后面接 doing",
+      ["w", "I'm used to **get up** early.", "表示习惯时，[to]是介词。"],
+      ["r", "I'm used to **getting up** early.", "我习惯早起。", "后面要接[getting]：[]"]],
+    ["说过去：否定和疑问",
+      ["p", "I **didn't use to** like coffee.", "我以前不喜欢咖啡。", "否定：[]"],
+      ["p", "**Did** you **use to** work here?", "你以前在这里工作吗？", "疑问：[]"]]
+  ],
+  "quiz": ["Don't worry. I'm used to （） late.", "别担心，我习惯工作到很晚。", "work", "working", "B", "[be used to]后面接[doing]"],
+  "ending": ["看前面有没有 be",
+    {"show": "list", "items": ["used to do：过去常常", "be used to doing：已经习惯", "get used to doing：正在习惯"], "say": "前面有没有[be]，意思完全不同。"}]
+}

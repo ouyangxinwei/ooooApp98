@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.61,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}passive tenses
+Dialogue: 0,0:00:02.76,0:00:05.70,Main,,0,0,0,,{\fnMicrosoft YaHei}办公室正在打扫，用被动怎么说？
+Dialogue: 0,0:00:06.10,0:00:09.80,Main,,0,0,0,,{\fnMicrosoft YaHei}经常：{\fnSegoe UI}The office is cleaned every evening.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}办公室每晚都有人打扫。
+Dialogue: 0,0:00:09.99,0:00:13.54,Main,,0,0,0,,{\fnMicrosoft YaHei}正在：{\fnSegoe UI}The office is being cleaned right now.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}办公室正在打扫。
+Dialogue: 0,0:00:13.99,0:00:19.22,Main,,0,0,0,,{\fnMicrosoft YaHei}已经：{\fnSegoe UI}Your order has been sent. It should arrive tomorrow.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您的订单已寄出，明天应该会到。
+Dialogue: 0,0:00:19.42,0:00:23.17,Main,,0,0,0,,{\fnMicrosoft YaHei}过去：{\fnSegoe UI}The road was closed after the accident.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}事故后，道路被封闭了。
+Dialogue: 0,0:00:23.62,0:00:26.20,Main,,0,0,0,,{\fnMicrosoft YaHei}正在进行，不能用{\fnSegoe UI}been。
+Dialogue: 0,0:00:26.35,0:00:30.27,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}being：{\fnSegoe UI}The room is being cleaned now.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}房间正在打扫。
+Dialogue: 0,0:00:30.72,0:00:34.48,Main,,0,0,0,,{\fnMicrosoft YaHei}将来：{\fnSegoe UI}The results will be published next week.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}结果将于下周公布。
+Dialogue: 0,0:00:34.68,0:00:39.01,Main,,0,0,0,,{\fnMicrosoft YaHei}情态动词：{\fnSegoe UI}This form must be signed by a manager.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这张表必须由经理签字。
+Dialogue: 0,0:00:39.46,0:00:41.20,Main,,0,0,0,,{\fnSegoe UI}My car ... at the moment.
+Dialogue: 0,0:00:41.35,0:00:42.56,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.86,0:00:48.34,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}at the moment{\fnMicrosoft YaHei}表示正在进行
+Dialogue: 0,0:00:48.49,0:00:51.50,Main,,0,0,0,,{\fnSegoe UI}My car is being repaired at the moment.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我的车现在正在修。
+Dialogue: 0,0:00:51.95,0:00:55.18,Main,,0,0,0,,{\fnMicrosoft YaHei}先定时态，再在后面加过去分词。

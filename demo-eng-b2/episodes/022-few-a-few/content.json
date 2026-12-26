@@ -1,0 +1,24 @@
+{
+  "title": "Few or A Few",
+  "meaning": "几乎没有，还是有一些？",
+  "hero": ["few / **a few**", "只差一个 a，意思相反", "few or a few"],
+  "chips": "few|a few|little|a little",
+  "say": "[I have few friends]，朋友是多还是少？",
+  "slides": [
+    ["可数名词：few / a few",
+      ["p", "I have **a few** friends here.", "我在这里有几个朋友。", "有一些：[]"],
+      ["p", "I have **few** friends here.", "我在这里没什么朋友。", "几乎没有：[]"]],
+    ["不可数名词：little / a little",
+      ["p", "We have **a little** time. Let's get a coffee.", "我们还有点时间，去喝杯咖啡吧。", "有一点：[]"],
+      ["p", "There is **little** evidence to support this claim.", "几乎没有证据支持这种说法。", "几乎没有：[]"]],
+    ["易错点：不可数名词不用 few",
+      ["w", "I need **a few** information.", "[information]不可数，不用[a few]。"],
+      ["r", "I need **a little** information.", "我需要一点信息。", "要用[a little]：[]"]],
+    ["口语里，常用 not many / not much",
+      ["p", "I **don't have many** friends here.", "我在这里朋友不多。", "代替[few]：[]"],
+      ["p", "We **don't have much** time.", "我们时间不多。", "代替[little]：[]"]]
+  ],
+  "quiz": ["Hurry up! We have （） time left.", "快点！我们没什么时间了。", "few", "little", "B", "[time]在这里不可数，用[little]"],
+  "ending": ["先看可数，再看有没有 a",
+    {"show": "list", "items": ["可数：few / a few", "不可数：little / a little", "有 a：有一些；没有 a：几乎没有"], "say": "先看名词可不可数，再看有没有[a]。"}]
+}

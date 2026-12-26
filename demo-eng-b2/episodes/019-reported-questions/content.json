@@ -1,0 +1,23 @@
+{
+  "title": "Reported Questions",
+  "meaning": "转述别人的问题",
+  "hero": ["She asked **if I**…", "不用疑问语序，也不用 do", "reported questions"],
+  "chips": "陈述语序|if / whether|往前推",
+  "say": "[She asked where did I live]，错在哪里？",
+  "slides": [
+    ["易错点：转述后不用疑问语序",
+      ["w", "She asked where **did I live**.", "转述问题时，不能再用[did]提问。"],
+      ["r", "She asked where **I lived**.", "她问我住在哪里。", "用陈述语序：[]"]],
+    ["是非问句：加 if / whether",
+      ["p", "He asked **if I was** free on Friday.", "他问我周五有没有空。", "加[if]：[]"],
+      ["p", "They asked **whether** the price included breakfast.", "他们问价格包不包早餐。", "[whether]也行：[]"]],
+    ["时态通常也往前推",
+      ["p", "“What **do** you **want**?”", "“你想要什么？”", "原话：[]"],
+      ["p", "The waiter asked what we **wanted**.", "服务员问我们想要什么。", "转述：[]"]],
+    ["放到面试里看",
+      ["p", "At the interview, they asked **why I had left** my last job.", "面试时，他们问我为什么离开上一份工作。", "更早：[]"]]
+  ],
+  "quiz": ["He asked me where （）.", "他问我钥匙在哪里。", "was the key", "the key was", "B", "转述问题，用陈述语序"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["用陈述语序", "是非问句：if / whether", "时态通常往前推"], "say": "转述问题，就不再是提问了。"}]
+}

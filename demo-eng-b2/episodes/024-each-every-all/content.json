@@ -1,0 +1,24 @@
+{
+  "title": "Each, Every, All",
+  "meaning": "后面用单数，还是复数？",
+  "hero": ["each / **every** / all", "意思都是“所有”，搭配不同", "each, every, all"],
+  "chips": "each|every|all",
+  "say": "每个学生都有，用[has]还是[have]？",
+  "slides": [
+    ["every 用单数，all 用复数",
+      ["p", "**Every** student **has** a locker.", "每个学生都有储物柜。", "单数：[]"],
+      ["p", "**All** the students **have** lockers.", "所有学生都有储物柜。", "复数：[]"]],
+    ["each 逐个看，every 看整体",
+      ["p", "**Each** member of the team has a different task.", "团队里每个人的任务都不同。", "逐个看：[]"],
+      ["p", "**Every** seat was taken.", "所有座位都坐满了。", "看整体：[]"]],
+    ["易错点：every 接单数名词",
+      ["w", "Every **students** has a card.", "[every]后面，不能接复数名词。"],
+      ["r", "Every **student** has a card.", "每个学生都有卡。", "要用单数：[]"]],
+    ["只有两个，还是说频率？",
+      ["p", "She had a bag in **each** hand.", "她两手各提一个包。", "只有两个，用[each]：[]"],
+      ["p", "There's a bus **every** ten minutes.", "每十分钟有一班公交。", "说频率，用[every]：[]"]]
+  ],
+  "quiz": ["There are shops on （） side of the road.", "马路两边都有商店。", "every", "each", "B", "马路只有两边，用[each]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["each / every + 单数", "all + 复数或不可数", "两个用 each，频率用 every"], "say": "先看单复数，再看是不是只有两个。"}]
+}

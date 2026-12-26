@@ -1,0 +1,81 @@
+{
+  "key": "3c7f6a272d3a",
+  "total": 57.049,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.79,
+      "text": "B2语法：each, every, all"
+    },
+    {
+      "start": 3.14,
+      "end": 7.0,
+      "text": "每个学生都有，用has还是have？"
+    },
+    {
+      "start": 7.6,
+      "end": 9.829,
+      "text": "单数：Every student has a locker."
+    },
+    {
+      "start": 11.029,
+      "end": 13.351,
+      "text": "复数：All the students have lockers."
+    },
+    {
+      "start": 14.801,
+      "end": 17.898,
+      "text": "逐个看：Each member of the team has a different task."
+    },
+    {
+      "start": 19.098,
+      "end": 21.342,
+      "text": "看整体：Every seat was taken."
+    },
+    {
+      "start": 22.792,
+      "end": 25.601,
+      "text": "every后面，不能接复数名词。"
+    },
+    {
+      "start": 25.951,
+      "end": 28.455,
+      "text": "要用单数：Every student has a card."
+    },
+    {
+      "start": 29.905,
+      "end": 33.642,
+      "text": "只有两个，用each：She had a bag in each hand."
+    },
+    {
+      "start": 34.842,
+      "end": 38.694,
+      "text": "说频率，用every：There's a bus every ten minutes."
+    },
+    {
+      "start": 40.144,
+      "end": 42.237,
+      "text": "There are shops on ... side of the road."
+    },
+    {
+      "start": 42.587,
+      "end": 43.591,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.091,
+      "end": 49.579,
+      "text": "答案是B，马路只有两边，用each"
+    },
+    {
+      "start": 49.929,
+      "end": 51.989,
+      "text": "There are shops on each side of the road."
+    },
+    {
+      "start": 53.439,
+      "end": 56.449,
+      "text": "先看单复数，再看是不是只有两个。"
+    }
+  ]
+}

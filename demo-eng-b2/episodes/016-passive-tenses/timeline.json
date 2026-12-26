@@ -1,0 +1,81 @@
+{
+  "key": "82869e8b5b18",
+  "total": 55.583,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.406,
+      "text": "B2语法：passive tenses"
+    },
+    {
+      "start": 2.756,
+      "end": 5.504,
+      "text": "办公室正在打扫，用被动怎么说？"
+    },
+    {
+      "start": 6.104,
+      "end": 8.795,
+      "text": "经常：The office is cleaned every evening."
+    },
+    {
+      "start": 9.995,
+      "end": 12.54,
+      "text": "正在：The office is being cleaned right now."
+    },
+    {
+      "start": 13.99,
+      "end": 18.217,
+      "text": "已经：Your order has been sent. It should arrive tomorrow."
+    },
+    {
+      "start": 19.417,
+      "end": 22.169,
+      "text": "过去：The road was closed after the accident."
+    },
+    {
+      "start": 23.619,
+      "end": 25.997,
+      "text": "正在进行，不能用been。"
+    },
+    {
+      "start": 26.347,
+      "end": 29.274,
+      "text": "要用being：The room is being cleaned now."
+    },
+    {
+      "start": 30.724,
+      "end": 33.476,
+      "text": "将来：The results will be published next week."
+    },
+    {
+      "start": 34.676,
+      "end": 38.014,
+      "text": "情态动词：This form must be signed by a manager."
+    },
+    {
+      "start": 39.464,
+      "end": 41.003,
+      "text": "My car ... at the moment."
+    },
+    {
+      "start": 41.353,
+      "end": 42.357,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.857,
+      "end": 48.14,
+      "text": "答案是A，at the moment表示正在进行"
+    },
+    {
+      "start": 48.49,
+      "end": 50.5,
+      "text": "My car is being repaired at the moment."
+    },
+    {
+      "start": 51.95,
+      "end": 54.983,
+      "text": "先定时态，再在后面加过去分词。"
+    }
+  ]
+}

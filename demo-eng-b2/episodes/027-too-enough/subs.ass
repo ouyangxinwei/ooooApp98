@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.40,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}too and enough
+Dialogue: 0,0:00:02.55,0:00:06.45,Main,,0,0,0,,{\fnMicrosoft YaHei}不够大，是{\fnSegoe UI}enough big{\fnMicrosoft YaHei}还是{\fnSegoe UI}big enough？
+Dialogue: 0,0:00:06.85,0:00:11.17,Main,,0,0,0,,{\fnSegoe UI}too{\fnMicrosoft YaHei}在前：{\fnSegoe UI}This bag is too heavy to carry.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这个包太重，提不动。
+Dialogue: 0,0:00:11.37,0:00:15.29,Main,,0,0,0,,{\fnSegoe UI}enough{\fnMicrosoft YaHei}在后：{\fnSegoe UI}She isn't old enough to drive.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她还没到能开车的年纪。
+Dialogue: 0,0:00:15.74,0:00:18.32,Main,,0,0,0,,{\fnSegoe UI}enough{\fnMicrosoft YaHei}不能放在形容词前面。
+Dialogue: 0,0:00:18.47,0:00:22.14,Main,,0,0,0,,{\fnMicrosoft YaHei}先说形容词：{\fnSegoe UI}The room isn't big enough.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}房间不够大。
+Dialogue: 0,0:00:22.60,0:00:26.63,Main,,0,0,0,,{\fnMicrosoft YaHei}名词前：{\fnSegoe UI}We don't have enough time to check everything.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们没有足够的时间全部检查。
+Dialogue: 0,0:00:27.08,0:00:31.63,Main,,0,0,0,,{\fnMicrosoft YaHei}只是很烫：{\fnSegoe UI}The coffee is very hot, but I can drink it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}咖啡很烫，但我能喝。
+Dialogue: 0,0:00:31.83,0:00:37.41,Main,,0,0,0,,{\fnMicrosoft YaHei}烫得不能喝：{\fnSegoe UI}The coffee is too hot. I can't drink it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}咖啡太烫了，我没法喝。
+Dialogue: 0,0:00:37.86,0:00:39.76,Main,,0,0,0,,{\fnSegoe UI}He isn't ... to join the team.
+Dialogue: 0,0:00:39.91,0:00:41.11,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.41,0:00:46.63,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}enough{\fnMicrosoft YaHei}放在形容词后面
+Dialogue: 0,0:00:46.78,0:00:49.70,Main,,0,0,0,,{\fnSegoe UI}He isn't good enough to join the team.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他水平不够，还不能入队。
+Dialogue: 0,0:00:50.15,0:00:53.16,Main,,0,0,0,,{\fnSegoe UI}enough{\fnMicrosoft YaHei}在形容词后，在名词前。

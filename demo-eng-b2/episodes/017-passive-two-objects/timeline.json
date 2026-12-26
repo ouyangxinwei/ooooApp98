@@ -1,0 +1,76 @@
+{
+  "key": "e599902d103d",
+  "total": 53.462,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.888,
+      "text": "B2语法：passive with two objects"
+    },
+    {
+      "start": 3.238,
+      "end": 5.518,
+      "text": "I was given a book，是我被给了吗？"
+    },
+    {
+      "start": 6.118,
+      "end": 8.821,
+      "text": "主动：My manager gave me a new laptop."
+    },
+    {
+      "start": 10.021,
+      "end": 13.23,
+      "text": "被动，用人开头：I was given a new laptop."
+    },
+    {
+      "start": 14.68,
+      "end": 18.119,
+      "text": "加to：The prize was given to a young scientist."
+    },
+    {
+      "start": 19.569,
+      "end": 22.825,
+      "text": "offer：She was offered a job in Singapore last month."
+    },
+    {
+      "start": 24.025,
+      "end": 26.737,
+      "text": "tell：We were told that the flight had been cancelled."
+    },
+    {
+      "start": 28.187,
+      "end": 30.262,
+      "text": "explain不能用人开头。"
+    },
+    {
+      "start": 30.612,
+      "end": 33.633,
+      "text": "要用东西开头：The rules were explained to me."
+    },
+    {
+      "start": 35.083,
+      "end": 37.203,
+      "text": "We ... a free upgrade at the hotel."
+    },
+    {
+      "start": 37.553,
+      "end": 38.555,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 41.055,
+      "end": 44.73,
+      "text": "答案是B，用人开头，后面不加to"
+    },
+    {
+      "start": 45.08,
+      "end": 47.306,
+      "text": "We were given a free upgrade at the hotel."
+    },
+    {
+      "start": 48.756,
+      "end": 52.862,
+      "text": "用人开头不加to，用东西开头要加to。"
+    }
+  ]
+}

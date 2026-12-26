@@ -1,0 +1,23 @@
+{
+  "title": "Reported Requests",
+  "meaning": "转述请求和命令",
+  "hero": ["asked me **to do**", "请我做，叫我别做", "reported requests"],
+  "chips": "ask|tell|advise|remind",
+  "say": "妈妈叫我别迟到，这句话怎么转述？",
+  "slides": [
+    ["请求，还是要求？",
+      ["p", "She **asked me to wait** outside.", "她请我在外面等。", "请求：[]"],
+      ["p", "The doctor **told him to rest** for a few days.", "医生让他休息几天。", "要求：[]"]],
+    ["叫人别做：not to do",
+      ["p", "The guide **told us not to touch** anything in the room.", "导游叫我们别碰房间里的东西。", "别碰：[]"]],
+    ["建议和提醒，也是这个结构",
+      ["p", "They **advised us to book** early.", "他们建议我们早点预订。", "建议：[]"],
+      ["p", "The bank **reminded customers to update** their passwords.", "银行提醒客户更新密码。", "提醒：[]"]],
+    ["易错点：say 不能这样用",
+      ["w", "She **said me to wait**.", "[say]没有这种搭配。"],
+      ["r", "She **told me to wait**.", "她叫我等着。", "要用[tell]：[]"]]
+  ],
+  "quiz": ["Mum told me （） late.", "妈妈叫我别迟到。", "not to be", "don't be", "A", "叫人别做，用[not to do]"],
+  "ending": ["一个结构记到底",
+    {"show": "list", "items": ["ask / tell 人 to do", "否定：not to do", "advise / remind 也一样"], "say": "先接人，再接[to do]。"}]
+}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.09,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}passive with two objects
+Dialogue: 0,0:00:03.24,0:00:05.72,Main,,0,0,0,,{\fnSegoe UI}I was given a book{\fnMicrosoft YaHei}，是我被给了吗？
+Dialogue: 0,0:00:06.12,0:00:09.82,Main,,0,0,0,,{\fnMicrosoft YaHei}主动：{\fnSegoe UI}My manager gave me a new laptop.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}经理给了我一台新电脑。
+Dialogue: 0,0:00:10.02,0:00:14.23,Main,,0,0,0,,{\fnMicrosoft YaHei}被动，用人开头：{\fnSegoe UI}I was given a new laptop.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我拿到了一台新电脑。
+Dialogue: 0,0:00:14.68,0:00:19.12,Main,,0,0,0,,{\fnMicrosoft YaHei}加{\fnSegoe UI}to：{\fnSegoe UI}The prize was given to a young scientist.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}奖项颁给了一位年轻科学家。
+Dialogue: 0,0:00:19.57,0:00:23.82,Main,,0,0,0,,{\fnSegoe UI}offer：{\fnSegoe UI}She was offered a job in Singapore last month.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}上个月，有人请她去新加坡工作。
+Dialogue: 0,0:00:24.02,0:00:27.74,Main,,0,0,0,,{\fnSegoe UI}tell：{\fnSegoe UI}We were told that the flight had been cancelled.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们被告知航班取消了。
+Dialogue: 0,0:00:28.19,0:00:30.46,Main,,0,0,0,,{\fnSegoe UI}explain{\fnMicrosoft YaHei}不能用人开头。
+Dialogue: 0,0:00:30.61,0:00:34.63,Main,,0,0,0,,{\fnMicrosoft YaHei}要用东西开头：{\fnSegoe UI}The rules were explained to me.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}有人向我解释了规则。
+Dialogue: 0,0:00:35.08,0:00:37.40,Main,,0,0,0,,{\fnSegoe UI}We ... a free upgrade at the hotel.
+Dialogue: 0,0:00:37.55,0:00:38.76,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:41.06,0:00:44.93,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，用人开头，后面不加{\fnSegoe UI}to
+Dialogue: 0,0:00:45.08,0:00:48.31,Main,,0,0,0,,{\fnSegoe UI}We were given a free upgrade at the hotel.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们在酒店得到了免费升级。
+Dialogue: 0,0:00:48.76,0:00:53.06,Main,,0,0,0,,{\fnMicrosoft YaHei}用人开头不加{\fnSegoe UI}to{\fnMicrosoft YaHei}，用东西开头要加{\fnSegoe UI}to。

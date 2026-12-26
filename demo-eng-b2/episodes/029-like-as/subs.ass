@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.44,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}like or as
+Dialogue: 0,0:00:02.59,0:00:06.75,Main,,0,0,0,,{\fnMicrosoft YaHei}她的工作是护士，用{\fnSegoe UI}like{\fnMicrosoft YaHei}还是{\fnSegoe UI}as？
+Dialogue: 0,0:00:07.15,0:00:10.49,Main,,0,0,0,,{\fnMicrosoft YaHei}真实身份：{\fnSegoe UI}She works as a nurse.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她的工作是护士。
+Dialogue: 0,0:00:10.69,0:00:14.81,Main,,0,0,0,,{\fnMicrosoft YaHei}像，其实不是：{\fnSegoe UI}She treats us like children.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她把我们当孩子对待。
+Dialogue: 0,0:00:15.26,0:00:19.79,Main,,0,0,0,,{\fnMicrosoft YaHei}用作：{\fnSegoe UI}We used the kitchen table as a desk for six months.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}有半年，我们拿餐桌当书桌用。
+Dialogue: 0,0:00:20.24,0:00:24.41,Main,,0,0,0,,{\fnMicrosoft YaHei}较正式：{\fnSegoe UI}As I said, the deadline has changed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}正如我所说，截止日期改了。
+Dialogue: 0,0:00:24.61,0:00:29.20,Main,,0,0,0,,{\fnMicrosoft YaHei}口语也常说：{\fnSegoe UI}Like I said, the deadline has changed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}就像我说的，截止日期改了。
+Dialogue: 0,0:00:29.65,0:00:32.30,Main,,0,0,0,,{\fnMicrosoft YaHei}说长得像，不能用{\fnSegoe UI}as。
+Dialogue: 0,0:00:32.45,0:00:36.26,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}like：{\fnSegoe UI}My sister looks like me.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我妹妹长得像我。
+Dialogue: 0,0:00:36.71,0:00:39.28,Main,,0,0,0,,{\fnSegoe UI}He's not a singer, but he sounds ... one.
+Dialogue: 0,0:00:39.42,0:00:40.62,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:42.92,0:00:45.88,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，只是像，其实不是
+Dialogue: 0,0:00:46.02,0:00:49.30,Main,,0,0,0,,{\fnSegoe UI}He's not a singer, but he sounds like one.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他不是歌手，但听起来像歌手。
+Dialogue: 0,0:00:49.75,0:00:53.28,Main,,0,0,0,,{\fnMicrosoft YaHei}是真的用{\fnSegoe UI}as{\fnMicrosoft YaHei}，只是像用{\fnSegoe UI}like。

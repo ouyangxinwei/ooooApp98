@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.03,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}first or second conditional
+Dialogue: 0,0:00:03.18,0:00:06.67,Main,,0,0,0,,{\fnSegoe UI}if I have{\fnMicrosoft YaHei}和{\fnSegoe UI}if I had{\fnMicrosoft YaHei}，差在哪里？
+Dialogue: 0,0:00:07.07,0:00:10.94,Main,,0,0,0,,{\fnMicrosoft YaHei}可能发生：{\fnSegoe UI}If it rains, we'll stay at home.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}要是下雨，我们就待在家里。
+Dialogue: 0,0:00:11.14,0:00:15.42,Main,,0,0,0,,{\fnMicrosoft YaHei}只是假设：{\fnSegoe UI}If I had more time, I'd learn to cook.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}要是有更多时间，我就学做饭。
+Dialogue: 0,0:00:15.87,0:00:20.23,Main,,0,0,0,,{\fnMicrosoft YaHei}觉得有可能：{\fnSegoe UI}If they offer me the job, I'll take it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们要是给我这份工作，我就接受。
+Dialogue: 0,0:00:20.43,0:00:25.14,Main,,0,0,0,,{\fnMicrosoft YaHei}觉得不太可能：{\fnSegoe UI}If they offered me the job, I'd take it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}假如他们给我这份工作，我会接受。
+Dialogue: 0,0:00:25.59,0:00:29.52,Main,,0,0,0,,{\fnMicrosoft YaHei}表示条件时，{\fnSegoe UI}if{\fnMicrosoft YaHei}后面一般不用{\fnSegoe UI}will。
+Dialogue: 0,0:00:29.67,0:00:33.70,Main,,0,0,0,,{\fnMicrosoft YaHei}用一般现在时：{\fnSegoe UI}If I see her, I'll tell her.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我见到她就告诉她。
+Dialogue: 0,0:00:34.15,0:00:38.95,Main,,0,0,0,,{\fnMicrosoft YaHei}给建议：{\fnSegoe UI}If I were you, I'd ask for more information first.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我要是你，会先多问些信息。
+Dialogue: 0,0:00:39.15,0:00:41.99,Main,,0,0,0,,{\fnMicrosoft YaHei}口语里，也常说{\fnSegoe UI}If I was you。
+Dialogue: 0,0:00:42.39,0:00:44.53,Main,,0,0,0,,{\fnSegoe UI}If I ... rich, I'd buy this house.
+Dialogue: 0,0:00:44.68,0:00:45.88,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.18,0:00:52.58,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，后面是{\fnSegoe UI}I'd buy{\fnMicrosoft YaHei}，说明只是假设
+Dialogue: 0,0:00:52.73,0:00:55.72,Main,,0,0,0,,{\fnSegoe UI}If I were rich, I'd buy this house.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我要是有钱，就买下这栋房子。
+Dialogue: 0,0:00:56.17,0:00:58.89,Main,,0,0,0,,{\fnMicrosoft YaHei}先看有没有可能，再选时态。

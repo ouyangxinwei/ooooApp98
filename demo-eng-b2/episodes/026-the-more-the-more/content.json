@@ -1,0 +1,24 @@
+{
+  "title": "The More, The More",
+  "meaning": "越……越……",
+  "hero": ["**the more**, **the better**", "两边都要有 the", "the more, the more"],
+  "chips": "the more|the sooner|the better",
+  "say": "越练习越容易，这句话英语怎么说？",
+  "slides": [
+    ["两边都用 the + 比较级",
+      ["p", "**The more** you practise, **the easier** it gets.", "越练习，就越容易。", "两边都有[the]：[]"],
+      ["p", "**The sooner** we start, **the sooner** we'll finish.", "我们越早开始，就越早结束。", "说将来的事：[]"]],
+    ["名词紧跟在 more 后面",
+      ["p", "**The more data** we collect, **the better** the results will be.", "收集的数据越多，结果就越好。", "[data]要紧跟在[more]后面。"],
+      {"say": "[The more data we collect, the better the results will be.]", "tr": "收集的数据越多，结果就越好。"}],
+    ["易错点：别漏掉 the",
+      ["w", "**More** you read, **more** you learn.", "两边都漏掉了[the]。"],
+      ["r", "**The more** you read, **the more** you learn.", "读得越多，学得越多。", "都要加上：[]"]],
+    ["两个相关的说法",
+      ["p", "**The sooner, the better.**", "越快越好。", "可以省略动词：[]"],
+      ["p", "It's getting **harder and harder** to find a flat.", "找公寓越来越难了。", "越来越难：[]"]]
+  ],
+  "quiz": ["The older he gets, （） he sleeps.", "他年纪越大，睡得越少。", "less", "the less", "B", "两边都要有[the]"],
+  "ending": ["记住这两个结构",
+    {"show": "list", "items": ["越……越……：the more, the more", "越来越……：harder and harder"], "say": "两边都要有[the]，后面跟比较级。"}]
+}

@@ -1,0 +1,76 @@
+{
+  "key": "9296661e9212",
+  "total": 57.709,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.33,
+      "text": "B2语法：question tags"
+    },
+    {
+      "start": 2.68,
+      "end": 5.836,
+      "text": "今天很冷，是吧，这个是吧怎么说？"
+    },
+    {
+      "start": 6.436,
+      "end": 9.84,
+      "text": "前肯定，后否定：It's cold today, isn't it?"
+    },
+    {
+      "start": 11.04,
+      "end": 14.55,
+      "text": "前否定，后肯定：You haven't met Tom, have you?"
+    },
+    {
+      "start": 16.0,
+      "end": 20.318,
+      "text": "过去式，用did：You sent the invoice last week, didn't you?"
+    },
+    {
+      "start": 21.518,
+      "end": 24.635,
+      "text": "语调下降是确认，上升是真的在问。"
+    },
+    {
+      "start": 25.235,
+      "end": 28.763,
+      "text": "I'm后面用aren't I：I'm late, aren't I?"
+    },
+    {
+      "start": 29.963,
+      "end": 33.603,
+      "text": "Let's后面用shall we：Let's go, shall we?"
+    },
+    {
+      "start": 35.053,
+      "end": 40.5,
+      "text": "不抽，就说no：“You don't smoke, do you?” “No, I don't.”"
+    },
+    {
+      "start": 41.95,
+      "end": 42.81,
+      "text": "She can drive, ...?"
+    },
+    {
+      "start": 43.16,
+      "end": 44.16,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.66,
+      "end": 50.722,
+      "text": "答案是B，前面是can，后面用can't"
+    },
+    {
+      "start": 51.072,
+      "end": 52.661,
+      "text": "She can drive, can't she?"
+    },
+    {
+      "start": 54.111,
+      "end": 57.109,
+      "text": "先找助动词，再把肯定否定反过来。"
+    }
+  ]
+}

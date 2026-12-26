@@ -1,0 +1,71 @@
+{
+  "key": "7c5bdf87f4f9",
+  "total": 51.216,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.273,
+      "text": "B2语法：third conditional"
+    },
+    {
+      "start": 2.623,
+      "end": 6.113,
+      "text": "要是设了闹钟，就不会迟到，英语怎么说？"
+    },
+    {
+      "start": 6.713,
+      "end": 10.4,
+      "text": "其实没设：If I had set an alarm, I wouldn't have overslept."
+    },
+    {
+      "start": 11.6,
+      "end": 14.605,
+      "text": "其实没说：If you had told me, I would have helped."
+    },
+    {
+      "start": 16.055,
+      "end": 19.623,
+      "text": "本来能：If we had left earlier, we could have caught the train."
+    },
+    {
+      "start": 21.073,
+      "end": 23.802,
+      "text": "had后面，不能用动词原形。"
+    },
+    {
+      "start": 24.152,
+      "end": 27.72,
+      "text": "要用过去分词：If he had asked, I would have said yes."
+    },
+    {
+      "start": 29.17,
+      "end": 32.623,
+      "text": "中间不加逗号：I would have called if I had had your number."
+    },
+    {
+      "start": 34.073,
+      "end": 36.106,
+      "text": "If she had studied, she ... passed."
+    },
+    {
+      "start": 36.456,
+      "end": 37.456,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 39.956,
+      "end": 43.594,
+      "text": "答案是A，说的是过去，用would have passed"
+    },
+    {
+      "start": 43.944,
+      "end": 46.054,
+      "text": "If she had studied, she would have passed."
+    },
+    {
+      "start": 47.504,
+      "end": 50.616,
+      "text": "条件和结果，都和过去的事实相反。"
+    }
+  ]
+}

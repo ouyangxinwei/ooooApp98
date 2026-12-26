@@ -1,0 +1,25 @@
+{
+  "title": "Mustn't or Don't Have To",
+  "meaning": "不许，还是不必？",
+  "hero": ["mustn't / **don't have to**", "肯定时接近，否定时完全不同", "mustn't or don't have to"],
+  "chips": "不许|不必|过去用 had to",
+  "say": "[You mustn't come]，是说不用来吗？",
+  "slides": [
+    ["不许，还是不必？",
+      ["p", "You **mustn't** park here. It's for ambulances.", "这里不许停车，是救护车专用的。", "不许：[]"],
+      ["p", "You **don't have to** come. It's optional.", "你不用来，这是自愿的。", "不必：[]"]],
+    ["肯定时，意思很接近",
+      ["p", "You **must** try this cake.", "你一定要尝尝这个蛋糕。", "说话人的意愿：[]"],
+      ["p", "I **have to** wear a uniform at work.", "我上班必须穿制服。", "外部的规定：[]"],
+      {"say": "很多时候，两个词可以互换。"}],
+    ["说过去：用 had to",
+      ["p", "We **had to** cancel the event because of the storm.", "因为暴风雨，我们只好取消活动。", "过去必须：[]"],
+      ["p", "We **didn't have to** pay.", "我们当时不用付钱。", "过去不必：[]"]],
+    ["易错点：must 不和 don't 连用",
+      ["w", "You **don't must** worry.", "[must]前面，不能加[don't]。"],
+      ["r", "You **don't have to** worry.", "你不用担心。", "表示不必：[]"]]
+  ],
+  "quiz": ["It's free. You （） pay.", "这是免费的，你不用付钱。", "mustn't", "don't have to", "B", "免费，所以是不必"],
+  "ending": ["否定时，意思完全不同",
+    {"show": "list", "items": ["mustn't：不许", "don't have to：不必", "过去：had to / didn't have to"], "say": "一个是不许，一个是不必，别弄反。"}]
+}

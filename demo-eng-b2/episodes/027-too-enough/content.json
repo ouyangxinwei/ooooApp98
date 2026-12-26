@@ -1,0 +1,23 @@
+{
+  "title": "Too and Enough",
+  "meaning": "太……，还是足够……？",
+  "hero": ["too big / big **enough**", "一个在前，一个在后", "too and enough"],
+  "chips": "too|enough|very",
+  "say": "不够大，是[enough big]还是[big enough]？",
+  "slides": [
+    ["和形容词连用：一前一后",
+      ["p", "This bag is **too heavy** to carry.", "这个包太重，提不动。", "[too]在前：[]"],
+      ["p", "She isn't **old enough** to drive.", "她还没到能开车的年纪。", "[enough]在后：[]"]],
+    ["易错点：enough 放在形容词后面",
+      ["w", "The room isn't **enough big**.", "[enough]不能放在形容词前面。"],
+      ["r", "The room isn't **big enough**.", "房间不够大。", "先说形容词：[]"]],
+    ["和名词连用：enough 在前",
+      ["p", "We don't have **enough time** to check everything.", "我们没有足够的时间全部检查。", "名词前：[]"]],
+    ["too 不等于 very",
+      ["p", "The coffee is **very** hot, but I can drink it.", "咖啡很烫，但我能喝。", "只是很烫：[]"],
+      ["p", "The coffee is **too** hot. I can't drink it.", "咖啡太烫了，我没法喝。", "烫得不能喝：[]"]]
+  ],
+  "quiz": ["He isn't （） to join the team.", "他水平不够，还不能入队。", "good enough", "enough good", "A", "[enough]放在形容词后面"],
+  "ending": ["看后面是什么词",
+    {"show": "list", "items": ["too + 形容词", "形容词 + enough", "enough + 名词"], "say": "[enough]在形容词后，在名词前。"}]
+}

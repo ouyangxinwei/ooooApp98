@@ -1,0 +1,76 @@
+{
+  "key": "03b7c318cf10",
+  "total": 55.563,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.09,
+      "text": "B2语法：a, the, or no article"
+    },
+    {
+      "start": 3.44,
+      "end": 6.022,
+      "text": "中文没有冠词，什么时候该加呢？"
+    },
+    {
+      "start": 6.622,
+      "end": 12.064,
+      "text": "先a，再the：I bought a jacket. The jacket was cheap."
+    },
+    {
+      "start": 13.264,
+      "end": 16.528,
+      "text": "都知道是哪扇：Could you close the window, please?"
+    },
+    {
+      "start": 17.978,
+      "end": 20.91,
+      "text": "复数泛指：Children learn languages quickly."
+    },
+    {
+      "start": 22.11,
+      "end": 26.013,
+      "text": "不可数泛指：Information spreads quickly on social media."
+    },
+    {
+      "start": 27.463,
+      "end": 30.288,
+      "text": "单数可数名词，一般不能单独用。"
+    },
+    {
+      "start": 30.638,
+      "end": 33.097,
+      "text": "要加an：She is an engineer."
+    },
+    {
+      "start": 34.547,
+      "end": 38.572,
+      "text": "不看字母看发音：I spent an hour at a university library."
+    },
+    {
+      "start": 40.022,
+      "end": 41.367,
+      "text": "My brother wants to be ...."
+    },
+    {
+      "start": 41.717,
+      "end": 42.717,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.217,
+      "end": 48.616,
+      "text": "答案是A，说职业，前面要加a"
+    },
+    {
+      "start": 48.966,
+      "end": 50.706,
+      "text": "My brother wants to be a pilot."
+    },
+    {
+      "start": 52.156,
+      "end": 54.963,
+      "text": "先想想，对方知不知道是哪一个。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Had Better or Should",
+  "meaning": "哪个听起来像警告？",
+  "hero": ["You**'d better**…", "暗示不做就会有麻烦", "had better or should"],
+  "chips": "should|had better|had better not",
+  "say": "对上司说[You'd better]，合适吗？",
+  "slides": [
+    ["一般建议，还是不做会有麻烦？",
+      ["p", "You **should** drink more water.", "你应该多喝水。", "一般建议：[]"],
+      ["p", "You**'d better leave** now, or you'll miss your flight.", "你最好现在走，不然会误机。", "否则有麻烦：[]"]],
+    ["语气强，看对象",
+      ["p", "You**'d better not** be late again.", "你最好别再迟到。", "像是警告：[]"],
+      ["p", "You **might want to** check the date again.", "您也许可以再核对一下日期。", "对上司，委婉些：[]"]],
+    ["易错点：后面不加 to",
+      ["w", "You'd better **to call** her.", "[had better]后面，不加[to]。"],
+      ["r", "You'd better **call** her.", "你最好给她打个电话。", "直接用动词原形：[]"]],
+    ["也可以说自己",
+      ["p", "I**'d better** get back to work. It's already two.", "我得回去工作了，已经两点了。", "提醒自己：[]"]]
+  ],
+  "quiz": ["It's icy. You'd better （） fast.", "路面结冰，你最好别开快。", "not drive", "don't drive", "A", "否定是[had better not]"],
+  "ending": ["看语气有多强",
+    {"show": "list", "items": ["一般建议：should", "不做有麻烦：had better", "否定：had better not"], "say": "[had better]语气强，要看对谁说。"}]
+}

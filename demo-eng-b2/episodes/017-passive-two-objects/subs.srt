@@ -1,0 +1,62 @@
+1
+00:00:00,300 --> 00:00:03,088
+B2语法：passive with two objects
+
+2
+00:00:03,238 --> 00:00:05,718
+I was given a book，是我被给了吗？
+
+3
+00:00:06,118 --> 00:00:09,821
+主动：My manager gave me a new laptop.
+经理给了我一台新电脑。
+
+4
+00:00:10,021 --> 00:00:14,230
+被动，用人开头：I was given a new laptop.
+我拿到了一台新电脑。
+
+5
+00:00:14,680 --> 00:00:19,119
+加to：The prize was given to a young scientist.
+奖项颁给了一位年轻科学家。
+
+6
+00:00:19,569 --> 00:00:23,825
+offer：She was offered a job in Singapore last month.
+上个月，有人请她去新加坡工作。
+
+7
+00:00:24,025 --> 00:00:27,737
+tell：We were told that the flight had been cancelled.
+我们被告知航班取消了。
+
+8
+00:00:28,187 --> 00:00:30,462
+explain不能用人开头。
+
+9
+00:00:30,612 --> 00:00:34,633
+要用东西开头：The rules were explained to me.
+有人向我解释了规则。
+
+10
+00:00:35,083 --> 00:00:37,403
+We ... a free upgrade at the hotel.
+
+11
+00:00:37,553 --> 00:00:38,755
+该选哪一个？
+
+12
+00:00:41,055 --> 00:00:44,930
+答案是B，用人开头，后面不加to
+
+13
+00:00:45,080 --> 00:00:48,306
+We were given a free upgrade at the hotel.
+我们在酒店得到了免费升级。
+
+14
+00:00:48,756 --> 00:00:53,062
+用人开头不加to，用东西开头要加to。

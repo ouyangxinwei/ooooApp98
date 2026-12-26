@@ -1,0 +1,24 @@
+{
+  "title": "Will or Going To",
+  "meaning": "说将来，用哪一个？",
+  "hero": ["I'll / **I'm going to**", "看是临时决定，还是早有打算", "will or going to"],
+  "chips": "临时决定|已有打算|已经约好|预测",
+  "say": "都是说将来，[will]和[going to]怎么选？",
+  "slides": [
+    ["临时决定，还是已有打算？",
+      ["p", "The phone's ringing. I**'ll get** it.", "电话响了，我来接。", "临时决定：[]"],
+      ["p", "I**'m going to look for** a new job after the summer.", "夏天过后，我打算找份新工作。", "已有打算：[]"]],
+    ["已经约好：用现在进行时",
+      ["p", "I**'m meeting** the client at three this afternoon.", "我今天下午三点见客户。", "已经约好：[]"]],
+    ["预测：凭看法，还是看迹象？",
+      ["p", "I think she**'ll win** the election.", "我觉得她会赢得选举。", "个人看法：[]"],
+      ["p", "Look at those clouds. It**'s going to rain**.", "看那些云，要下雨了。", "眼前有迹象：[]"],
+      {"say": "很多时候，两种预测可以互换。"}],
+    ["易错点：will 后面不加 to",
+      ["w", "I'll **to call** you later.", "[will]后面，直接用动词原形。"],
+      ["r", "I'll **call** you later.", "我晚点打给你。", "不加[to]：[]"]]
+  ],
+  "quiz": ["Look at that crack! The wall （） fall.", "看那条裂缝！墙要倒了。", "is going to", "goes to", "A", "眼前有迹象，用[is going to]"],
+  "ending": ["先问：什么时候决定的？",
+    {"show": "list", "items": ["临时决定：will", "已有打算：going to", "已经约好：现在进行时"], "say": "先想想，是什么时候决定的。"}]
+}

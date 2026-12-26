@@ -1,0 +1,76 @@
+{
+  "key": "74a49dd926aa",
+  "total": 49.854,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.584,
+      "text": "B2语法：reported questions"
+    },
+    {
+      "start": 2.934,
+      "end": 5.385,
+      "text": "She asked where did I live，错在哪里？"
+    },
+    {
+      "start": 5.985,
+      "end": 9.34,
+      "text": "转述问题时，不能再用did提问。"
+    },
+    {
+      "start": 9.69,
+      "end": 12.304,
+      "text": "用陈述语序：She asked where I lived."
+    },
+    {
+      "start": 13.754,
+      "end": 16.687,
+      "text": "加if：He asked if I was free on Friday."
+    },
+    {
+      "start": 17.887,
+      "end": 21.776,
+      "text": "whether也行：They asked whether the price included breakfast."
+    },
+    {
+      "start": 23.226,
+      "end": 24.775,
+      "text": "原话：“What do you want?”"
+    },
+    {
+      "start": 25.975,
+      "end": 28.37,
+      "text": "转述：The waiter asked what we wanted."
+    },
+    {
+      "start": 29.82,
+      "end": 33.823,
+      "text": "更早：At the interview, they asked why I had left my last job."
+    },
+    {
+      "start": 35.273,
+      "end": 36.393,
+      "text": "He asked me where ...."
+    },
+    {
+      "start": 36.743,
+      "end": 37.747,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 40.247,
+      "end": 43.545,
+      "text": "答案是B，转述问题，用陈述语序"
+    },
+    {
+      "start": 43.895,
+      "end": 45.538,
+      "text": "He asked me where the key was."
+    },
+    {
+      "start": 46.988,
+      "end": 49.254,
+      "text": "转述问题，就不再是提问了。"
+    }
+  ]
+}

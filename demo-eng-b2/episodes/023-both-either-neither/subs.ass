@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.78,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}both, either, neither
+Dialogue: 0,0:00:02.93,0:00:06.26,Main,,0,0,0,,{\fnMicrosoft YaHei}两个都不对，英语用单数还是复数？
+Dialogue: 0,0:00:06.66,0:00:10.28,Main,,0,0,0,,{\fnMicrosoft YaHei}两个都：{\fnSegoe UI}Both hotels are near the station.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}两家酒店都在车站附近。
+Dialogue: 0,0:00:10.48,0:00:13.91,Main,,0,0,0,,{\fnMicrosoft YaHei}两个都不：{\fnSegoe UI}Neither hotel is cheap.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}两家酒店都不便宜。
+Dialogue: 0,0:00:14.36,0:00:20.08,Main,,0,0,0,,{\fnMicrosoft YaHei}哪个都行：{\fnSegoe UI}You can pay by card or in cash. Either is fine.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}可以刷卡或付现金，哪种都行。
+Dialogue: 0,0:00:20.53,0:00:23.25,Main,,0,0,0,,{\fnMicrosoft YaHei}直接接名词时，不能用复数。
+Dialogue: 0,0:00:23.40,0:00:26.93,Main,,0,0,0,,{\fnMicrosoft YaHei}要用单数：{\fnSegoe UI}Neither answer is correct.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}两个答案都不对。
+Dialogue: 0,0:00:27.13,0:00:30.74,Main,,0,0,0,,{\fnMicrosoft YaHei}但{\fnSegoe UI}neither of{\fnMicrosoft YaHei}后面，要用复数名词。
+Dialogue: 0,0:00:31.14,0:00:35.24,Main,,0,0,0,,{\fnMicrosoft YaHei}两者都：{\fnSegoe UI}Both the design and the price are excellent.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}设计和价格都很出色。
+Dialogue: 0,0:00:35.44,0:00:39.76,Main,,0,0,0,,{\fnMicrosoft YaHei}两者都不：{\fnSegoe UI}Neither the bus nor the train was on time.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}公交和火车都没准点。
+Dialogue: 0,0:00:40.22,0:00:42.07,Main,,0,0,0,,{\fnSegoe UI}... of my parents speaks French.
+Dialogue: 0,0:00:42.22,0:00:43.42,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.72,0:00:50.36,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，动词是单数{\fnSegoe UI}speaks{\fnMicrosoft YaHei}，不能用{\fnSegoe UI}both
+Dialogue: 0,0:00:50.51,0:00:53.56,Main,,0,0,0,,{\fnSegoe UI}Neither of my parents speaks French.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我父母都不会说法语。
+Dialogue: 0,0:00:54.01,0:00:57.96,Main,,0,0,0,,{\fnSegoe UI}both{\fnMicrosoft YaHei}接复数，另外两个直接接单数名词。

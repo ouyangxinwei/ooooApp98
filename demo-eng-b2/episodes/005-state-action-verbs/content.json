@@ -1,0 +1,24 @@
+{
+  "title": "State and Action Verbs",
+  "meaning": "是状态，还是动作？",
+  "hero": ["I think / **I'm thinking**", "同一个词，意思不同，时态也不同", "state and action verbs"],
+  "chips": "think|have|know|be",
+  "say": "[I think]和[I'm thinking]，有什么不同？",
+  "slides": [
+    ["think：看法，还是考虑？",
+      ["p", "I **think** it's a good idea.", "我觉得这是个好主意。", "看法，是状态：[]"],
+      ["p", "I**'m thinking** about changing jobs next year.", "我在考虑明年换工作。", "考虑，是动作：[]"]],
+    ["have：拥有，还是在吃？",
+      ["p", "We **have** two meeting rooms.", "我们有两间会议室。", "拥有：[]"],
+      ["p", "We**'re having** lunch with a client.", "我们正在和客户吃午饭。", "正在吃：[]"]],
+    ["易错点：know 表示状态",
+      ["w", "I**'m knowing** the answer.", "[know]表示状态，一般不用进行式。"],
+      ["r", "I **know** the answer.", "我知道答案。", "直接说：[]"]],
+    ["be：一向如此，还是只是此刻？",
+      ["p", "He **is** very careful with money.", "他花钱一向很谨慎。", "一向如此：[]"],
+      ["p", "He**'s being** very careful today.", "他今天格外谨慎。", "只是今天：[]"]]
+  ],
+  "quiz": ["This soup （） great. What's in it?", "这汤真好喝，里面放了什么？", "tastes", "is tasting", "A", "说味道怎么样，是状态"],
+  "ending": ["先问：是状态，还是动作？",
+    {"show": "list", "items": ["状态：一般时", "动作正在进行：进行时"], "say": "先分清是状态还是动作，再选时态。"}]
+}

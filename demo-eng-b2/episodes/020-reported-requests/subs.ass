@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.73,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}reported requests
+Dialogue: 0,0:00:02.88,0:00:05.96,Main,,0,0,0,,{\fnMicrosoft YaHei}妈妈叫我别迟到，这句话怎么转述？
+Dialogue: 0,0:00:06.36,0:00:09.79,Main,,0,0,0,,{\fnMicrosoft YaHei}请求：{\fnSegoe UI}She asked me to wait outside.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她请我在外面等。
+Dialogue: 0,0:00:09.99,0:00:14.15,Main,,0,0,0,,{\fnMicrosoft YaHei}要求：{\fnSegoe UI}The doctor told him to rest for a few days.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}医生让他休息几天。
+Dialogue: 0,0:00:14.60,0:00:18.84,Main,,0,0,0,,{\fnMicrosoft YaHei}别碰：{\fnSegoe UI}The guide told us not to touch anything in the room.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}导游叫我们别碰房间里的东西。
+Dialogue: 0,0:00:19.29,0:00:22.62,Main,,0,0,0,,{\fnMicrosoft YaHei}建议：{\fnSegoe UI}They advised us to book early.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们建议我们早点预订。
+Dialogue: 0,0:00:22.82,0:00:27.56,Main,,0,0,0,,{\fnMicrosoft YaHei}提醒：{\fnSegoe UI}The bank reminded customers to update their passwords.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}银行提醒客户更新密码。
+Dialogue: 0,0:00:28.00,0:00:30.10,Main,,0,0,0,,{\fnSegoe UI}say{\fnMicrosoft YaHei}没有这种搭配。
+Dialogue: 0,0:00:30.25,0:00:33.72,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}tell：{\fnSegoe UI}She told me to wait.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她叫我等着。
+Dialogue: 0,0:00:34.17,0:00:35.70,Main,,0,0,0,,{\fnSegoe UI}Mum told me ... late.
+Dialogue: 0,0:00:35.85,0:00:37.05,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:39.35,0:00:42.91,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，叫人别做，用{\fnSegoe UI}not to do
+Dialogue: 0,0:00:43.06,0:00:45.62,Main,,0,0,0,,{\fnSegoe UI}Mum told me not to be late.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}妈妈叫我别迟到。
+Dialogue: 0,0:00:46.07,0:00:48.45,Main,,0,0,0,,{\fnMicrosoft YaHei}先接人，再接{\fnSegoe UI}to do。

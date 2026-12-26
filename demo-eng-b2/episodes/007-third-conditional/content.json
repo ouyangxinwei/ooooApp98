@@ -1,0 +1,22 @@
+{
+  "title": "Third Conditional",
+  "meaning": "假设过去没发生的事",
+  "hero": ["had done, **would have done**", "和过去的事实相反", "third conditional"],
+  "chips": "其实没做|结果也没发生",
+  "say": "要是设了闹钟，就不会迟到，英语怎么说？",
+  "slides": [
+    ["和过去的事实相反",
+      ["p", "If I **had set** an alarm, I **wouldn't have overslept**.", "我要是设了闹钟，就不会睡过头。", "其实没设：[]"],
+      ["p", "If you **had told** me, I **would have helped**.", "你要是告诉我，我就会帮忙。", "其实没说：[]"]],
+    ["也可以用 could / might have",
+      ["p", "If we **had left** earlier, we **could have caught** the train.", "要是早点出发，我们就能赶上火车了。", "本来能：[]"]],
+    ["易错点：had 后面用过去分词",
+      ["w", "If he **had ask**, I would have said yes.", "[had]后面，不能用动词原形。"],
+      ["r", "If he **had asked**, I would have said yes.", "他要是问了，我就会答应。", "要用过去分词：[]"]],
+    ["if 从句放后面，不加逗号",
+      ["p", "I **would have called** if I **had had** your number.", "我要是有你的号码，就打给你了。", "中间不加逗号：[]"]]
+  ],
+  "quiz": ["If she had studied, she （） passed.", "她要是用功了，就会通过考试。", "would have", "would", "A", "说的是过去，用[would have passed]"],
+  "ending": ["两边都说过去",
+    {"show": "list", "items": ["条件：if + had done", "结果：would / could / might have done"], "say": "条件和结果，都和过去的事实相反。"}]
+}

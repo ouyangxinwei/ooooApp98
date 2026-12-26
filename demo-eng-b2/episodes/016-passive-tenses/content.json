@@ -1,0 +1,24 @@
+{
+  "title": "Passive Tenses",
+  "meaning": "被动语态，时态怎么变",
+  "hero": ["is done / **is being done**", "变的是 be，后面都是过去分词", "passive tenses"],
+  "chips": "经常|正在|已经|将来",
+  "say": "办公室正在打扫，用被动怎么说？",
+  "slides": [
+    ["经常，还是正在？",
+      ["p", "The office **is cleaned** every evening.", "办公室每晚都有人打扫。", "经常：[]"],
+      ["p", "The office **is being cleaned** right now.", "办公室正在打扫。", "正在：[]"]],
+    ["已经，还是过去？",
+      ["p", "Your order **has been sent**. It should arrive tomorrow.", "您的订单已寄出，明天应该会到。", "已经：[]"],
+      ["p", "The road **was closed** after the accident.", "事故后，道路被封闭了。", "过去：[]"]],
+    ["易错点：being 还是 been？",
+      ["w", "The room is **been** cleaned now.", "正在进行，不能用[been]。"],
+      ["r", "The room is **being** cleaned now.", "房间正在打扫。", "要用[being]：[]"]],
+    ["将来和情态动词：be done",
+      ["p", "The results **will be published** next week.", "结果将于下周公布。", "将来：[]"],
+      ["p", "This form **must be signed** by a manager.", "这张表必须由经理签字。", "情态动词：[]"]]
+  ],
+  "quiz": ["My car （） at the moment.", "我的车现在正在修。", "is being repaired", "has been repaired", "A", "[at the moment]表示正在进行"],
+  "ending": ["变的是 be",
+    {"show": "list", "items": ["正在：is being done", "已经：has been done", "将来、情态：will / must be done"], "say": "先定时态，再在后面加过去分词。"}]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "A, The or No Article",
+  "meaning": "冠词：用 a、the，还是不加？",
+  "hero": ["a / **the** / 不加", "看对方知不知道是哪一个", "a, the, or no article"],
+  "chips": "初次提到|双方知道|泛指",
+  "say": "中文没有冠词，什么时候该加呢？",
+  "slides": [
+    ["初次提到，还是双方知道？",
+      ["p", "I bought **a** jacket. **The** jacket was cheap.", "我买了件夹克，那件很便宜。", "先[a]，再[the]：[]"],
+      ["p", "Could you close **the** window, please?", "能关一下窗户吗？", "都知道是哪扇：[]"]],
+    ["泛指：不加冠词",
+      ["p", "**Children** learn languages quickly.", "孩子学语言很快。", "复数泛指：[]"],
+      ["p", "**Information** spreads quickly on social media.", "信息在社交媒体上传得很快。", "不可数泛指：[]"]],
+    ["易错点：说职业，别漏掉 a / an",
+      ["w", "She is **engineer**.", "单数可数名词，一般不能单独用。"],
+      ["r", "She is **an engineer**.", "她是一名工程师。", "要加[an]：[]"]],
+    ["a 还是 an？看发音",
+      ["p", "I spent **an** hour at **a** university library.", "我在一所大学的图书馆待了一小时。", "不看字母看发音：[]"]]
+  ],
+  "quiz": ["My brother wants to be （）.", "我弟弟想当飞行员。", "a pilot", "pilot", "A", "说职业，前面要加[a]"],
+  "ending": ["先问：是哪一个？",
+    {"show": "list", "items": ["初次提到的一个：a / an", "双方知道：the", "复数、不可数泛指：不加"], "say": "先想想，对方知不知道是哪一个。"}]
+}

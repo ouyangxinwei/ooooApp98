@@ -1,0 +1,24 @@
+{
+  "title": "Who, Which, That",
+  "meaning": "关系词什么时候可以省略？",
+  "hero": ["the film **(that)** we saw", "作宾语可以省，作主语不能省", "who, which, that"],
+  "chips": "who 指人|which 指物|可省略",
+  "say": "[the film we saw]，中间少了词吗？",
+  "slides": [
+    ["指人，还是指物？",
+      ["p", "The woman **who** called is my boss.", "打电话来的那位女士是我老板。", "指人：[]"],
+      ["p", "This is the app **which** helps me sleep.", "就是这个应用帮我入睡。", "指物：[]"],
+      {"say": "这两句，都可以换成[that]。"}],
+    ["作宾语时，可以省略",
+      ["p", "The film **we saw** last night was far too long.", "我们昨晚看的电影太长了。", "省略了[that]：[]"]],
+    ["易错点：作主语时，不能省略",
+      ["w", "The man **lives** next door is a doctor.", "缺了主语，不能省略关系词。"],
+      ["r", "The man **who lives** next door is a doctor.", "住隔壁的那位男士是医生。", "要保留[who]：[]"]],
+    ["易错点：别再重复 it",
+      ["w", "The book that I bought **it** is good.", "[that]已经代替了书，不用再说[it]。"],
+      ["r", "The book that I **bought is** good.", "我买的那本书很好。", "去掉[it]：[]"]]
+  ],
+  "quiz": ["The keys （） on the table are mine.", "桌上的那些钥匙是我的。", "are", "that are", "B", "[that]作主语，不能省略"],
+  "ending": ["先看作什么成分",
+    {"show": "list", "items": ["作主语：不能省", "作宾语：可以省", "不要再重复 it"], "say": "后面直接是动词，就不能省略。"}]
+}

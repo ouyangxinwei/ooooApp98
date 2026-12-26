@@ -1,0 +1,24 @@
+{
+  "title": "Bored or Boring",
+  "meaning": "人的感受，还是事物的特点？",
+  "hero": ["bored / **boring**", "-ed 说感受，-ing 说特点", "bored or boring"],
+  "chips": "-ed 感受|-ing 特点",
+  "say": "[I'm boring]，是说我很无聊吗？",
+  "slides": [
+    ["人的感受，还是事物的特点？",
+      ["p", "I was **bored** during the lecture.", "听讲座时，我觉得很无聊。", "人的感受：[]"],
+      ["p", "The lecture was **boring**.", "那场讲座很无聊。", "事物的特点：[]"]],
+    ["两个词放在一起看",
+      ["p", "The instructions were **confusing**, so everyone got **confused**.", "说明让人糊涂，所以大家都糊涂了。", "说明让人糊涂，人感到糊涂。"],
+      {"say": "[The instructions were confusing, so everyone got confused.]", "tr": "说明让人糊涂，所以大家都糊涂了。"}],
+    ["人也可以是 boring",
+      ["p", "He's **boring**. He only talks about work.", "他很无趣，只会聊工作。", "让别人觉得无聊：[]"],
+      ["p", "He's **bored**. He has nothing to do.", "他很无聊，没事可做。", "自己觉得无聊：[]"]],
+    ["易错点：说自己感兴趣",
+      ["w", "I'm very **interesting** in history.", "说自己的感受，不能用[interesting]。"],
+      ["r", "I'm very **interested** in history.", "我对历史很感兴趣。", "要用[interested]：[]"]]
+  ],
+  "quiz": ["It was a long, （） day. I need a rest.", "漫长又累人的一天，我得休息。", "tired", "tiring", "B", "这一天让人累，用[tiring]"],
+  "ending": ["先问：谁有这种感受？",
+    {"show": "list", "items": ["自己的感受：-ed", "让别人有这种感受：-ing"], "say": "自己的感受用[bored]，让人无聊用[boring]。"}]
+}

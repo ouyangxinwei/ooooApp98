@@ -1,0 +1,76 @@
+{
+  "key": "f861e7dcd515",
+  "total": 52.836,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.526,
+      "text": "B2语法：reported statements"
+    },
+    {
+      "start": 2.876,
+      "end": 6.775,
+      "text": "她说她很忙，要用is还是was？"
+    },
+    {
+      "start": 7.375,
+      "end": 9.516,
+      "text": "原话：She said, “I'm busy.”"
+    },
+    {
+      "start": 10.716,
+      "end": 12.708,
+      "text": "转述：She said she was busy."
+    },
+    {
+      "start": 14.158,
+      "end": 17.647,
+      "text": "再往前推：He said he had finished the report the day before."
+    },
+    {
+      "start": 19.097,
+      "end": 22.611,
+      "text": "现在还住在那里：She said she lives near the airport."
+    },
+    {
+      "start": 23.811,
+      "end": 27.157,
+      "text": "前面用的是says：She says she can't come."
+    },
+    {
+      "start": 28.607,
+      "end": 31.263,
+      "text": "say后面，不能直接接人。"
+    },
+    {
+      "start": 31.613,
+      "end": 34.685,
+      "text": "接人要用tell：He told me that he was ill."
+    },
+    {
+      "start": 36.135,
+      "end": 38.143,
+      "text": "Anna ... us that the shop was closed."
+    },
+    {
+      "start": 38.493,
+      "end": 39.503,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 42.003,
+      "end": 45.415,
+      "text": "答案是A，后面直接接人，用told"
+    },
+    {
+      "start": 45.765,
+      "end": 47.849,
+      "text": "Anna told us that the shop was closed."
+    },
+    {
+      "start": 49.299,
+      "end": 52.236,
+      "text": "先看还成不成立，再决定推不推。"
+    }
+  ]
+}

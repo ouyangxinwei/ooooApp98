@@ -1,0 +1,24 @@
+{
+  "title": "Could or Was Able To",
+  "meaning": "那一次做到了，用哪个？",
+  "hero": ["could / **was able to**", "一贯的能力，还是那一次做到了", "could or was able to"],
+  "chips": "一贯的能力|那一次做到",
+  "say": "今早终于找到了钥匙，能用[could]吗？",
+  "slides": [
+    ["一贯的能力，还是那一次做到了？",
+      ["p", "I **could swim** when I was five.", "我五岁就会游泳了。", "一贯的能力：[]"],
+      ["p", "The fire spread fast, but everyone **was able to** escape.", "火势蔓延很快，但大家都逃出来了。", "做到了：[]"]],
+    ["肯定句里，那一次不用 could",
+      ["p", "△ I **could find** my keys this morning.", "不推荐：没说清是不是真的找到了", "这样说，不清楚是不是真的找到了。"],
+      ["r", "I **was able to find** my keys this morning.", "我今早找到了钥匙。", "真的找到了：[]"],
+      {"say": "不过[see]、[hear]这类感官动词，可以用[could]。"}],
+    ["费力做到：managed to",
+      ["p", "We **managed to** fix the problem before the deadline.", "我们设法在截止前解决了问题。", "费力做到：[]"]],
+    ["否定时，两个都可以",
+      ["p", "I **couldn't open** the door.", "我没能打开门。", "否定：[]"],
+      ["p", "I **wasn't able to open** the door.", "我没能打开门。", "意思一样：[]"]]
+  ],
+  "quiz": ["It was hard, but in the end I （） win.", "很难，但我最后还是赢了。", "could", "managed to", "B", "那一次真的做到了"],
+  "ending": ["先问：是那一次吗？",
+    {"show": "list", "items": ["一贯的能力：could", "那一次做到：was able to / managed to", "没做到：都可以"], "say": "说那一次做到了，别用[could]。"}]
+}

@@ -1,0 +1,81 @@
+{
+  "key": "312580bdfd95",
+  "total": 53.918,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.61,
+      "text": "B2语法：who, which, that"
+    },
+    {
+      "start": 2.96,
+      "end": 5.304,
+      "text": "the film we saw，中间少了词吗？"
+    },
+    {
+      "start": 5.904,
+      "end": 8.261,
+      "text": "指人：The woman who called is my boss."
+    },
+    {
+      "start": 9.461,
+      "end": 12.013,
+      "text": "指物：This is the app which helps me sleep."
+    },
+    {
+      "start": 13.213,
+      "end": 15.704,
+      "text": "这两句，都可以换成that。"
+    },
+    {
+      "start": 16.304,
+      "end": 20.306,
+      "text": "省略了that：The film we saw last night was far too long."
+    },
+    {
+      "start": 21.756,
+      "end": 24.218,
+      "text": "缺了主语，不能省略关系词。"
+    },
+    {
+      "start": 24.568,
+      "end": 28.182,
+      "text": "要保留who：The man who lives next door is a doctor."
+    },
+    {
+      "start": 29.632,
+      "end": 33.032,
+      "text": "that已经代替了书，不用再说it。"
+    },
+    {
+      "start": 33.382,
+      "end": 36.051,
+      "text": "去掉it：The book that I bought is good."
+    },
+    {
+      "start": 37.501,
+      "end": 39.553,
+      "text": "The keys ... on the table are mine."
+    },
+    {
+      "start": 39.903,
+      "end": 40.907,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.407,
+      "end": 46.849,
+      "text": "答案是B，that作主语，不能省略"
+    },
+    {
+      "start": 47.199,
+      "end": 49.274,
+      "text": "The keys that are on the table are mine."
+    },
+    {
+      "start": 50.724,
+      "end": 53.318,
+      "text": "后面直接是动词，就不能省略。"
+    }
+  ]
+}

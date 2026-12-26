@@ -1,0 +1,76 @@
+{
+  "key": "644b3a98e2c7",
+  "total": 53.68,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.238,
+      "text": "B2语法：like or as"
+    },
+    {
+      "start": 2.588,
+      "end": 6.551,
+      "text": "她的工作是护士，用like还是as？"
+    },
+    {
+      "start": 7.151,
+      "end": 9.488,
+      "text": "真实身份：She works as a nurse."
+    },
+    {
+      "start": 10.688,
+      "end": 13.806,
+      "text": "像，其实不是：She treats us like children."
+    },
+    {
+      "start": 15.256,
+      "end": 18.789,
+      "text": "用作：We used the kitchen table as a desk for six months."
+    },
+    {
+      "start": 20.239,
+      "end": 23.407,
+      "text": "较正式：As I said, the deadline has changed."
+    },
+    {
+      "start": 24.607,
+      "end": 28.198,
+      "text": "口语也常说：Like I said, the deadline has changed."
+    },
+    {
+      "start": 29.648,
+      "end": 32.1,
+      "text": "说长得像，不能用as。"
+    },
+    {
+      "start": 32.45,
+      "end": 35.26,
+      "text": "要用like：My sister looks like me."
+    },
+    {
+      "start": 36.71,
+      "end": 39.075,
+      "text": "He's not a singer, but he sounds ... one."
+    },
+    {
+      "start": 39.425,
+      "end": 40.425,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 42.925,
+      "end": 45.675,
+      "text": "答案是A，只是像，其实不是"
+    },
+    {
+      "start": 46.025,
+      "end": 48.296,
+      "text": "He's not a singer, but he sounds like one."
+    },
+    {
+      "start": 49.746,
+      "end": 53.08,
+      "text": "是真的用as，只是像用like。"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- 画面模板：build.py 会在此填入内容和时间轴。画面只由 render(t) 决定，便于逐帧采集；直接打开会自动播放（无声）。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>英语 B2 语法</title>
+<style>
+  :root{--bg:#0e1524;--panel:#1a2540;--text:#eef2fa;--muted:#a9b6d0;--accent:#6fb1ff;--good:#45d497;--bad:#f58080;--gold:#f7cb63;--border:#2f4068}
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:var(--text);
+    font-family:"Microsoft YaHei",sans-serif;background:radial-gradient(1300px 800px at 75% -10%,#20335f,var(--bg))}
+  [lang=ja]{font-family:"Yu Gothic","Meiryo",sans-serif;font-weight:700}
+  header{display:flex;align-items:center;padding:44px 90px 24px;font-size:34px}
+  header .tag{margin-left:32px;color:var(--accent);font-size:28px}
+  #no{margin-left:auto;color:var(--muted);font-size:28px}
+  .progress{height:8px;margin:0 90px;background:#22304f;border-radius:4px;overflow:hidden}
+  #bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--good))}
+  .slide{position:absolute;left:90px;right:90px;top:165px;height:690px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+  h2{margin:0;font-size:52px;color:var(--accent)}
+  rt{font-size:.42em;font-weight:500;color:var(--muted)}
+  b{color:var(--gold)}
+  .zh{font-size:38px;color:var(--muted);margin-top:16px}
+  .hero .ja{font-size:120px;line-height:1.6}
+  .hero .zh{font-size:46px}
+  .chips{display:flex;gap:28px}
+  .chips span{background:var(--panel);border:2px solid var(--border);border-radius:60px;padding:16px 46px;font-size:42px;line-height:1.6}
+  .formula{display:flex;align-items:center;gap:36px;font-size:76px;line-height:1.7}
+  .formula>*{background:var(--panel);border:2px solid var(--border);border-radius:24px;padding:20px 56px}
+  .formula i{background:none;border:0;padding:0;font-style:normal;color:var(--muted)}
+  .card{background:var(--panel);border-left:10px solid var(--accent);border-radius:20px;padding:24px 48px 30px}
+  .card .ja{font-size:58px;line-height:1.75}
+  .wrong{border-color:var(--bad)} .wrong .ja{color:var(--bad)}
+  .right{border-color:var(--good)} .right .ja{color:var(--good)}
+  .list div{font-size:50px;line-height:1.55;padding:10px 0;border-bottom:2px solid var(--border)}
+  .list i{display:inline-block;width:90px;font-style:normal;color:var(--accent)}
+  .options{display:flex;gap:40px}
+  .options div{flex:1;background:var(--panel);border:4px solid var(--border);border-radius:20px;padding:18px 48px;font-size:54px;line-height:1.75}
+  .options .ok{border-color:var(--good);color:var(--good)}
+
+  [lang=en]{font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-weight:600}
+  .hero .ja{font-size:120px} .hero .zh{font-size:52px} .chips span{font-size:50px}
+  .card .ja{font-size:66px;line-height:1.35} .card .zh{font-size:44px;margin-top:12px}
+  .options div{font-size:60px;line-height:1.4} .list div{font-size:76px;line-height:1.5;padding:22px 0}
+  .list:has(div:nth-child(5)) div{font-size:60px;padding:6px 0}
+  h2{font-size:58px}
+</style>
+</head>
+<body>
+<header><span lang="en" id="title"></span><span class="tag" id="tag"></span><span id="no"></span></header>
+<div class="progress"><div id="bar"></div></div>
+<div id="slides"></div>
+<script>
+const DATA = {"title": "Like or As", "tag": "英语 B2 语法", "slides": [{"heading": "像，还是作为？", "blocks": [{"type": "hero", "cue": 0, "ja": "like / **as**", "zh": "一个是像，一个是真的"}, {"type": "chips", "cue": 1, "items": ["真实身份", "用作", "像"], "ja": false}], "cues": [{"parts": [{"zh": "B2语法："}, {"en": "like or as"}], "start": 0.3, "end": 2.238, "hold": 0.2}, {"parts": [{"zh": "她的工作是护士，用"}, {"en": "like"}, {"zh": "还是"}, {"en": "as？"}], "start": 2.588, "end": 6.551, "hold": 0.2}], "start": 0}, {"heading": "真实身份，还是只是像？", "blocks": [{"type": "pair", "cue": 0, "ja": "She works **as** a nurse.", "zh": "她的工作是护士。"}, {"type": "pair", "cue": 1, "ja": "She treats us **like** children.", "zh": "她把我们当孩子对待。"}], "cues": [{"parts": [{"zh": "真实身份："}, {"en": "She works as a nurse."}], "tr": "她的工作是护士。", "start": 7.151, "end": 9.488, "hold": 1.0}, {"parts": [{"zh": "像，其实不是："}, {"en": "She treats us like children."}], "tr": "她把我们当孩子对待。", "start": 10.688, "end": 13.806, "hold": 1.0}], "start": 7.151}, {"heading": "as 也表示“用作”", "blocks": [{"type": "pair", "cue": 0, "ja": "We used the kitchen table **as** a desk for six months.", "zh": "有半年，我们拿餐桌当书桌用。"}], "cues": [{"parts": [{"zh": "用作："}, {"en": "We used the kitchen table as a desk for six months."}], "tr": "有半年，我们拿餐桌当书桌用。", "start": 15.256, "end": 18.789, "hold": 1.0}], "start": 15.256}, {"heading": "后面接句子：看场合", "blocks": [{"type": "pair", "cue": 0, "ja": "**As** I said, the deadline has changed.", "zh": "正如我所说，截止日期改了。"}, {"type": "pair", "cue": 1, "ja": "**Like** I said, the deadline has changed.", "zh": "就像我说的，截止日期改了。"}], "cues": [{"parts": [{"zh": "较正式："}, {"en": "As I said, the deadline has changed."}], "tr": "正如我所说，截止日期改了。", "start": 20.239, "end": 23.407, "hold": 1.0}, {"parts": [{"zh": "口语也常说："}, {"en": "Like I said, the deadline has changed."}], "tr": "就像我说的，截止日期改了。", "start": 24.607, "end": 28.198, "hold": 1.0}], "start": 20.239}, {"heading": "易错点：长得像，用 like", "blocks": [{"type": "wrong", "cue": 0, "ja": "My sister looks **as** me."}, {"type": "right", "cue": 1, "ja": "My sister looks **like** me.", "zh": "我妹妹长得像我。"}], "cues": [{"parts": [{"zh": "说长得像，不能用"}, {"en": "as。"}], "start": 29.648, "end": 32.1, "hold": 0.2}, {"parts": [{"zh": "要用"}, {"en": "like："}, {"en": "My sister looks like me."}], "tr": "我妹妹长得像我。", "start": 32.45, "end": 35.26, "hold": 1.0}], "start": 29.648}, {"heading": "小练习", "blocks": [{"type": "example", "cue": 0, "ja": "He's not a singer, but he sounds _____ one."}, {"type": "options", "cue": 1, "items": ["A　like", "B　as"], "answer": 0, "answerCue": 2}, {"type": "right", "cue": 3, "ja": "He's not a singer, but he sounds **like** one.", "zh": "他不是歌手，但听起来像歌手。"}], "cues": [{"parts": [{"en": "He's not a singer, but he sounds ... one."}], "start": 36.71, "end": 39.075, "hold": 0.2}, {"parts": [{"zh": "该选哪一个？"}], "pause": 2.5, "start": 39.425, "end": 40.425, "hold": 0.2}, {"parts": [{"zh": "答案是A，只是像，其实不是"}], "pause": 0.35, "start": 42.925, "end": 45.675, "hold": 0.2}, {"parts": [{"en": "He's not a singer, but he sounds like one."}], "tr": "他不是歌手，但听起来像歌手。", "start": 46.025, "end": 48.296, "hold": 1.0}], "start": 36.71}, {"heading": "先问：是真的吗？", "blocks": [{"type": "list", "cue": 0, "items": ["真实身份、用作：as", "只是像：like", "接句子：as 正式，like 口语"]}], "cues": [{"parts": [{"zh": "是真的用"}, {"en": "as"}, {"zh": "，只是像用"}, {"en": "like。"}], "start": 49.746, "end": 53.08, "hold": 0.2}], "start": 49.746}], "total": 53.68};
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+// {漢字|かな} -> 注音；**文字** -> 强调
+const fmt = s => esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const ja = s => `<div class="ja" lang="en">${fmt(s)}</div>`;
+const zh = s => s ? `<div class="zh">${fmt(s)}</div>` : "";
+const mark = {wrong: "✗ ", right: "✓ "};
+function block(b) {
+  if (b.type === "hero") return `<div class="hero">${ja(b.ja)}${zh(b.zh)}</div>`;
+  if (b.type === "chips") return `<div class="chips"${b.ja ? ' lang="en"' : ""}>${b.items.map(x => `<span>${fmt(x)}</span>`).join("")}</div>`;
+  if (b.type === "formula") return `<div class="formula"><span>${fmt(b.left)}</span><i>+</i><span lang="en">${fmt(b.right)}</span></div>`;
+  if (b.type === "list") return `<div class="list" lang="en">${b.items.map((x, i) => `<div><i>${i + 1}</i>${fmt(x)}</div>`).join("")}</div>`;
+  if (b.type === "options") return `<div class="options" lang="en">${b.items.map(x => `<div>${fmt(x)}</div>`).join("")}</div>`;
+  if (["example", "pair", "wrong", "right"].includes(b.type)) return `<div class="card ${b.type}">${ja((mark[b.type] || "") + b.ja)}${zh(b.zh)}</div>`;
+  throw new Error("未知的 block 类型: " + b.type);
+}
+const $ = id => document.getElementById(id);
+$("title").innerHTML = fmt(DATA.title); $("tag").textContent = DATA.tag;
+const items = [];
+DATA.slides.forEach(s => {
+  const el = document.createElement("section");
+  el.className = "slide"; el.innerHTML = `<h2>${fmt(s.heading)}</h2>`;
+  s.blocks.forEach(b => {
+    const w = document.createElement("div"); w.innerHTML = block(b); el.append(w);
+    items.push({el: w, at: s.cues[b.cue].start, ok: b.type === "options" ? w.querySelectorAll(".options div")[b.answer] : null,
+                okAt: b.type === "options" ? s.cues[b.answerCue].start : 0});
+  });
+  $("slides").append(el); s.el = el;
+});
+const FADE = 0.4;
+// 返回画面状态签名；签名不变就说明画面不变，采集时可复用上一帧
+function render(t) {
+  let cur = 0;
+  DATA.slides.forEach((s, i) => { if (t >= s.start) cur = i; });
+  DATA.slides.forEach((s, i) => s.el.style.display = i === cur ? "flex" : "none");
+  const p = Math.floor(t) / DATA.total;
+  $("bar").style.width = p * 100 + "%";
+  $("no").textContent = `${cur + 1} / ${DATA.slides.length}`;
+  const sig = [cur, p];
+  items.forEach(x => {
+    const o = Math.min(1, Math.max(0, (t - x.at) / FADE));
+    x.el.style.opacity = o; x.el.style.transform = `translateY(${(1 - o) * 16}px)`;
+    if (x.ok) x.ok.classList.toggle("ok", t >= x.okAt);
+    sig.push(o.toFixed(3), x.ok && t >= x.okAt ? 1 : 0);
+  });
+  return sig.join();
+}
+// 返回放不下的页；内容区为 x 90～1830、y 165～855，下方留给字幕
+function check() {
+  const bad = [];
+  DATA.slides.forEach((s, i) => {
+    render(s.cues[s.cues.length - 1].end);
+    const out = [...s.el.querySelectorAll("*")].some(e => {
+      const r = e.getBoundingClientRect();
+      return r.width && (r.left < 89 || r.right > 1831 || r.top < 164 || r.bottom > 856);
+    });
+    if (out) bad.push(`第 ${i + 1} 页「${s.heading}」`);
+  });
+  return bad;
+}
+render(0);
+if (!location.hash.includes("capture")) {
+  const t0 = performance.now();
+  (function tick() { render(Math.min(DATA.total, (performance.now() - t0) / 1000)); requestAnimationFrame(tick); })();
+}
+</script>
+</body>
+</html>

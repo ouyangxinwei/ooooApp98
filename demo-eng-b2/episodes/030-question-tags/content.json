@@ -1,0 +1,23 @@
+{
+  "title": "Question Tags",
+  "meaning": "“是吧？”“对吧？”怎么说",
+  "hero": ["…, **isn't it**?", "前面肯定，后面否定；反过来也一样", "question tags"],
+  "chips": "isn't it|have you|didn't you",
+  "say": "今天很冷，是吧，这个是吧怎么说？",
+  "slides": [
+    ["前后相反",
+      ["p", "It's cold today, **isn't it**?", "今天很冷，是吧？", "前肯定，后否定：[]"],
+      ["p", "You haven't met Tom, **have you**?", "你没见过 Tom 吧？", "前否定，后肯定：[]"]],
+    ["没有助动词：用 do / does / did",
+      ["p", "You sent the invoice last week, **didn't you**?", "你上周寄了发票，对吧？", "过去式，用[did]：[]"],
+      {"say": "语调下降是确认，上升是真的在问。"}],
+    ["两个特殊的",
+      ["p", "I'm late, **aren't I**?", "我迟到了，是吧？", "[I'm]后面用[aren't I]：[]"],
+      ["p", "Let's go, **shall we**?", "我们走吧，好吗？", "[Let's]后面用[shall we]：[]"]],
+    ["怎么回答：看事实，不看问法",
+      ["p", "“You don't smoke, **do you**?” “**No**, I don't.”", "“你不抽烟吧？”“对，我不抽。”", "不抽，就说[no]：[]"]]
+  ],
+  "quiz": ["She can drive, （）?", "她会开车，对吧？", "doesn't she", "can't she", "B", "前面是[can]，后面用[can't]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["前肯后否，前否后肯", "没有助动词：do / does / did", "回答看事实"], "say": "先找助动词，再把肯定否定反过来。"}]
+}

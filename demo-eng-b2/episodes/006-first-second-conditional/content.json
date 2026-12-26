@@ -1,0 +1,24 @@
+{
+  "title": "First or Second Conditional",
+  "meaning": "可能发生，还是只是假设？",
+  "hero": ["if I have / **if I had**", "时态不同，把握就不同", "first or second conditional"],
+  "chips": "可能发生|只是假设|给建议",
+  "say": "[if I have]和[if I had]，差在哪里？",
+  "slides": [
+    ["可能发生，还是只是假设？",
+      ["p", "If it **rains**, we**'ll stay** at home.", "要是下雨，我们就待在家里。", "可能发生：[]"],
+      ["p", "If I **had** more time, I**'d learn** to cook.", "要是有更多时间，我就学做饭。", "只是假设：[]"]],
+    ["同一件事，把握不同",
+      ["p", "If they **offer** me the job, I**'ll take** it.", "他们要是给我这份工作，我就接受。", "觉得有可能：[]"],
+      ["p", "If they **offered** me the job, I**'d take** it.", "假如他们给我这份工作，我会接受。", "觉得不太可能：[]"]],
+    ["易错点：表示条件，if 后面一般不用 will",
+      ["w", "If I **will see** her, I'll tell her.", "表示条件时，[if]后面一般不用[will]。"],
+      ["r", "If I **see** her, I'll tell her.", "我见到她就告诉她。", "用一般现在时：[]"]],
+    ["给建议：If I were you",
+      ["p", "If I **were** you, I**'d ask** for more information first.", "我要是你，会先多问些信息。", "给建议：[]"],
+      {"say": "口语里，也常说[If I was you]。"}]
+  ],
+  "quiz": ["If I （） rich, I'd buy this house.", "我要是有钱，就买下这栋房子。", "am", "were", "B", "后面是[I'd buy]，说明只是假设"],
+  "ending": ["先问：有没有可能？",
+    {"show": "list", "items": ["有可能：if + 现在时，will", "只是假设：if + 过去式，would"], "say": "先看有没有可能，再选时态。"}]
+}

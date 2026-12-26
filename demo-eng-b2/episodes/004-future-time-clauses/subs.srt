@@ -1,0 +1,57 @@
+1
+00:00:00,300 --> 00:00:02,759
+B2语法：future time clauses
+
+2
+00:00:02,909 --> 00:00:05,186
+when I will arrive，错在哪里？
+
+3
+00:00:05,586 --> 00:00:08,642
+从句虽然说将来，也不用will。
+
+4
+00:00:08,792 --> 00:00:12,679
+用一般现在时：I'll call you when I arrive.
+我到了就给你打电话。
+
+5
+00:00:13,129 --> 00:00:17,867
+写好就发：As soon as the report is ready, I'll send it to you.
+报告一写好，我就发给你。
+
+6
+00:00:18,067 --> 00:00:21,894
+直到：Please wait here until the doctor calls you.
+请在这里等，直到医生叫你。
+
+7
+00:00:22,344 --> 00:00:26,340
+先写完：I'll go home when I've finished this email.
+写完这封邮件，我就回家。
+
+8
+00:00:26,790 --> 00:00:30,786
+这里是问时间：I don't know when she will arrive.
+我不知道她什么时候到。
+
+9
+00:00:31,236 --> 00:00:33,183
+We'll start as soon as he ... here.
+
+10
+00:00:33,333 --> 00:00:34,537
+该选哪一个？
+
+11
+00:00:36,837 --> 00:00:40,768
+答案是B，as soon as从句里不用will
+
+12
+00:00:40,918 --> 00:00:43,635
+We'll start as soon as he gets here.
+他一到，我们就开始。
+
+13
+00:00:44,085 --> 00:00:47,776
+主句用will，时间从句用现在时。

@@ -1,0 +1,81 @@
+{
+  "key": "5c07ee95e516",
+  "total": 60.375,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.639,
+      "text": "B2语法：must be or can't be"
+    },
+    {
+      "start": 2.989,
+      "end": 5.92,
+      "text": "他一定很累，但不可能饿，怎么说？"
+    },
+    {
+      "start": 6.52,
+      "end": 10.677,
+      "text": "一定：She's been driving all night. She must be tired."
+    },
+    {
+      "start": 11.877,
+      "end": 16.017,
+      "text": "不可能：That can't be right. The total is too high."
+    },
+    {
+      "start": 17.467,
+      "end": 19.37,
+      "text": "也许：He might be in a meeting."
+    },
+    {
+      "start": 20.57,
+      "end": 23.212,
+      "text": "也有可能：It could be a software problem."
+    },
+    {
+      "start": 24.662,
+      "end": 28.774,
+      "text": "正在做：The lights are on. They must be working late."
+    },
+    {
+      "start": 30.224,
+      "end": 33.151,
+      "text": "must后面，直接用动词原形。"
+    },
+    {
+      "start": 33.501,
+      "end": 35.899,
+      "text": "不加to：He must be at home."
+    },
+    {
+      "start": 37.099,
+      "end": 41.133,
+      "text": "否定推断常用can't，美式也说must not。"
+    },
+    {
+      "start": 41.733,
+      "end": 45.014,
+      "text": "He's just had lunch. He ... be hungry."
+    },
+    {
+      "start": 45.364,
+      "end": 46.364,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 48.864,
+      "end": 51.803,
+      "text": "答案是A，刚吃过，所以不可能饿"
+    },
+    {
+      "start": 52.153,
+      "end": 55.392,
+      "text": "He's just had lunch. He can't be hungry."
+    },
+    {
+      "start": 56.842,
+      "end": 59.775,
+      "text": "先看有多大把握，再选情态动词。"
+    }
+  ]
+}

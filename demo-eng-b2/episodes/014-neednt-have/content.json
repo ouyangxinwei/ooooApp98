@@ -1,0 +1,24 @@
+{
+  "title": "Needn't Have or Didn't Need To",
+  "meaning": "做了才发现没必要",
+  "hero": ["**needn't have** done", "白做了，还是根本没必要做？", "needn't have or didn't need to"],
+  "chips": "做了，白做|没必要做",
+  "say": "饭做好了才发现没必要，怎么说？",
+  "slides": [
+    ["白做了，还是没必要做？",
+      ["p", "I **needn't have cooked**. They had already eaten.", "我白做饭了，他们已经吃过了。", "做了，但没必要：[]"],
+      ["p", "I **didn't need to cook**. We went out for dinner.", "我不用做饭，我们出去吃了。", "没必要，也没做：[]"]],
+    ["didn't need to：做没做，看上下文",
+      ["p", "I **didn't need to hurry**, but I did anyway.", "我不用赶，但还是赶了。", "这里是做了：[]"],
+      {"say": "美式英语里，更常用[didn't need to]。"}],
+    ["放到工作里看",
+      ["p", "We **needn't have worried**. The presentation went well.", "我们白担心了，演示很顺利。", "白担心：[]"]],
+    ["易错点：needn't 后面不加 to",
+      ["w", "You needn't **to wait**.", "[needn't]后面，直接用动词原形。"],
+      ["r", "You needn't **wait**.", "你不用等。", "不加[to]：[]"],
+      {"say": "也可以说：[You don't need to wait.]", "tr": "你不用等。"}]
+  ],
+  "quiz": ["I （） bought milk. We had plenty.", "我白买牛奶了，家里还有很多。", "didn't need to", "needn't have", "B", "后面是[bought]，用[needn't have]"],
+  "ending": ["先问：做了没有？",
+    {"show": "list", "items": ["做了，白做：needn't have done", "只说没必要：didn't need to do"], "say": "先看做了没有，再选说法。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Future Time Clauses",
+  "meaning": "从句说将来，不用 will",
+  "hero": ["when I **arrive**", "主句用 will，从句用现在时", "future time clauses"],
+  "chips": "when|as soon as|until",
+  "say": "[when I will arrive]，错在哪里？",
+  "slides": [
+    ["易错点：时间从句不用 will",
+      ["w", "I'll call you when I **will arrive**.", "从句虽然说将来，也不用[will]。"],
+      ["r", "I'll call you when I **arrive**.", "我到了就给你打电话。", "用一般现在时：[]"]],
+    ["这些词后面都一样",
+      ["p", "**As soon as** the report **is** ready, I'll send it to you.", "报告一写好，我就发给你。", "写好就发：[]"],
+      ["p", "Please wait here **until** the doctor **calls** you.", "请在这里等，直到医生叫你。", "直到：[]"]],
+    ["强调先完成：用现在完成时",
+      ["p", "I'll go home **when I've finished** this email.", "写完这封邮件，我就回家。", "先写完：[]"]],
+    ["注意：问“什么时候”，可以用 will",
+      ["p", "I don't know **when** she **will arrive**.", "我不知道她什么时候到。", "这里是问时间：[]"]]
+  ],
+  "quiz": ["We'll start as soon as he （） here.", "他一到，我们就开始。", "will get", "gets", "B", "[as soon as]从句里不用[will]"],
+  "ending": ["记住这两点",
+    {"show": "list", "items": ["when / as soon as / until + 现在时", "强调先完成：have done"], "say": "主句用[will]，时间从句用现在时。"}]
+}

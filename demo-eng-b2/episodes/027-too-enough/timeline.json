@@ -1,0 +1,76 @@
+{
+  "key": "0a3cdb4fe09f",
+  "total": 53.561,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.203,
+      "text": "B2语法：too and enough"
+    },
+    {
+      "start": 2.553,
+      "end": 6.251,
+      "text": "不够大，是enough big还是big enough？"
+    },
+    {
+      "start": 6.851,
+      "end": 10.169,
+      "text": "too在前：This bag is too heavy to carry."
+    },
+    {
+      "start": 11.369,
+      "end": 14.286,
+      "text": "enough在后：She isn't old enough to drive."
+    },
+    {
+      "start": 15.736,
+      "end": 18.12,
+      "text": "enough不能放在形容词前面。"
+    },
+    {
+      "start": 18.47,
+      "end": 21.145,
+      "text": "先说形容词：The room isn't big enough."
+    },
+    {
+      "start": 22.595,
+      "end": 25.627,
+      "text": "名词前：We don't have enough time to check everything."
+    },
+    {
+      "start": 27.077,
+      "end": 30.633,
+      "text": "只是很烫：The coffee is very hot, but I can drink it."
+    },
+    {
+      "start": 31.833,
+      "end": 36.406,
+      "text": "烫得不能喝：The coffee is too hot. I can't drink it."
+    },
+    {
+      "start": 37.856,
+      "end": 39.56,
+      "text": "He isn't ... to join the team."
+    },
+    {
+      "start": 39.91,
+      "end": 40.914,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.414,
+      "end": 46.431,
+      "text": "答案是A，enough放在形容词后面"
+    },
+    {
+      "start": 46.781,
+      "end": 48.7,
+      "text": "He isn't good enough to join the team."
+    },
+    {
+      "start": 50.15,
+      "end": 52.961,
+      "text": "enough在形容词后，在名词前。"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.73,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}reported statements
+Dialogue: 0,0:00:02.88,0:00:06.98,Main,,0,0,0,,{\fnMicrosoft YaHei}她说她很忙，要用{\fnSegoe UI}is{\fnMicrosoft YaHei}还是{\fnSegoe UI}was？
+Dialogue: 0,0:00:07.38,0:00:10.52,Main,,0,0,0,,{\fnMicrosoft YaHei}原话：{\fnSegoe UI}She said, “I'm busy.”\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她说：“我很忙。”
+Dialogue: 0,0:00:10.72,0:00:13.71,Main,,0,0,0,,{\fnMicrosoft YaHei}转述：{\fnSegoe UI}She said she was busy.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她说她很忙。
+Dialogue: 0,0:00:14.16,0:00:18.65,Main,,0,0,0,,{\fnMicrosoft YaHei}再往前推：{\fnSegoe UI}He said he had finished the report the day before.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他说前一天就写完报告了。
+Dialogue: 0,0:00:19.10,0:00:23.61,Main,,0,0,0,,{\fnMicrosoft YaHei}现在还住在那里：{\fnSegoe UI}She said she lives near the airport.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她说她住在机场附近。
+Dialogue: 0,0:00:23.81,0:00:28.16,Main,,0,0,0,,{\fnMicrosoft YaHei}前面用的是{\fnSegoe UI}says：{\fnSegoe UI}She says she can't come.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她说来不了。
+Dialogue: 0,0:00:28.61,0:00:31.46,Main,,0,0,0,,{\fnSegoe UI}say{\fnMicrosoft YaHei}后面，不能直接接人。
+Dialogue: 0,0:00:31.61,0:00:35.68,Main,,0,0,0,,{\fnMicrosoft YaHei}接人要用{\fnSegoe UI}tell：{\fnSegoe UI}He told me that he was ill.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他告诉我他病了。
+Dialogue: 0,0:00:36.14,0:00:38.34,Main,,0,0,0,,{\fnSegoe UI}Anna ... us that the shop was closed.
+Dialogue: 0,0:00:38.49,0:00:39.70,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:42.00,0:00:45.62,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，后面直接接人，用{\fnSegoe UI}told
+Dialogue: 0,0:00:45.76,0:00:48.85,Main,,0,0,0,,{\fnSegoe UI}Anna told us that the shop was closed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}Anna 告诉我们店关门了。
+Dialogue: 0,0:00:49.30,0:00:52.44,Main,,0,0,0,,{\fnMicrosoft YaHei}先看还成不成立，再决定推不推。

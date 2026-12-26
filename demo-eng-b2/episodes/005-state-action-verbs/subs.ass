@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.91,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}state and action verbs
+Dialogue: 0,0:00:03.06,0:00:06.47,Main,,0,0,0,,{\fnSegoe UI}I think{\fnMicrosoft YaHei}和{\fnSegoe UI}I'm thinking{\fnMicrosoft YaHei}，有什么不同？
+Dialogue: 0,0:00:06.87,0:00:10.80,Main,,0,0,0,,{\fnMicrosoft YaHei}看法，是状态：{\fnSegoe UI}I think it's a good idea.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我觉得这是个好主意。
+Dialogue: 0,0:00:11.00,0:00:15.87,Main,,0,0,0,,{\fnMicrosoft YaHei}考虑，是动作：{\fnSegoe UI}I'm thinking about changing jobs next year.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在考虑明年换工作。
+Dialogue: 0,0:00:16.32,0:00:19.48,Main,,0,0,0,,{\fnMicrosoft YaHei}拥有：{\fnSegoe UI}We have two meeting rooms.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们有两间会议室。
+Dialogue: 0,0:00:19.68,0:00:23.16,Main,,0,0,0,,{\fnMicrosoft YaHei}正在吃：{\fnSegoe UI}We're having lunch with a client.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们正在和客户吃午饭。
+Dialogue: 0,0:00:23.61,0:00:26.89,Main,,0,0,0,,{\fnSegoe UI}know{\fnMicrosoft YaHei}表示状态，一般不用进行式。
+Dialogue: 0,0:00:27.04,0:00:29.90,Main,,0,0,0,,{\fnMicrosoft YaHei}直接说：{\fnSegoe UI}I know the answer.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我知道答案。
+Dialogue: 0,0:00:30.35,0:00:34.02,Main,,0,0,0,,{\fnMicrosoft YaHei}一向如此：{\fnSegoe UI}He is very careful with money.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他花钱一向很谨慎。
+Dialogue: 0,0:00:34.22,0:00:37.92,Main,,0,0,0,,{\fnMicrosoft YaHei}只是今天：{\fnSegoe UI}He's being very careful today.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他今天格外谨慎。
+Dialogue: 0,0:00:38.37,0:00:41.46,Main,,0,0,0,,{\fnSegoe UI}This soup ... great. What's in it?
+Dialogue: 0,0:00:41.61,0:00:42.81,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.11,0:00:48.33,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，说味道怎么样，是状态
+Dialogue: 0,0:00:48.48,0:00:52.61,Main,,0,0,0,,{\fnSegoe UI}This soup tastes great. What's in it?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这汤真好喝，里面放了什么？
+Dialogue: 0,0:00:53.06,0:00:56.52,Main,,0,0,0,,{\fnMicrosoft YaHei}先分清是状态还是动作，再选时态。

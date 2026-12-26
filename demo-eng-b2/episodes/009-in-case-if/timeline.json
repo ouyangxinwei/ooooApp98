@@ -1,0 +1,76 @@
+{
+  "key": "53f68a08b3f1",
+  "total": 58.216,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.326,
+      "text": "B2语法：in case or if"
+    },
+    {
+      "start": 2.676,
+      "end": 6.182,
+      "text": "以防下雨，带上伞，能用if吗？"
+    },
+    {
+      "start": 6.782,
+      "end": 10.674,
+      "text": "先带上，以防万一：Take an umbrella in case it rains."
+    },
+    {
+      "start": 11.874,
+      "end": 14.814,
+      "text": "下雨才带：I'll take an umbrella if it rains."
+    },
+    {
+      "start": 16.264,
+      "end": 20.34,
+      "text": "事先防备：Save a copy of the file in case the system crashes."
+    },
+    {
+      "start": 21.54,
+      "end": 24.994,
+      "text": "发生了才打：Call the help desk if the system crashes."
+    },
+    {
+      "start": 26.444,
+      "end": 29.672,
+      "text": "in case后面说将来，不用will。"
+    },
+    {
+      "start": 30.022,
+      "end": 33.314,
+      "text": "用一般现在时：Take a coat in case it gets cold."
+    },
+    {
+      "start": 34.764,
+      "end": 38.172,
+      "text": "通知里常见：In case of fire, use the stairs."
+    },
+    {
+      "start": 39.622,
+      "end": 42.455,
+      "text": "I'll write it down now ... I forget."
+    },
+    {
+      "start": 42.805,
+      "end": 43.809,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.309,
+      "end": 49.727,
+      "text": "答案是B，事先防备，用in case"
+    },
+    {
+      "start": 50.077,
+      "end": 52.21,
+      "text": "I'll write it down now in case I forget."
+    },
+    {
+      "start": 53.66,
+      "end": 57.616,
+      "text": "事先防备用in case，发生了才做用if。"
+    }
+  ]
+}

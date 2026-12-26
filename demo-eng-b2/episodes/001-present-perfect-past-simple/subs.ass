@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.41,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}present perfect or past simple
+Dialogue: 0,0:00:03.56,0:00:07.59,Main,,0,0,0,,{\fnMicrosoft YaHei}钥匙丢了，说{\fnSegoe UI}I've lost{\fnMicrosoft YaHei}还是{\fnSegoe UI}I lost？
+Dialogue: 0,0:00:07.99,0:00:13.17,Main,,0,0,0,,{\fnMicrosoft YaHei}影响现在：{\fnSegoe UI}I've lost my keys. I can't get in.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我钥匙丢了，进不了门。
+Dialogue: 0,0:00:13.37,0:00:18.03,Main,,0,0,0,,{\fnMicrosoft YaHei}只说过去：{\fnSegoe UI}I lost my keys yesterday, but I found them.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我昨天丢了钥匙，不过找到了。
+Dialogue: 0,0:00:18.48,0:00:22.64,Main,,0,0,0,,{\fnMicrosoft YaHei}一直到现在：{\fnSegoe UI}She has worked here since 2020.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她从2020年起就在这里工作。
+Dialogue: 0,0:00:22.84,0:00:27.63,Main,,0,0,0,,{\fnMicrosoft YaHei}已经结束：{\fnSegoe UI}She worked here for two years, and then she left.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她在这里工作了两年，后来离开了。
+Dialogue: 0,0:00:28.08,0:00:31.25,Main,,0,0,0,,{\fnMicrosoft YaHei}有{\fnSegoe UI}yesterday{\fnMicrosoft YaHei}，就不用现在完成时。
+Dialogue: 0,0:00:31.40,0:00:34.93,Main,,0,0,0,,{\fnMicrosoft YaHei}要用过去式：{\fnSegoe UI}I saw him yesterday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我昨天见到他了。
+Dialogue: 0,0:00:35.38,0:00:38.49,Main,,0,0,0,,{\fnMicrosoft YaHei}英式常见：{\fnSegoe UI}Have you eaten yet?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你吃了吗？
+Dialogue: 0,0:00:38.69,0:00:42.05,Main,,0,0,0,,{\fnMicrosoft YaHei}美式口语也说：{\fnSegoe UI}Did you eat yet?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你吃了吗？
+Dialogue: 0,0:00:42.50,0:00:45.02,Main,,0,0,0,,{\fnSegoe UI}We ... to Rome in 2019.
+Dialogue: 0,0:00:45.17,0:00:46.37,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.67,0:00:52.43,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，有明确的过去时间，用{\fnSegoe UI}went
+Dialogue: 0,0:00:52.58,0:00:55.68,Main,,0,0,0,,{\fnSegoe UI}We went to Rome in 2019.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们2019年去了罗马。
+Dialogue: 0,0:00:56.12,0:00:59.64,Main,,0,0,0,,{\fnMicrosoft YaHei}先看和现在有没有关系，再看时间词。

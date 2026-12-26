@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.78,Main,,0,0,0,,{\fnMicrosoft YaHei}B2语法：{\fnSegoe UI}reported questions
+Dialogue: 0,0:00:02.93,0:00:05.58,Main,,0,0,0,,{\fnSegoe UI}She asked where did I live{\fnMicrosoft YaHei}，错在哪里？
+Dialogue: 0,0:00:05.98,0:00:09.54,Main,,0,0,0,,{\fnMicrosoft YaHei}转述问题时，不能再用{\fnSegoe UI}did{\fnMicrosoft YaHei}提问。
+Dialogue: 0,0:00:09.69,0:00:13.30,Main,,0,0,0,,{\fnMicrosoft YaHei}用陈述语序：{\fnSegoe UI}She asked where I lived.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她问我住在哪里。
+Dialogue: 0,0:00:13.75,0:00:17.69,Main,,0,0,0,,{\fnMicrosoft YaHei}加{\fnSegoe UI}if：{\fnSegoe UI}He asked if I was free on Friday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他问我周五有没有空。
+Dialogue: 0,0:00:17.89,0:00:22.78,Main,,0,0,0,,{\fnSegoe UI}whether{\fnMicrosoft YaHei}也行：{\fnSegoe UI}They asked whether the price included breakfast.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们问价格包不包早餐。
+Dialogue: 0,0:00:23.23,0:00:25.78,Main,,0,0,0,,{\fnMicrosoft YaHei}原话：{\fnSegoe UI}“What do you want?”\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}“你想要什么？”
+Dialogue: 0,0:00:25.98,0:00:29.37,Main,,0,0,0,,{\fnMicrosoft YaHei}转述：{\fnSegoe UI}The waiter asked what we wanted.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}服务员问我们想要什么。
+Dialogue: 0,0:00:29.82,0:00:34.82,Main,,0,0,0,,{\fnMicrosoft YaHei}更早：{\fnSegoe UI}At the interview, they asked why I had left my last job.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}面试时，他们问我为什么离开上一份工作。
+Dialogue: 0,0:00:35.27,0:00:36.59,Main,,0,0,0,,{\fnSegoe UI}He asked me where ....
+Dialogue: 0,0:00:36.74,0:00:37.95,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:40.25,0:00:43.74,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，转述问题，用陈述语序
+Dialogue: 0,0:00:43.90,0:00:46.54,Main,,0,0,0,,{\fnSegoe UI}He asked me where the key was.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他问我钥匙在哪里。
+Dialogue: 0,0:00:46.99,0:00:49.45,Main,,0,0,0,,{\fnMicrosoft YaHei}转述问题，就不再是提问了。

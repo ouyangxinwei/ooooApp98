@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:02,606
+B2语法：passive tenses
+
+2
+00:00:02,756 --> 00:00:05,704
+办公室正在打扫，用被动怎么说？
+
+3
+00:00:06,104 --> 00:00:09,795
+经常：The office is cleaned every evening.
+办公室每晚都有人打扫。
+
+4
+00:00:09,995 --> 00:00:13,540
+正在：The office is being cleaned right now.
+办公室正在打扫。
+
+5
+00:00:13,990 --> 00:00:19,217
+已经：Your order has been sent. It should arrive tomorrow.
+您的订单已寄出，明天应该会到。
+
+6
+00:00:19,417 --> 00:00:23,169
+过去：The road was closed after the accident.
+事故后，道路被封闭了。
+
+7
+00:00:23,619 --> 00:00:26,197
+正在进行，不能用been。
+
+8
+00:00:26,347 --> 00:00:30,274
+要用being：The room is being cleaned now.
+房间正在打扫。
+
+9
+00:00:30,724 --> 00:00:34,476
+将来：The results will be published next week.
+结果将于下周公布。
+
+10
+00:00:34,676 --> 00:00:39,014
+情态动词：This form must be signed by a manager.
+这张表必须由经理签字。
+
+11
+00:00:39,464 --> 00:00:41,203
+My car ... at the moment.
+
+12
+00:00:41,353 --> 00:00:42,557
+该选哪一个？
+
+13
+00:00:44,857 --> 00:00:48,340
+答案是A，at the moment表示正在进行
+
+14
+00:00:48,490 --> 00:00:51,500
+My car is being repaired at the moment.
+我的车现在正在修。
+
+15
+00:00:51,950 --> 00:00:55,183
+先定时态，再在后面加过去分词。

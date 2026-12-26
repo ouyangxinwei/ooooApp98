@@ -1,0 +1,24 @@
+{
+  "title": "Must Be or Can't Be",
+  "meaning": "推断现在的情况",
+  "hero": ["must be / **can't be**", "一定是，还是不可能是？", "must be or can't be"],
+  "chips": "一定|不可能|也许",
+  "say": "他一定很累，但不可能饿，怎么说？",
+  "slides": [
+    ["有把握的推断",
+      ["p", "She's been driving all night. She **must be** tired.", "她开了一夜车，一定很累。", "一定：[]"],
+      ["p", "That **can't be** right. The total is too high.", "这不可能对，总数太高了。", "不可能：[]"]],
+    ["没把握：might / could",
+      ["p", "He **might be** in a meeting.", "他可能在开会。", "也许：[]"],
+      ["p", "It **could be** a software problem.", "可能是软件问题。", "也有可能：[]"]],
+    ["推断正在做的事：must be doing",
+      ["p", "The lights are on. They **must be working** late.", "灯亮着，他们一定在加班。", "正在做：[]"]],
+    ["易错点：must 后面不加 to",
+      ["w", "He must **to be** at home.", "[must]后面，直接用动词原形。"],
+      ["r", "He must **be** at home.", "他一定在家。", "不加[to]：[]"],
+      {"say": "否定推断常用[can't]，美式也说[must not]。"}]
+  ],
+  "quiz": ["He's just had lunch. He （） be hungry.", "他刚吃过午饭，不可能饿。", "can't", "must", "A", "刚吃过，所以不可能饿"],
+  "ending": ["看有多大把握",
+    {"show": "list", "items": ["一定：must be", "也许：might / could be", "不可能：can't be"], "say": "先看有多大把握，再选情态动词。"}]
+}

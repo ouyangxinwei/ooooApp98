@@ -1,0 +1,23 @@
+{
+  "title": "Like or As",
+  "meaning": "像，还是作为？",
+  "hero": ["like / **as**", "一个是像，一个是真的", "like or as"],
+  "chips": "真实身份|用作|像",
+  "say": "她的工作是护士，用[like]还是[as]？",
+  "slides": [
+    ["真实身份，还是只是像？",
+      ["p", "She works **as** a nurse.", "她的工作是护士。", "真实身份：[]"],
+      ["p", "She treats us **like** children.", "她把我们当孩子对待。", "像，其实不是：[]"]],
+    ["as 也表示“用作”",
+      ["p", "We used the kitchen table **as** a desk for six months.", "有半年，我们拿餐桌当书桌用。", "用作：[]"]],
+    ["后面接句子：看场合",
+      ["p", "**As** I said, the deadline has changed.", "正如我所说，截止日期改了。", "较正式：[]"],
+      ["p", "**Like** I said, the deadline has changed.", "就像我说的，截止日期改了。", "口语也常说：[]"]],
+    ["易错点：长得像，用 like",
+      ["w", "My sister looks **as** me.", "说长得像，不能用[as]。"],
+      ["r", "My sister looks **like** me.", "我妹妹长得像我。", "要用[like]：[]"]]
+  ],
+  "quiz": ["He's not a singer, but he sounds （） one.", "他不是歌手，但听起来像歌手。", "like", "as", "A", "只是像，其实不是"],
+  "ending": ["先问：是真的吗？",
+    {"show": "list", "items": ["真实身份、用作：as", "只是像：like", "接句子：as 正式，like 口语"], "say": "是真的用[as]，只是像用[like]。"}]
+}

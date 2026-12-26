@@ -1,0 +1,23 @@
+{
+  "title": "Passive with Two Objects",
+  "meaning": "为什么能说 I was given a book？",
+  "hero": ["I **was given** a book", "用人开头，说得到了什么", "passive with two objects"],
+  "chips": "give|offer|tell|pay",
+  "say": "[I was given a book]，是我被给了吗？",
+  "slides": [
+    ["用人开头，更常见",
+      ["p", "My manager **gave me** a new laptop.", "经理给了我一台新电脑。", "主动：[]"],
+      ["p", "I **was given** a new laptop.", "我拿到了一台新电脑。", "被动，用人开头：[]"]],
+    ["用东西开头，要加 to",
+      ["p", "The prize **was given to** a young scientist.", "奖项颁给了一位年轻科学家。", "加[to]：[]"]],
+    ["这些动词也一样",
+      ["p", "She **was offered** a job in Singapore last month.", "上个月，有人请她去新加坡工作。", "[offer]：[]"],
+      ["p", "We **were told** that the flight had been cancelled.", "我们被告知航班取消了。", "[tell]：[]"]],
+    ["易错点：explain 不能这样用",
+      ["w", "I **was explained** the rules.", "[explain]不能用人开头。"],
+      ["r", "The rules **were explained to me**.", "有人向我解释了规则。", "要用东西开头：[]"]]
+  ],
+  "quiz": ["We （） a free upgrade at the hotel.", "我们在酒店得到了免费升级。", "were given to", "were given", "B", "用人开头，后面不加[to]"],
+  "ending": ["看用什么开头",
+    {"show": "list", "items": ["人 + was given + 东西", "东西 + was given to + 人", "explain：只用第二种"], "say": "用人开头不加[to]，用东西开头要加[to]。"}]
+}

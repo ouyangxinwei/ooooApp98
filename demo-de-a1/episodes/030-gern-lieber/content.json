@@ -1,0 +1,24 @@
+{
+  "title": "Gern, lieber, am liebsten",
+  "meaning": "喜欢、更喜欢、最喜欢",
+  "hero": ["Ich koche **gern**.", "我喜欢做饭。", "Gern, lieber, am liebsten"],
+  "chips": "gern|lieber|am liebsten",
+  "say": "喜欢做什么，加一个小词就行。",
+  "slides": [
+    ["喜欢做：动词 + gern",
+      ["p", "Ich koche **gern**.", "我喜欢做饭。", "喜欢做，用[gern]：[]"],
+      ["p", "Ich trinke **nicht gern** Kaffee.", "我不喜欢喝咖啡 · der Kaffee", "不喜欢，加上[nicht]：[]"]],
+    ["更喜欢：lieber",
+      ["p", "Ich trinke **lieber** Tee.", "我更喜欢喝茶 · der Tee", "更喜欢，用[lieber]：[]"],
+      ["p", "Ich trinke **lieber** Tee **als** Kaffee.", "比起咖啡，我更喜欢喝茶。", "和什么比，用[als]：[]"]],
+    ["最喜欢：am liebsten",
+      ["p", "**Am liebsten** trinke ich Wasser.", "我最喜欢喝水 · das Wasser", "最喜欢，用[am liebsten]：[]"],
+      ["p", "Was machst du **am liebsten**?", "你最喜欢做什么？", "问最喜欢做什么：[]"]],
+    ["易错点：gern 的位置",
+      ["w", "Ich **gern lese**.", "动词不在第二位了。"],
+      ["r", "Ich **lese gern**.", "我喜欢看书。", "[gern]放在动词后面：[]"]]
+  ],
+  "quiz": ["Ich trinke （） Wasser als Tee.", "比起茶，我更喜欢喝水。", "lieber", "gern", "A", "后面有[als]，用[lieber]"],
+  "ending": ["三个级别",
+    {"show": "list", "items": ["gern 喜欢", "lieber 更喜欢", "am liebsten 最喜欢"], "say": "把动词换掉，就能说很多爱好。"}]
+}

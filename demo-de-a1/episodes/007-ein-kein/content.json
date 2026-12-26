@@ -1,0 +1,24 @@
+{
+  "title": "Ein und kein",
+  "meaning": "“一个”和“没有”，只差一个字母",
+  "hero": ["Das ist **ein** Hund.", "这是一只狗 · der Hund", "Ein und kein"],
+  "chips": "ein|eine|kein|keine",
+  "say": "[ein]是“一个”，前面加 K 就是否定。",
+  "slides": [
+    ["“一个”：ein、eine",
+      ["p", "Das ist **ein** Hund.", "这是一只狗。", "阳性，用[ein]：[]"],
+      ["p", "Das ist **eine** Katze.", "这是一只猫 · die Katze", "阴性，用[eine]：[]"]],
+    ["中性和复数",
+      ["p", "Das ist **ein** Auto.", "这是一辆车 · das Auto", "中性，和阳性一样：[]"],
+      ["p", "Das sind **Autos**.", "这些是汽车。", "复数，前面什么都不加：[]"]],
+    ["否定：kein、keine",
+      ["p", "Das ist **kein** Hund.", "这不是狗。", "阳性，用[kein]：[]"],
+      ["p", "Ich habe **keine** Kinder.", "我没有孩子 · das Kind", "复数的否定，用[keine]：[]"]],
+    ["易错点：阴性别忘了加 E",
+      ["w", "Das ist **ein** Lampe.", "[Lampe]是阴性，后面少了 E。"],
+      ["r", "Das ist **eine** Lampe.", "这是一盏灯 · die Lampe", "阴性，要用[eine]：[]"]]
+  ],
+  "quiz": ["Das ist （） Auto.", "这不是汽车。", "kein", "keine", "A", "[Auto]是中性，用[kein]"],
+  "ending": ["先看名词的词性",
+    {"show": "list", "items": ["der / das → ein · kein", "die → eine · keine", "复数 → 只有 keine"], "say": "阴性和复数，都要多一个 E。"}]
+}

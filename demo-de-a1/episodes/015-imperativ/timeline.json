@@ -1,0 +1,81 @@
+{
+  "key": "7d04859d5827",
+  "total": 54.225,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.476,
+      "text": "A1语法：Der Imperativ"
+    },
+    {
+      "start": 2.826,
+      "end": 5.18,
+      "text": "请人做事，先看对方是谁。"
+    },
+    {
+      "start": 5.78,
+      "end": 8.288,
+      "text": "对你，不说du：Komm bitte!"
+    },
+    {
+      "start": 9.488,
+      "end": 12.578,
+      "text": "词干以 T 结尾，要加 E：Warte bitte!"
+    },
+    {
+      "start": 14.028,
+      "end": 16.711,
+      "text": "对你们，不说ihr：Kommt bitte!"
+    },
+    {
+      "start": 17.911,
+      "end": 20.802,
+      "text": "对您，要带上Sie：Kommen Sie bitte!"
+    },
+    {
+      "start": 22.252,
+      "end": 26.201,
+      "text": "du sprichst，变成sprich：Sprich bitte langsam!"
+    },
+    {
+      "start": 27.401,
+      "end": 30.904,
+      "text": "du fährst，这里不变音：Fahr bitte langsam!"
+    },
+    {
+      "start": 32.354,
+      "end": 35.356,
+      "text": "有Sie的时候，不能去掉词尾。"
+    },
+    {
+      "start": 35.706,
+      "end": 38.882,
+      "text": "对您，用machen：Machen Sie bitte Kaffee!"
+    },
+    {
+      "start": 40.332,
+      "end": 40.981,
+      "text": "... Sie bitte!"
+    },
+    {
+      "start": 41.331,
+      "end": 42.341,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.841,
+      "end": 48.315,
+      "text": "答案是A，后面有Sie，用warten"
+    },
+    {
+      "start": 48.665,
+      "end": 49.69,
+      "text": "Warten Sie bitte!"
+    },
+    {
+      "start": 51.14,
+      "end": 53.625,
+      "text": "加上bitte，听起来更客气。"
+    }
+  ]
+}

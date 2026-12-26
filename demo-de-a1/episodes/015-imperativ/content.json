@@ -1,0 +1,24 @@
+{
+  "title": "Der Imperativ",
+  "meaning": "请人做事，三种说法",
+  "hero": ["**Kommen Sie** bitte!", "您请过来！", "Der Imperativ"],
+  "chips": "du|ihr|Sie",
+  "say": "请人做事，先看对方是谁。",
+  "slides": [
+    ["对你：去掉词尾",
+      ["p", "**Komm** bitte!", "请过来！", "对你，不说[du]：[]"],
+      ["p", "**Warte** bitte!", "请等一下！", "词干以 T 结尾，要加 E：[]"]],
+    ["对你们，对您",
+      ["p", "**Kommt** bitte!", "你们请过来！", "对你们，不说[ihr]：[]"],
+      ["p", "**Kommen Sie** bitte!", "您请过来！", "对您，要带上[Sie]：[]"]],
+    ["变元音的动词",
+      ["p", "**Sprich** bitte langsam!", "请说慢一点！", "[du sprichst]，变成[sprich]：[]"],
+      ["p", "**Fahr** bitte langsam!", "请开慢一点！", "[du fährst]，这里不变音：[]"]],
+    ["易错点：对您，词尾要保留",
+      ["w", "**Mach** Sie bitte Kaffee!", "有[Sie]的时候，不能去掉词尾。"],
+      ["r", "**Machen** Sie bitte Kaffee!", "您请煮咖啡！· der Kaffee", "对您，用[machen]：[]"]]
+  ],
+  "quiz": ["（） Sie bitte!", "您请等一下！", "Warten", "Warte", "A", "后面有[Sie]，用[warten]"],
+  "ending": ["先看对方是谁",
+    {"show": "list", "items": ["du → Komm!", "ihr → Kommt!", "Sie → Kommen Sie!"], "say": "加上[bitte]，听起来更客气。"}]
+}

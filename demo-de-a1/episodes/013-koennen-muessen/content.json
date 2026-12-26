@@ -1,0 +1,24 @@
+{
+  "title": "Können und müssen",
+  "meaning": "“会”和“必须”，怎么说？",
+  "hero": ["Ich **kann** schwimmen.", "我会游泳。", "Können und müssen"],
+  "chips": "können 会、能|müssen 必须",
+  "say": "用了这两个词，另一个动词放句尾。",
+  "slides": [
+    ["können：会、能",
+      ["p", "Ich **kann** schwimmen.", "我会游泳。", "会做什么：[]"],
+      ["p", "**Kannst** du heute kommen?", "你今天能来吗？", "能不能做：[]"]],
+    ["müssen：必须",
+      ["p", "Ich **muss** heute **arbeiten**.", "我今天得上班。", "必须做，原形放句尾：[]"],
+      ["p", "Wir **müssen** jetzt **gehen**.", "我们现在得走了。", "我们，用[müssen]：[]"]],
+    ["他和我，形式一样",
+      ["p", "Er **kann** gut kochen.", "他很会做饭。", "他，也用[kann]：[]"],
+      ["p", "Anna **muss** viel lernen.", "安娜得学很多东西。", "她，也用[muss]：[]"]],
+    ["易错点：他，不加 T",
+      ["w", "Er **kannt** schwimmen.", "他作主语，这里也不能加 T。"],
+      ["r", "Er **kann** schwimmen.", "他会游泳。", "和[ich kann]一样：[]"]]
+  ],
+  "quiz": ["Ich muss heute （）.", "我今天得学习。", "lerne", "lernen", "B", "前面有[muss]，句尾用原形[lernen]"],
+  "ending": ["两个动词，各有位置",
+    {"show": "list", "items": ["ich / er kann · du kannst", "ich / er muss · du musst", "另一个动词：原形放句尾"], "say": "第一个动词要变，第二个用原形。"}]
+}

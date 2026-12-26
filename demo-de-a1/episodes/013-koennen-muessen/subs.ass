@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.70,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Können und müssen
+Dialogue: 0,0:00:02.85,0:00:05.67,Main,,0,0,0,,{\fnMicrosoft YaHei}用了这两个词，另一个动词放句尾。
+Dialogue: 0,0:00:06.07,0:00:08.99,Main,,0,0,0,,{\fnMicrosoft YaHei}会做什么：{\fnSegoe UI}Ich kann schwimmen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我会游泳。
+Dialogue: 0,0:00:09.19,0:00:12.50,Main,,0,0,0,,{\fnMicrosoft YaHei}能不能做：{\fnSegoe UI}Kannst du heute kommen?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你今天能来吗？
+Dialogue: 0,0:00:12.95,0:00:17.68,Main,,0,0,0,,{\fnMicrosoft YaHei}必须做，原形放句尾：{\fnSegoe UI}Ich muss heute arbeiten.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我今天得上班。
+Dialogue: 0,0:00:17.88,0:00:22.18,Main,,0,0,0,,{\fnMicrosoft YaHei}我们，用{\fnSegoe UI}müssen：{\fnSegoe UI}Wir müssen jetzt gehen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们现在得走了。
+Dialogue: 0,0:00:22.63,0:00:26.55,Main,,0,0,0,,{\fnMicrosoft YaHei}他，也用{\fnSegoe UI}kann：{\fnSegoe UI}Er kann gut kochen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他很会做饭。
+Dialogue: 0,0:00:26.75,0:00:31.11,Main,,0,0,0,,{\fnMicrosoft YaHei}她，也用{\fnSegoe UI}muss：{\fnSegoe UI}Anna muss viel lernen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜得学很多东西。
+Dialogue: 0,0:00:31.56,0:00:34.11,Main,,0,0,0,,{\fnMicrosoft YaHei}他作主语，这里也不能加 T。
+Dialogue: 0,0:00:34.26,0:00:38.04,Main,,0,0,0,,{\fnMicrosoft YaHei}和{\fnSegoe UI}ich kann{\fnMicrosoft YaHei}一样：{\fnSegoe UI}Er kann schwimmen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他会游泳。
+Dialogue: 0,0:00:38.49,0:00:39.67,Main,,0,0,0,,{\fnSegoe UI}Ich muss heute ....
+Dialogue: 0,0:00:39.82,0:00:41.03,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.33,0:00:47.92,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，前面有{\fnSegoe UI}muss{\fnMicrosoft YaHei}，句尾用原形{\fnSegoe UI}lernen
+Dialogue: 0,0:00:48.07,0:00:50.50,Main,,0,0,0,,{\fnSegoe UI}Ich muss heute lernen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我今天得学习。
+Dialogue: 0,0:00:50.96,0:00:53.74,Main,,0,0,0,,{\fnMicrosoft YaHei}第一个动词要变，第二个用原形。

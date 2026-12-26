@@ -1,0 +1,76 @@
+{
+  "key": "e4bae13d97e7",
+  "total": 56.713,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.435,
+      "text": "A1语法：Und, aber, oder, denn"
+    },
+    {
+      "start": 3.785,
+      "end": 6.488,
+      "text": "这四个词连接句子，不影响语序。"
+    },
+    {
+      "start": 7.088,
+      "end": 10.415,
+      "text": "和，用und：Anna kocht und ich lese."
+    },
+    {
+      "start": 11.615,
+      "end": 14.722,
+      "text": "二选一，用oder：Kaffee oder Tee?"
+    },
+    {
+      "start": 16.172,
+      "end": 20.17,
+      "text": "但是，用aber：Ich bin müde, aber ich arbeite."
+    },
+    {
+      "start": 21.37,
+      "end": 25.087,
+      "text": "因为，用denn：Ich esse, denn ich habe Hunger."
+    },
+    {
+      "start": 26.537,
+      "end": 30.265,
+      "text": "问句，语序也不变：Kommst du oder bleibst du hier?"
+    },
+    {
+      "start": 31.715,
+      "end": 34.341,
+      "text": "denn不占位置，语序不该变。"
+    },
+    {
+      "start": 34.691,
+      "end": 39.176,
+      "text": "denn后面，先放主语：Ich trinke, denn ich habe Durst."
+    },
+    {
+      "start": 40.626,
+      "end": 42.077,
+      "text": "Ich bin krank, aber ...."
+    },
+    {
+      "start": 42.427,
+      "end": 43.43,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.93,
+      "end": 49.604,
+      "text": "答案是B，aber不占位置，先放主语"
+    },
+    {
+      "start": 49.954,
+      "end": 52.245,
+      "text": "Ich bin krank, aber ich arbeite."
+    },
+    {
+      "start": 53.695,
+      "end": 56.113,
+      "text": "加上连接词，后面照常说。"
+    }
+  ]
+}

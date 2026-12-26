@@ -1,0 +1,24 @@
+{
+  "title": "Das Perfekt mit sein",
+  "meaning": "“我去了”，不用 haben",
+  "hero": ["Er **ist** nach Hause **gegangen**.", "他回家了 · das Haus", "Das Perfekt mit sein"],
+  "chips": "去别处|状态变化|bleiben",
+  "say": "去了别处，前面要用[sein]。",
+  "slides": [
+    ["去了别处",
+      ["p", "Ich **bin** nach Köln **gefahren**.", "我去了科隆。", "坐车去，用[bin]：[]"],
+      ["p", "Er **ist** nach Hause **gegangen**.", "他回家了。", "走了，用[ist]：[]"]],
+    ["状态变了",
+      ["p", "Ich **bin** um sechs **aufgestanden**.", "我六点起的床。", "起床，也用[sein]：[]"],
+      ["p", "Das Kind **ist eingeschlafen**.", "孩子睡着了。", "睡着，也用[sein]：[]"]],
+    ["两个特别的词",
+      ["p", "Wir **sind** zu Hause **geblieben**.", "我们待在家里了。", "[bleiben]，也用[sein]：[]"],
+      ["p", "Ich **bin** in Wien **gewesen**.", "我去过维也纳。", "[sein]自己，也用[sein]：[]"]],
+    ["易错点：去别处别用 haben",
+      ["w", "Ich **habe** nach Berlin gefahren.", "去了别处，不能用[haben]。"],
+      ["r", "Ich **bin** nach Berlin gefahren.", "我去了柏林。", "主语是我，用[bin]：[]"]]
+  ],
+  "quiz": ["Anna （） gestern gekommen.", "安娜昨天来了。", "ist", "hat", "A", "来，也是换了地方，用[ist]"],
+  "ending": ["这些情况用 sein",
+    {"show": "list", "items": ["去别处：gefahren、gegangen", "状态变了：aufgestanden", "bleiben、sein 也一样"], "say": "其他动词，大多用[haben]。"}]
+}

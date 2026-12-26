@@ -1,0 +1,81 @@
+{
+  "key": "c670aebe385b",
+  "total": 56.898,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.911,
+      "text": "A1语法：Verben mit Vokalwechsel"
+    },
+    {
+      "start": 3.261,
+      "end": 6.435,
+      "text": "有些动词，除了词尾，元音也要变。"
+    },
+    {
+      "start": 7.035,
+      "end": 9.726,
+      "text": "我，元音不变：Ich spreche Deutsch."
+    },
+    {
+      "start": 10.926,
+      "end": 13.529,
+      "text": "他，元音变了：Er spricht Deutsch."
+    },
+    {
+      "start": 14.979,
+      "end": 18.603,
+      "text": "读，lesen变成liest：Du liest viel."
+    },
+    {
+      "start": 19.803,
+      "end": 23.343,
+      "text": "吃，essen变成isst：Anna isst Brot."
+    },
+    {
+      "start": 24.793,
+      "end": 28.508,
+      "text": "fahren变成fährst：Du fährst nach Berlin."
+    },
+    {
+      "start": 29.708,
+      "end": 33.155,
+      "text": "schlafen变成schläft：Er schläft lange."
+    },
+    {
+      "start": 34.605,
+      "end": 36.862,
+      "text": "只加了词尾，元音没有变。"
+    },
+    {
+      "start": 37.212,
+      "end": 40.448,
+      "text": "他，要用fährt：Er fährt nach Köln."
+    },
+    {
+      "start": 41.898,
+      "end": 42.853,
+      "text": "Du ... gut."
+    },
+    {
+      "start": 43.203,
+      "end": 44.202,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.702,
+      "end": 50.143,
+      "text": "答案是B，主语是du，元音也要变"
+    },
+    {
+      "start": 50.493,
+      "end": 51.666,
+      "text": "Du schläfst gut."
+    },
+    {
+      "start": 53.116,
+      "end": 56.298,
+      "text": "遇到你、他、她，就要想到变元音。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.39,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Mein und dein
+Dialogue: 0,0:00:02.54,0:00:06.24,Main,,0,0,0,,{\fnMicrosoft YaHei}词尾和{\fnSegoe UI}ein{\fnMicrosoft YaHei}一样，要看后面的名词。
+Dialogue: 0,0:00:06.64,0:00:10.68,Main,,0,0,0,,{\fnMicrosoft YaHei}阳性，用{\fnSegoe UI}mein：{\fnSegoe UI}Das ist mein Vater.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是我爸爸 · der Vater
+Dialogue: 0,0:00:10.88,0:00:14.92,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性，用{\fnSegoe UI}meine：{\fnSegoe UI}Das ist meine Mutter.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是我妈妈。
+Dialogue: 0,0:00:15.37,0:00:19.45,Main,,0,0,0,,{\fnMicrosoft YaHei}中性，用{\fnSegoe UI}dein：{\fnSegoe UI}Ist das dein Auto?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是你的车吗？· das Auto
+Dialogue: 0,0:00:19.65,0:00:23.86,Main,,0,0,0,,{\fnMicrosoft YaHei}复数，用{\fnSegoe UI}deine：{\fnSegoe UI}Sind das deine Kinder?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这些是你的孩子吗？· das Kind
+Dialogue: 0,0:00:24.31,0:00:28.31,Main,,0,0,0,,{\fnMicrosoft YaHei}他的，用{\fnSegoe UI}sein：{\fnSegoe UI}Das ist sein Hund.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是他的狗 · der Hund
+Dialogue: 0,0:00:28.51,0:00:32.30,Main,,0,0,0,,{\fnMicrosoft YaHei}她的，用{\fnSegoe UI}ihr：{\fnSegoe UI}Das ist ihr Hund.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是她的狗。
+Dialogue: 0,0:00:32.75,0:00:35.51,Main,,0,0,0,,{\fnSegoe UI}Katze{\fnMicrosoft YaHei}是阴性，后面少了 E。
+Dialogue: 0,0:00:35.66,0:00:39.91,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性，要用{\fnSegoe UI}meine：{\fnSegoe UI}Das ist meine Katze.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是我的猫 · die Katze
+Dialogue: 0,0:00:40.36,0:00:42.62,Main,,0,0,0,,{\fnSegoe UI}Ist das ... Lampe?
+Dialogue: 0,0:00:42.77,0:00:43.98,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.28,0:00:50.11,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}Lampe{\fnMicrosoft YaHei}是阴性，用{\fnSegoe UI}deine
+Dialogue: 0,0:00:50.26,0:00:52.52,Main,,0,0,0,,{\fnSegoe UI}Ist das deine Lampe?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是你的灯吗？· die Lampe
+Dialogue: 0,0:00:52.97,0:00:55.55,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性和复数，后面要加 E。

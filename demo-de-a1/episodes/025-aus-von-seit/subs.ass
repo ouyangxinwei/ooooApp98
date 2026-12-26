@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.20,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Aus, von, seit
+Dialogue: 0,0:00:03.35,0:00:05.95,Main,,0,0,0,,{\fnMicrosoft YaHei}这三个词后面，都用第三格。
+Dialogue: 0,0:00:06.35,0:00:10.71,Main,,0,0,0,,{\fnMicrosoft YaHei}来自哪里，用{\fnSegoe UI}aus：{\fnSegoe UI}Ich komme aus China.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我来自中国。
+Dialogue: 0,0:00:10.91,0:00:15.83,Main,,0,0,0,,{\fnMicrosoft YaHei}国名带冠词，用第三格：{\fnSegoe UI}Er kommt aus der Schweiz.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他来自瑞士 · die Schweiz
+Dialogue: 0,0:00:16.28,0:00:20.80,Main,,0,0,0,,{\fnSegoe UI}von dem{\fnMicrosoft YaHei}缩成{\fnSegoe UI}vom：{\fnSegoe UI}Ich komme vom Arzt.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我从医生那里来 · der Arzt
+Dialogue: 0,0:00:21.00,0:00:25.65,Main,,0,0,0,,{\fnMicrosoft YaHei}谁写来的，用{\fnSegoe UI}von：{\fnSegoe UI}Der Brief ist von Anna.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这封信是安娜写来的。
+Dialogue: 0,0:00:26.10,0:00:31.10,Main,,0,0,0,,{\fnMicrosoft YaHei}到现在还是，用{\fnSegoe UI}seit：{\fnSegoe UI}Ich wohne seit Mai hier.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我从五月起住在这里 · der Mai
+Dialogue: 0,0:00:31.30,0:00:35.71,Main,,0,0,0,,{\fnMicrosoft YaHei}动词要用现在时：{\fnSegoe UI}Er ist seit einem Jahr hier.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他来这里一年了 · das Jahr
+Dialogue: 0,0:00:36.16,0:00:38.70,Main,,0,0,0,,{\fnSegoe UI}aus{\fnMicrosoft YaHei}后面，不能用{\fnSegoe UI}die。
+Dialogue: 0,0:00:38.85,0:00:43.73,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性第三格，用{\fnSegoe UI}der：{\fnSegoe UI}Er kommt aus der Türkei.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他来自土耳其 · die Türkei
+Dialogue: 0,0:00:44.18,0:00:46.30,Main,,0,0,0,,{\fnSegoe UI}Ich wohne ... einem Jahr hier.
+Dialogue: 0,0:00:46.45,0:00:47.65,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:49.95,0:00:53.48,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，从过去到现在，用{\fnSegoe UI}seit
+Dialogue: 0,0:00:53.62,0:00:56.36,Main,,0,0,0,,{\fnSegoe UI}Ich wohne seit einem Jahr hier.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在这里住了一年了 · das Jahr
+Dialogue: 0,0:00:56.81,0:01:00.61,Main,,0,0,0,,{\fnMicrosoft YaHei}用{\fnSegoe UI}seit{\fnMicrosoft YaHei}的时候，动词还是现在时。

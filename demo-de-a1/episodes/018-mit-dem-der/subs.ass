@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.90,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Mit dem, mit der
+Dialogue: 0,0:00:03.06,0:00:06.01,Main,,0,0,0,,{\fnSegoe UI}mit{\fnMicrosoft YaHei}后面，名词要用第三格。
+Dialogue: 0,0:00:06.41,0:00:11.39,Main,,0,0,0,,{\fnMicrosoft YaHei}阳性，{\fnSegoe UI}der{\fnMicrosoft YaHei}变成{\fnSegoe UI}dem：{\fnSegoe UI}Ich fahre mit dem Bus.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我坐公交车去。
+Dialogue: 0,0:00:11.59,0:00:16.58,Main,,0,0,0,,{\fnMicrosoft YaHei}中性，{\fnSegoe UI}das{\fnMicrosoft YaHei}变成{\fnSegoe UI}dem：{\fnSegoe UI}Ich fahre mit dem Auto.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我开车去 · das Auto
+Dialogue: 0,0:00:17.02,0:00:21.99,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性，{\fnSegoe UI}die{\fnMicrosoft YaHei}变成{\fnSegoe UI}der：{\fnSegoe UI}Ich fahre mit der U-Bahn.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我坐地铁去 · die U-Bahn
+Dialogue: 0,0:00:22.19,0:00:26.95,Main,,0,0,0,,{\fnMicrosoft YaHei}和某人，也用{\fnSegoe UI}mit：{\fnSegoe UI}Er spricht mit der Lehrerin.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他在和老师说话 · die Lehrerin
+Dialogue: 0,0:00:27.40,0:00:31.86,Main,,0,0,0,,{\fnSegoe UI}ein{\fnMicrosoft YaHei}变成{\fnSegoe UI}einem：{\fnSegoe UI}Ich spreche mit einem Kind.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在和一个孩子说话 · das Kind
+Dialogue: 0,0:00:32.06,0:00:36.61,Main,,0,0,0,,{\fnSegoe UI}eine{\fnMicrosoft YaHei}变成{\fnSegoe UI}einer：{\fnSegoe UI}Ich spreche mit einer Frau.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在和一位女士说话 · die Frau
+Dialogue: 0,0:00:37.06,0:00:40.07,Main,,0,0,0,,{\fnSegoe UI}den{\fnMicrosoft YaHei}是阳性第四格，这里不对。
+Dialogue: 0,0:00:40.22,0:00:44.75,Main,,0,0,0,,{\fnMicrosoft YaHei}第三格，要用{\fnSegoe UI}dem：{\fnSegoe UI}Ich fahre mit dem Zug.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我坐火车去 · der Zug
+Dialogue: 0,0:00:45.20,0:00:47.77,Main,,0,0,0,,{\fnSegoe UI}Ich fahre mit ... Taxi.
+Dialogue: 0,0:00:47.92,0:00:49.12,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:51.42,0:00:55.21,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}Taxi{\fnMicrosoft YaHei}是中性，用{\fnSegoe UI}dem
+Dialogue: 0,0:00:55.36,0:00:57.88,Main,,0,0,0,,{\fnSegoe UI}Ich fahre mit dem Taxi.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我坐出租车去 · das Taxi
+Dialogue: 0,0:00:58.33,0:01:00.32,Main,,0,0,0,,{\fnMicrosoft YaHei}坐什么车，就这样说。

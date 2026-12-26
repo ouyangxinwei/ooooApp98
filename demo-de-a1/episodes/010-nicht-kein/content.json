@@ -1,0 +1,23 @@
+{
+  "title": "Nicht oder kein",
+  "meaning": "都是否定，该用哪一个？",
+  "hero": ["Ich habe **kein** Auto.", "我没有车 · das Auto", "Nicht oder kein"],
+  "chips": "kein + 名词|nicht",
+  "say": "两个词都表示否定，要看否定的是什么。",
+  "slides": [
+    ["否定名词：用 kein",
+      ["p", "Ich habe **kein** Auto.", "我没有车。", "名词前没有[das]，用[kein]：[]"],
+      ["p", "Ich trinke **keinen** Kaffee.", "我不喝咖啡 · der Kaffee", "阳性第四格，用[keinen]：[]"]],
+    ["否定动作：nicht 放句尾",
+      ["p", "Ich arbeite heute **nicht**.", "我今天不上班。", "否定动作，用[nicht]：[]"],
+      ["p", "Ich kaufe das Buch **nicht**.", "我不买这本书。", "名词前有[das]，也用[nicht]：[]"]],
+    ["否定形容词：nicht 放前面",
+      ["p", "Das ist **nicht** gut.", "这不好。", "放在形容词前面：[]"]],
+    ["易错点：名词前别用 nicht",
+      ["w", "Ich habe **nicht** Hund.", "[Hund]是名词，前面不能这样用。"],
+      ["r", "Ich habe **keinen** Hund.", "我没有狗 · der Hund", "否定名词，用[keinen]：[]"]]
+  ],
+  "quiz": ["Anna ist （） müde.", "安娜不累。", "nicht", "kein", "A", "[müde]是形容词，用[nicht]"],
+  "ending": ["看否定的是什么",
+    {"show": "list", "items": ["名词 → kein", "动词、形容词 → nicht", "der / die / das + 名词 → nicht"], "say": "先看后面的词，再选否定词。"}]
+}

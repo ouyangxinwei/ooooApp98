@@ -1,0 +1,24 @@
+{
+  "title": "Mein und dein",
+  "meaning": "“我的、你的”，也要看名词",
+  "hero": ["Das ist **meine** Mutter.", "这是我妈妈 · die Mutter", "Mein und dein"],
+  "chips": "mein|dein|sein|ihr",
+  "say": "词尾和[ein]一样，要看后面的名词。",
+  "slides": [
+    ["我的：mein、meine",
+      ["p", "Das ist **mein** Vater.", "这是我爸爸 · der Vater", "阳性，用[mein]：[]"],
+      ["p", "Das ist **meine** Mutter.", "这是我妈妈。", "阴性，用[meine]：[]"]],
+    ["你的：dein、deine",
+      ["p", "Ist das **dein** Auto?", "这是你的车吗？· das Auto", "中性，用[dein]：[]"],
+      ["p", "Sind das **deine** Kinder?", "这些是你的孩子吗？· das Kind", "复数，用[deine]：[]"]],
+    ["他的 sein，她的 ihr",
+      ["p", "Das ist **sein** Hund.", "这是他的狗 · der Hund", "他的，用[sein]：[]"],
+      ["p", "Das ist **ihr** Hund.", "这是她的狗。", "她的，用[ihr]：[]"]],
+    ["易错点：阴性别忘了加 E",
+      ["w", "Das ist **mein** Katze.", "[Katze]是阴性，后面少了 E。"],
+      ["r", "Das ist **meine** Katze.", "这是我的猫 · die Katze", "阴性，要用[meine]：[]"]]
+  ],
+  "quiz": ["Ist das （） Lampe?", "这是你的灯吗？· die Lampe", "dein", "deine", "B", "[Lampe]是阴性，用[deine]"],
+  "ending": ["先选谁的，再看词尾",
+    {"show": "list", "items": ["我的 mein · 你的 dein", "他的 sein · 她的 ihr", "阴性、复数：加 -e"], "say": "阴性和复数，后面要加 E。"}]
+}

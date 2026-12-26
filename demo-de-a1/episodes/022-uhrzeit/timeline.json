@@ -1,0 +1,81 @@
+{
+  "key": "dfb858122b7f",
+  "total": 54.873,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.574,
+      "text": "A1语法：Wie spät ist es?"
+    },
+    {
+      "start": 2.924,
+      "end": 5.587,
+      "text": "德语说几点半，要看下一个钟点。"
+    },
+    {
+      "start": 6.187,
+      "end": 8.323,
+      "text": "问时间：Wie spät ist es?"
+    },
+    {
+      "start": 9.523,
+      "end": 11.73,
+      "text": "三点整：Es ist drei Uhr."
+    },
+    {
+      "start": 13.18,
+      "end": 16.189,
+      "text": "三点半，要说四：Es ist halb vier."
+    },
+    {
+      "start": 17.389,
+      "end": 20.395,
+      "text": "七点半，要说八：Es ist halb acht."
+    },
+    {
+      "start": 21.845,
+      "end": 24.624,
+      "text": "两点过十分：Es ist zehn nach zwei."
+    },
+    {
+      "start": 25.824,
+      "end": 28.666,
+      "text": "差五分九点：Es ist fünf vor neun."
+    },
+    {
+      "start": 30.116,
+      "end": 32.73,
+      "text": "后面有Uhr，不能用eins。"
+    },
+    {
+      "start": 33.08,
+      "end": 35.328,
+      "text": "要去掉 S：Es ist ein Uhr."
+    },
+    {
+      "start": 36.778,
+      "end": 39.261,
+      "text": "17:30 Uhr: Es ist ...."
+    },
+    {
+      "start": 39.611,
+      "end": 40.611,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.111,
+      "end": 46.805,
+      "text": "答案是A，五点半，要说下一个钟点，六"
+    },
+    {
+      "start": 47.155,
+      "end": 50.213,
+      "text": "17:30 Uhr: Es ist halb sechs."
+    },
+    {
+      "start": 51.663,
+      "end": 54.273,
+      "text": "听到halb，记得减半个小时。"
+    }
+  ]
+}

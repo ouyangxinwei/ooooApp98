@@ -1,0 +1,24 @@
+{
+  "title": "Mit dem, mit der",
+  "meaning": "坐车去，冠词为什么变了？",
+  "hero": ["Ich fahre **mit dem** Bus.", "我坐公交车去 · der Bus", "Mit dem, mit der"],
+  "chips": "der → dem|das → dem|die → der",
+  "say": "[mit]后面，名词要用第三格。",
+  "slides": [
+    ["der、das 变成 dem",
+      ["p", "Ich fahre **mit dem** Bus.", "我坐公交车去。", "阳性，[der]变成[dem]：[]"],
+      ["p", "Ich fahre **mit dem** Auto.", "我开车去 · das Auto", "中性，[das]变成[dem]：[]"]],
+    ["die 变成 der",
+      ["p", "Ich fahre **mit der** U-Bahn.", "我坐地铁去 · die U-Bahn", "阴性，[die]变成[der]：[]"],
+      ["p", "Er spricht **mit der** Lehrerin.", "他在和老师说话 · die Lehrerin", "和某人，也用[mit]：[]"]],
+    ["“一个”也要变",
+      ["p", "Ich spreche **mit einem** Kind.", "我在和一个孩子说话 · das Kind", "[ein]变成[einem]：[]"],
+      ["p", "Ich spreche **mit einer** Frau.", "我在和一位女士说话 · die Frau", "[eine]变成[einer]：[]"]],
+    ["易错点：不是 den",
+      ["w", "Ich fahre mit **den** Zug.", "[den]是阳性第四格，这里不对。"],
+      ["r", "Ich fahre mit **dem** Zug.", "我坐火车去 · der Zug", "第三格，要用[dem]：[]"]]
+  ],
+  "quiz": ["Ich fahre mit （） Taxi.", "我坐出租车去 · das Taxi", "dem", "der", "A", "[Taxi]是中性，用[dem]"],
+  "ending": ["mit 后面用第三格",
+    {"show": "list", "items": ["der、das → dem", "die → der", "ein → einem · eine → einer"], "say": "坐什么车，就这样说。"}]
+}

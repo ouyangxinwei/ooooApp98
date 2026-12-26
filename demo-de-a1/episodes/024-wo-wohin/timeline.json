@@ -1,0 +1,81 @@
+{
+  "key": "835ed0e3b60c",
+  "total": 61.221,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.348,
+      "text": "A1语法：Wo oder wohin?"
+    },
+    {
+      "start": 2.698,
+      "end": 5.378,
+      "text": "在那里，还是去那里，格不一样。"
+    },
+    {
+      "start": 5.978,
+      "end": 9.833,
+      "text": "在哪里，in dem缩成im：Ich bin im Park."
+    },
+    {
+      "start": 11.033,
+      "end": 14.705,
+      "text": "在桌上，用dem：Das Buch liegt auf dem Tisch."
+    },
+    {
+      "start": 16.155,
+      "end": 19.302,
+      "text": "去哪里，用den：Ich gehe in den Park."
+    },
+    {
+      "start": 20.502,
+      "end": 24.43,
+      "text": "放到哪里，用den：Ich lege das Buch auf den Tisch."
+    },
+    {
+      "start": 25.88,
+      "end": 29.884,
+      "text": "去，in das缩成ins：Wir gehen ins Kino."
+    },
+    {
+      "start": 31.084,
+      "end": 34.632,
+      "text": "在，阴性用der：Anna ist in der Schule."
+    },
+    {
+      "start": 36.082,
+      "end": 38.329,
+      "text": "住在那里，不能用第四格。"
+    },
+    {
+      "start": 38.679,
+      "end": 41.907,
+      "text": "在哪里，用第三格：Ich wohne in der Stadt."
+    },
+    {
+      "start": 43.357,
+      "end": 45.936,
+      "text": "Das Kind spielt ... Garten."
+    },
+    {
+      "start": 46.286,
+      "end": 47.29,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.79,
+      "end": 53.067,
+      "text": "答案是A，说的是在哪里玩，用im"
+    },
+    {
+      "start": 53.417,
+      "end": 55.094,
+      "text": "Das Kind spielt im Garten."
+    },
+    {
+      "start": 56.544,
+      "end": 60.621,
+      "text": "问在哪里，用第三格；问去哪里，用第四格。"
+    }
+  ]
+}

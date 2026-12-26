@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.11,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Verben mit Vokalwechsel
+Dialogue: 0,0:00:03.26,0:00:06.64,Main,,0,0,0,,{\fnMicrosoft YaHei}有些动词，除了词尾，元音也要变。
+Dialogue: 0,0:00:07.04,0:00:10.73,Main,,0,0,0,,{\fnMicrosoft YaHei}我，元音不变：{\fnSegoe UI}Ich spreche Deutsch.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我说德语。
+Dialogue: 0,0:00:10.93,0:00:14.53,Main,,0,0,0,,{\fnMicrosoft YaHei}他，元音变了：{\fnSegoe UI}Er spricht Deutsch.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他说德语。
+Dialogue: 0,0:00:14.98,0:00:19.60,Main,,0,0,0,,{\fnMicrosoft YaHei}读，{\fnSegoe UI}lesen{\fnMicrosoft YaHei}变成{\fnSegoe UI}liest：{\fnSegoe UI}Du liest viel.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你读很多书。
+Dialogue: 0,0:00:19.80,0:00:24.34,Main,,0,0,0,,{\fnMicrosoft YaHei}吃，{\fnSegoe UI}essen{\fnMicrosoft YaHei}变成{\fnSegoe UI}isst：{\fnSegoe UI}Anna isst Brot.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜吃面包 · das Brot
+Dialogue: 0,0:00:24.79,0:00:29.51,Main,,0,0,0,,{\fnSegoe UI}fahren{\fnMicrosoft YaHei}变成{\fnSegoe UI}fährst：{\fnSegoe UI}Du fährst nach Berlin.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你坐车去柏林。
+Dialogue: 0,0:00:29.71,0:00:34.16,Main,,0,0,0,,{\fnSegoe UI}schlafen{\fnMicrosoft YaHei}变成{\fnSegoe UI}schläft：{\fnSegoe UI}Er schläft lange.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他睡很久。
+Dialogue: 0,0:00:34.60,0:00:37.06,Main,,0,0,0,,{\fnMicrosoft YaHei}只加了词尾，元音没有变。
+Dialogue: 0,0:00:37.21,0:00:41.45,Main,,0,0,0,,{\fnMicrosoft YaHei}他，要用{\fnSegoe UI}fährt：{\fnSegoe UI}Er fährt nach Köln.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他坐车去科隆。
+Dialogue: 0,0:00:41.90,0:00:43.05,Main,,0,0,0,,{\fnSegoe UI}Du ... gut.
+Dialogue: 0,0:00:43.20,0:00:44.40,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.70,0:00:50.34,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，主语是{\fnSegoe UI}du{\fnMicrosoft YaHei}，元音也要变
+Dialogue: 0,0:00:50.49,0:00:52.67,Main,,0,0,0,,{\fnSegoe UI}Du schläfst gut.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你睡得好。
+Dialogue: 0,0:00:53.12,0:00:56.50,Main,,0,0,0,,{\fnMicrosoft YaHei}遇到你、他、她，就要想到变元音。

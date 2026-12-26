@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:02,905
+A1语法：Mit dem, mit der
+
+2
+00:00:03,055 --> 00:00:06,009
+mit后面，名词要用第三格。
+
+3
+00:00:06,409 --> 00:00:11,388
+阳性，der变成dem：Ich fahre mit dem Bus.
+我坐公交车去。
+
+4
+00:00:11,588 --> 00:00:16,575
+中性，das变成dem：Ich fahre mit dem Auto.
+我开车去 · das Auto
+
+5
+00:00:17,025 --> 00:00:21,991
+阴性，die变成der：Ich fahre mit der U-Bahn.
+我坐地铁去 · die U-Bahn
+
+6
+00:00:22,191 --> 00:00:26,947
+和某人，也用mit：Er spricht mit der Lehrerin.
+他在和老师说话 · die Lehrerin
+
+7
+00:00:27,397 --> 00:00:31,861
+ein变成einem：Ich spreche mit einem Kind.
+我在和一个孩子说话 · das Kind
+
+8
+00:00:32,061 --> 00:00:36,613
+eine变成einer：Ich spreche mit einer Frau.
+我在和一位女士说话 · die Frau
+
+9
+00:00:37,063 --> 00:00:40,067
+den是阳性第四格，这里不对。
+
+10
+00:00:40,217 --> 00:00:44,750
+第三格，要用dem：Ich fahre mit dem Zug.
+我坐火车去 · der Zug
+
+11
+00:00:45,200 --> 00:00:47,767
+Ich fahre mit ... Taxi.
+
+12
+00:00:47,917 --> 00:00:49,116
+该选哪一个？
+
+13
+00:00:51,416 --> 00:00:55,211
+答案是A，Taxi是中性，用dem
+
+14
+00:00:55,361 --> 00:00:57,884
+Ich fahre mit dem Taxi.
+我坐出租车去 · das Taxi
+
+15
+00:00:58,334 --> 00:01:00,316
+坐什么车，就这样说。

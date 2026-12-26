@@ -1,0 +1,81 @@
+{
+  "key": "e6d36247c5cd",
+  "total": 59.469,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.638,
+      "text": "A1语法：Um, am, im"
+    },
+    {
+      "start": 2.988,
+      "end": 5.713,
+      "text": "三个小词，看后面是哪种时间。"
+    },
+    {
+      "start": 6.313,
+      "end": 10.04,
+      "text": "几点钟，用um：Ich komme um neun Uhr."
+    },
+    {
+      "start": 11.24,
+      "end": 14.463,
+      "text": "星期几，用am：Ich komme am Montag."
+    },
+    {
+      "start": 15.913,
+      "end": 19.929,
+      "text": "早上、晚上，也用am：Am Abend lese ich."
+    },
+    {
+      "start": 21.129,
+      "end": 24.826,
+      "text": "夜里例外，用in der：In der Nacht schlafe ich."
+    },
+    {
+      "start": 26.276,
+      "end": 29.736,
+      "text": "月份，用im：Im Mai fahre ich nach Wien."
+    },
+    {
+      "start": 30.936,
+      "end": 34.306,
+      "text": "季节，也用im：Im Sommer ist es warm."
+    },
+    {
+      "start": 35.756,
+      "end": 37.975,
+      "text": "星期前面，不能用im。"
+    },
+    {
+      "start": 38.325,
+      "end": 41.965,
+      "text": "星期几，要用am：Ich arbeite am Montag."
+    },
+    {
+      "start": 43.415,
+      "end": 45.541,
+      "text": "Der Film beginnt ... acht Uhr."
+    },
+    {
+      "start": 45.891,
+      "end": 46.891,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.391,
+      "end": 52.162,
+      "text": "答案是B，几点钟，用um"
+    },
+    {
+      "start": 52.512,
+      "end": 54.767,
+      "text": "Der Film beginnt um acht Uhr."
+    },
+    {
+      "start": 56.217,
+      "end": 58.869,
+      "text": "只有夜里特别，用in der Nacht。"
+    }
+  ]
+}

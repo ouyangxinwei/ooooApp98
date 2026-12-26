@@ -1,0 +1,24 @@
+{
+  "title": "Der Plural",
+  "meaning": "复数怎么变？冠词都用 die",
+  "hero": ["Die **Bücher** sind neu.", "这些书是新的 · das Buch", "Der Plural"],
+  "chips": "-e|-er|-n|-s",
+  "say": "不管单数是哪种词性，复数都用[die]。",
+  "slides": [
+    ["冠词都变成 die",
+      ["p", "Die **Tische** sind neu.", "这些桌子是新的 · der Tisch", "阳性，复数也用[die]：[]"],
+      ["p", "Die **Bücher** sind neu.", "这些书是新的。", "中性也用[die]，有的还要变音：[]"]],
+    ["两种常见词尾",
+      ["p", "Die **Lampen** sind alt.", "这些灯是旧的 · die Lampe", "很多阴性词，加 N：[]"],
+      ["p", "Die **Autos** sind klein.", "这些车很小 · das Auto", "很多外来词，加 S：[]"]],
+    ["加 -er，或者不变",
+      ["p", "Die **Kinder** sind müde.", "孩子们累了 · das Kind", "有的词，加 ER：[]"],
+      ["p", "Die **Lehrer** sind nett.", "老师们人很好 · der Lehrer", "有的词，单数复数一样：[]"]],
+    ["易错点：冠词也要变",
+      ["w", "**Das** Bücher sind gut.", "[Bücher]是复数，不能用[das]。"],
+      ["r", "**Die** Bücher sind gut.", "这些书很好。", "复数，都用[die]：[]"]]
+  ],
+  "quiz": ["（） Kinder sind hier.", "孩子们在这里。", "Das", "Die", "B", "[Kinder]是复数，用[die]"],
+  "ending": ["复数和单词一起记",
+    {"show": "list", "items": ["der Tisch → die Tische", "das Buch → die Bücher", "die Lampe → die Lampen"], "say": "词尾没有万能规则，要一个一个记。"}]
+}

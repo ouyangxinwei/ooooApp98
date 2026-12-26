@@ -1,0 +1,24 @@
+{
+  "title": "Wo oder wohin?",
+  "meaning": "在公园，去公园，有什么不同？",
+  "hero": ["Ich gehe **in den** Park.", "我去公园 · der Park", "Wo oder wohin?"],
+  "chips": "wo 在哪里|wohin 去哪里",
+  "say": "在那里，还是去那里，格不一样。",
+  "slides": [
+    ["在哪里：第三格",
+      ["p", "Ich bin **im** Park.", "我在公园里。", "在哪里，[in dem]缩成[im]：[]"],
+      ["p", "Das Buch liegt **auf dem** Tisch.", "书在桌子上 · der Tisch", "在桌上，用[dem]：[]"]],
+    ["去哪里：第四格",
+      ["p", "Ich gehe **in den** Park.", "我去公园。", "去哪里，用[den]：[]"],
+      ["p", "Ich lege das Buch **auf den** Tisch.", "我把书放到桌子上。", "放到哪里，用[den]：[]"]],
+    ["中性和阴性",
+      ["p", "Wir gehen **ins** Kino.", "我们去电影院 · das Kino", "去，[in das]缩成[ins]：[]"],
+      ["p", "Anna ist **in der** Schule.", "安娜在学校 · die Schule", "在，阴性用[der]：[]"]],
+    ["易错点：住在哪里",
+      ["w", "Ich wohne in **die** Stadt.", "住在那里，不能用第四格。"],
+      ["r", "Ich wohne in **der** Stadt.", "我住在城里 · die Stadt", "在哪里，用第三格：[]"]]
+  ],
+  "quiz": ["Das Kind spielt （） Garten.", "孩子在花园里玩 · der Garten", "im", "in den", "A", "说的是在哪里玩，用[im]"],
+  "ending": ["先问在，还是去",
+    {"show": "list", "items": ["wo 在哪里：第三格", "wohin 去哪里：第四格", "in dem → im · in das → ins"], "say": "问在哪里，用第三格；问去哪里，用第四格。"}]
+}

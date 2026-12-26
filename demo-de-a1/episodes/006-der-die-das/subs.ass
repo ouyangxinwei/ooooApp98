@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.95,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Der, die, das
+Dialogue: 0,0:00:03.10,0:00:06.70,Main,,0,0,0,,{\fnMicrosoft YaHei}德语名词分三种性，每种冠词都不同。
+Dialogue: 0,0:00:07.10,0:00:11.26,Main,,0,0,0,,{\fnMicrosoft YaHei}阳性，用{\fnSegoe UI}der：{\fnSegoe UI}Der Tisch ist neu.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}桌子是新的。
+Dialogue: 0,0:00:11.46,0:00:15.57,Main,,0,0,0,,{\fnMicrosoft YaHei}阴性，用{\fnSegoe UI}die：{\fnSegoe UI}Die Lampe ist alt.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}灯是旧的。
+Dialogue: 0,0:00:16.02,0:00:20.02,Main,,0,0,0,,{\fnMicrosoft YaHei}中性，用{\fnSegoe UI}das：{\fnSegoe UI}Das Buch ist gut.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这本书很好。
+Dialogue: 0,0:00:20.22,0:00:25.05,Main,,0,0,0,,{\fnMicrosoft YaHei}名词首字母，都要大写：{\fnSegoe UI}Das Haus ist groß.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这座房子很大。
+Dialogue: 0,0:00:25.50,0:00:31.10,Main,,0,0,0,,{\fnMicrosoft YaHei}像{\fnSegoe UI}Wohnung{\fnMicrosoft YaHei}这样结尾，用{\fnSegoe UI}die：{\fnSegoe UI}Die Wohnung ist klein.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这套房子很小。
+Dialogue: 0,0:00:31.30,0:00:37.23,Main,,0,0,0,,{\fnMicrosoft YaHei}像{\fnSegoe UI}Mädchen{\fnMicrosoft YaHei}这样结尾，用{\fnSegoe UI}das：{\fnSegoe UI}Das Mädchen ist nett.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这个女孩人很好。
+Dialogue: 0,0:00:37.68,0:00:40.64,Main,,0,0,0,,{\fnSegoe UI}Stuhl{\fnMicrosoft YaHei}是阳性，不能用{\fnSegoe UI}die。
+Dialogue: 0,0:00:40.79,0:00:45.18,Main,,0,0,0,,{\fnMicrosoft YaHei}阳性，要用{\fnSegoe UI}der：{\fnSegoe UI}Der Stuhl ist alt.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}椅子是旧的。
+Dialogue: 0,0:00:45.63,0:00:47.09,Main,,0,0,0,,{\fnSegoe UI}... Zeitung ist neu.
+Dialogue: 0,0:00:47.24,0:00:48.44,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:50.74,0:00:55.06,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，词尾和{\fnSegoe UI}Wohnung{\fnMicrosoft YaHei}一样，用{\fnSegoe UI}die
+Dialogue: 0,0:00:55.21,0:00:57.66,Main,,0,0,0,,{\fnSegoe UI}Die Zeitung ist neu.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这份报纸是新的。
+Dialogue: 0,0:00:58.11,0:01:00.69,Main,,0,0,0,,{\fnMicrosoft YaHei}背单词时，连冠词一起背。

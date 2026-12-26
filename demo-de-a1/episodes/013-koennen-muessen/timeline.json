@@ -1,0 +1,81 @@
+{
+  "key": "113638f86e5f",
+  "total": 54.141,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.5,
+      "text": "A1语法：Können und müssen"
+    },
+    {
+      "start": 2.85,
+      "end": 5.471,
+      "text": "用了这两个词，另一个动词放句尾。"
+    },
+    {
+      "start": 6.071,
+      "end": 7.988,
+      "text": "会做什么：Ich kann schwimmen."
+    },
+    {
+      "start": 9.188,
+      "end": 11.502,
+      "text": "能不能做：Kannst du heute kommen?"
+    },
+    {
+      "start": 12.952,
+      "end": 16.681,
+      "text": "必须做，原形放句尾：Ich muss heute arbeiten."
+    },
+    {
+      "start": 17.881,
+      "end": 21.177,
+      "text": "我们，用müssen：Wir müssen jetzt gehen."
+    },
+    {
+      "start": 22.627,
+      "end": 25.547,
+      "text": "他，也用kann：Er kann gut kochen."
+    },
+    {
+      "start": 26.747,
+      "end": 30.11,
+      "text": "她，也用muss：Anna muss viel lernen."
+    },
+    {
+      "start": 31.56,
+      "end": 33.906,
+      "text": "他作主语，这里也不能加 T。"
+    },
+    {
+      "start": 34.256,
+      "end": 37.043,
+      "text": "和ich kann一样：Er kann schwimmen."
+    },
+    {
+      "start": 38.493,
+      "end": 39.474,
+      "text": "Ich muss heute ...."
+    },
+    {
+      "start": 39.824,
+      "end": 40.828,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.328,
+      "end": 47.723,
+      "text": "答案是B，前面有muss，句尾用原形lernen"
+    },
+    {
+      "start": 48.073,
+      "end": 49.505,
+      "text": "Ich muss heute lernen."
+    },
+    {
+      "start": 50.955,
+      "end": 53.541,
+      "text": "第一个动词要变，第二个用原形。"
+    }
+  ]
+}

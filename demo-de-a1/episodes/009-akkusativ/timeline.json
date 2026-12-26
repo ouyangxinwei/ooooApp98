@@ -1,0 +1,81 @@
+{
+  "key": "3a8e2a0c96e4",
+  "total": 57.667,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.432,
+      "text": "A1语法：Der Akkusativ"
+    },
+    {
+      "start": 2.782,
+      "end": 5.898,
+      "text": "有什么、买什么，后面要用第四格。"
+    },
+    {
+      "start": 6.498,
+      "end": 9.573,
+      "text": "der变成den：Ich kaufe den Tisch."
+    },
+    {
+      "start": 10.773,
+      "end": 14.05,
+      "text": "ein变成einen：Ich habe einen Hund."
+    },
+    {
+      "start": 15.5,
+      "end": 19.058,
+      "text": "阴性不变，还是die：Ich kaufe die Lampe."
+    },
+    {
+      "start": 20.258,
+      "end": 23.852,
+      "text": "中性不变，还是ein：Ich habe ein Auto."
+    },
+    {
+      "start": 25.302,
+      "end": 28.668,
+      "text": "看见什么，也用第四格：Ich sehe den Bus."
+    },
+    {
+      "start": 29.868,
+      "end": 33.236,
+      "text": "kein变成keinen：Ich habe keinen Hunger."
+    },
+    {
+      "start": 34.686,
+      "end": 36.895,
+      "text": "买的东西，不能用der。"
+    },
+    {
+      "start": 37.245,
+      "end": 40.884,
+      "text": "阳性第四格，用den：Ich kaufe den Stuhl."
+    },
+    {
+      "start": 42.334,
+      "end": 44.467,
+      "text": "Ich habe ... Bruder."
+    },
+    {
+      "start": 44.817,
+      "end": 45.821,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 48.321,
+      "end": 51.948,
+      "text": "答案是B，Bruder是阳性，用einen"
+    },
+    {
+      "start": 52.298,
+      "end": 53.725,
+      "text": "Ich habe einen Bruder."
+    },
+    {
+      "start": 55.175,
+      "end": 57.067,
+      "text": "记住，只有阳性要变。"
+    }
+  ]
+}

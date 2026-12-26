@@ -1,0 +1,81 @@
+{
+  "key": "27c7f756a3ef",
+  "total": 61.112,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.679,
+      "text": "A1语法：Das Perfekt mit sein"
+    },
+    {
+      "start": 3.029,
+      "end": 5.51,
+      "text": "去了别处，前面要用sein。"
+    },
+    {
+      "start": 6.11,
+      "end": 9.656,
+      "text": "坐车去，用bin：Ich bin nach Köln gefahren."
+    },
+    {
+      "start": 10.856,
+      "end": 14.068,
+      "text": "走了，用ist：Er ist nach Hause gegangen."
+    },
+    {
+      "start": 15.518,
+      "end": 19.779,
+      "text": "起床，也用sein：Ich bin um sechs aufgestanden."
+    },
+    {
+      "start": 20.979,
+      "end": 24.839,
+      "text": "睡着，也用sein：Das Kind ist eingeschlafen."
+    },
+    {
+      "start": 26.289,
+      "end": 29.754,
+      "text": "bleiben，也用sein：Wir sind zu Hause geblieben."
+    },
+    {
+      "start": 30.954,
+      "end": 35.224,
+      "text": "sein自己，也用sein：Ich bin in Wien gewesen."
+    },
+    {
+      "start": 36.674,
+      "end": 39.023,
+      "text": "去了别处，不能用haben。"
+    },
+    {
+      "start": 39.373,
+      "end": 43.646,
+      "text": "主语是我，用bin：Ich bin nach Berlin gefahren."
+    },
+    {
+      "start": 45.096,
+      "end": 46.947,
+      "text": "Anna ... gestern gekommen."
+    },
+    {
+      "start": 47.297,
+      "end": 48.301,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 50.801,
+      "end": 54.421,
+      "text": "答案是A，来，也是换了地方，用ist"
+    },
+    {
+      "start": 54.771,
+      "end": 56.579,
+      "text": "Anna ist gestern gekommen."
+    },
+    {
+      "start": 58.029,
+      "end": 60.512,
+      "text": "其他动词，大多用haben。"
+    }
+  ]
+}

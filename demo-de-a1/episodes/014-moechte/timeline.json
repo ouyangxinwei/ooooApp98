@@ -1,0 +1,81 @@
+{
+  "key": "c93bdf2dafb3",
+  "total": 55.292,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.046,
+      "text": "A1语法：Ich möchte"
+    },
+    {
+      "start": 2.396,
+      "end": 4.889,
+      "text": "想要什么东西，这样说很客气。"
+    },
+    {
+      "start": 5.489,
+      "end": 8.619,
+      "text": "阴性，用eine：Ich möchte eine Suppe."
+    },
+    {
+      "start": 9.819,
+      "end": 13.671,
+      "text": "阳性第四格，用einen：Ich möchte einen Kaffee."
+    },
+    {
+      "start": 15.121,
+      "end": 19.124,
+      "text": "想做什么，原形放句尾：Ich möchte Deutsch lernen."
+    },
+    {
+      "start": 20.324,
+      "end": 22.838,
+      "text": "客气地问您：Möchten Sie bezahlen?"
+    },
+    {
+      "start": 24.288,
+      "end": 27.301,
+      "text": "平时喜欢，用mag：Ich mag Tee."
+    },
+    {
+      "start": 28.501,
+      "end": 32.176,
+      "text": "现在想要，用möchte：Ich möchte jetzt Tee."
+    },
+    {
+      "start": 33.626,
+      "end": 35.87,
+      "text": "他作主语，后面不能加 T。"
+    },
+    {
+      "start": 36.22,
+      "end": 39.059,
+      "text": "他和我，形式一样：Er möchte Wasser."
+    },
+    {
+      "start": 40.509,
+      "end": 41.821,
+      "text": "Anna ... einen Tee."
+    },
+    {
+      "start": 42.171,
+      "end": 43.175,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.675,
+      "end": 48.94,
+      "text": "答案是A，安娜就是她，用möchte"
+    },
+    {
+      "start": 49.29,
+      "end": 50.842,
+      "text": "Anna möchte einen Tee."
+    },
+    {
+      "start": 52.292,
+      "end": 54.692,
+      "text": "下次点餐，就从这一句开始。"
+    }
+  ]
+}

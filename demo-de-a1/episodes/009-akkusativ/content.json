@@ -1,0 +1,24 @@
+{
+  "title": "Der Akkusativ",
+  "meaning": "“我有、我买”后面，用第四格",
+  "hero": ["Ich habe **einen** Hund.", "我有一只狗 · der Hund", "Der Akkusativ"],
+  "chips": "der → den|ein → einen",
+  "say": "有什么、买什么，后面要用第四格。",
+  "slides": [
+    ["阳性要变",
+      ["p", "Ich kaufe **den** Tisch.", "我买这张桌子 · der Tisch", "[der]变成[den]：[]"],
+      ["p", "Ich habe **einen** Hund.", "我有一只狗。", "[ein]变成[einen]：[]"]],
+    ["阴性、中性不变",
+      ["p", "Ich kaufe **die** Lampe.", "我买这盏灯。", "阴性不变，还是[die]：[]"],
+      ["p", "Ich habe **ein** Auto.", "我有一辆车 · das Auto", "中性不变，还是[ein]：[]"]],
+    ["再看两个阳性例子",
+      ["p", "Ich sehe **den** Bus.", "我看见公交车了 · der Bus", "看见什么，也用第四格：[]"],
+      ["p", "Ich habe **keinen** Hunger.", "我不饿 · der Hunger", "[kein]变成[keinen]：[]"]],
+    ["易错点：阳性别用 der",
+      ["w", "Ich kaufe **der** Stuhl.", "买的东西，不能用[der]。"],
+      ["r", "Ich kaufe **den** Stuhl.", "我买这把椅子 · der Stuhl", "阳性第四格，用[den]：[]"]]
+  ],
+  "quiz": ["Ich habe （） Bruder.", "我有一个兄弟 · der Bruder", "ein", "einen", "B", "[Bruder]是阳性，用[einen]"],
+  "ending": ["第四格的变化",
+    {"show": "list", "items": ["der → den", "ein → einen · kein → keinen", "die、das、复数：不变"], "say": "记住，只有阳性要变。"}]
+}

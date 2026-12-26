@@ -1,0 +1,23 @@
+{
+  "title": "Und, aber, oder, denn",
+  "meaning": "四个连接词，语序都不变",
+  "hero": ["Kaffee **oder** Tee?", "咖啡还是茶？· der Kaffee, der Tee", "Und, aber, oder, denn"],
+  "chips": "und 和|aber 但是|oder 或者|denn 因为",
+  "say": "这四个词连接句子，不影响语序。",
+  "slides": [
+    ["und 和 oder",
+      ["p", "Anna kocht **und** ich lese.", "安娜做饭，我看书。", "和，用[und]：[]"],
+      ["p", "Kaffee **oder** Tee?", "咖啡还是茶？", "二选一，用[oder]：[]"]],
+    ["aber 和 denn",
+      ["p", "Ich bin müde, **aber** ich arbeite.", "我累了，但是还在工作。", "但是，用[aber]：[]"],
+      ["p", "Ich esse, **denn** ich habe Hunger.", "我在吃东西，因为我饿了 · der Hunger", "因为，用[denn]：[]"]],
+    ["也能连接两个问句",
+      ["p", "Kommst du **oder** bleibst du hier?", "你来，还是留在这里？", "问句，语序也不变：[]"]],
+    ["易错点：主语别放后面",
+      ["w", "Ich trinke, denn **habe ich** Durst.", "[denn]不占位置，语序不该变。"],
+      ["r", "Ich trinke, denn **ich habe** Durst.", "我在喝水，因为我渴了 · der Durst", "[denn]后面，先放主语：[]"]]
+  ],
+  "quiz": ["Ich bin krank, aber （）.", "我病了，但是还在工作。", "arbeite ich", "ich arbeite", "B", "[aber]不占位置，先放主语"],
+  "ending": ["连接词不占位置",
+    {"show": "list", "items": ["und 和 · oder 或者", "aber 但是 · denn 因为", "后面照常：主语 + 动词"], "say": "加上连接词，后面照常说。"}]
+}

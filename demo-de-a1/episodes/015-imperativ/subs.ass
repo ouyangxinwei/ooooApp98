@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.68,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Der Imperativ
+Dialogue: 0,0:00:02.83,0:00:05.38,Main,,0,0,0,,{\fnMicrosoft YaHei}请人做事，先看对方是谁。
+Dialogue: 0,0:00:05.78,0:00:09.29,Main,,0,0,0,,{\fnMicrosoft YaHei}对你，不说{\fnSegoe UI}du：{\fnSegoe UI}Komm bitte!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}请过来！
+Dialogue: 0,0:00:09.49,0:00:13.58,Main,,0,0,0,,{\fnMicrosoft YaHei}词干以 T 结尾，要加 E：{\fnSegoe UI}Warte bitte!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}请等一下！
+Dialogue: 0,0:00:14.03,0:00:17.71,Main,,0,0,0,,{\fnMicrosoft YaHei}对你们，不说{\fnSegoe UI}ihr：{\fnSegoe UI}Kommt bitte!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你们请过来！
+Dialogue: 0,0:00:17.91,0:00:21.80,Main,,0,0,0,,{\fnMicrosoft YaHei}对您，要带上{\fnSegoe UI}Sie：{\fnSegoe UI}Kommen Sie bitte!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您请过来！
+Dialogue: 0,0:00:22.25,0:00:27.20,Main,,0,0,0,,{\fnSegoe UI}du sprichst{\fnMicrosoft YaHei}，变成{\fnSegoe UI}sprich：{\fnSegoe UI}Sprich bitte langsam!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}请说慢一点！
+Dialogue: 0,0:00:27.40,0:00:31.90,Main,,0,0,0,,{\fnSegoe UI}du fährst{\fnMicrosoft YaHei}，这里不变音：{\fnSegoe UI}Fahr bitte langsam!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}请开慢一点！
+Dialogue: 0,0:00:32.35,0:00:35.56,Main,,0,0,0,,{\fnMicrosoft YaHei}有{\fnSegoe UI}Sie{\fnMicrosoft YaHei}的时候，不能去掉词尾。
+Dialogue: 0,0:00:35.71,0:00:39.88,Main,,0,0,0,,{\fnMicrosoft YaHei}对您，用{\fnSegoe UI}machen：{\fnSegoe UI}Machen Sie bitte Kaffee!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您请煮咖啡！· der Kaffee
+Dialogue: 0,0:00:40.33,0:00:41.18,Main,,0,0,0,,{\fnSegoe UI}... Sie bitte!
+Dialogue: 0,0:00:41.33,0:00:42.54,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.84,0:00:48.52,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，后面有{\fnSegoe UI}Sie{\fnMicrosoft YaHei}，用{\fnSegoe UI}warten
+Dialogue: 0,0:00:48.66,0:00:50.69,Main,,0,0,0,,{\fnSegoe UI}Warten Sie bitte!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您请等一下！
+Dialogue: 0,0:00:51.14,0:00:53.82,Main,,0,0,0,,{\fnMicrosoft YaHei}加上{\fnSegoe UI}bitte{\fnMicrosoft YaHei}，听起来更客气。

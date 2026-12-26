@@ -1,0 +1,81 @@
+{
+  "key": "00e1ecdf855d",
+  "total": 61.009,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.997,
+      "text": "A1语法：Aus, von, seit"
+    },
+    {
+      "start": 3.347,
+      "end": 5.754,
+      "text": "这三个词后面，都用第三格。"
+    },
+    {
+      "start": 6.354,
+      "end": 9.71,
+      "text": "来自哪里，用aus：Ich komme aus China."
+    },
+    {
+      "start": 10.91,
+      "end": 14.833,
+      "text": "国名带冠词，用第三格：Er kommt aus der Schweiz."
+    },
+    {
+      "start": 16.283,
+      "end": 19.802,
+      "text": "von dem缩成vom：Ich komme vom Arzt."
+    },
+    {
+      "start": 21.002,
+      "end": 24.654,
+      "text": "谁写来的，用von：Der Brief ist von Anna."
+    },
+    {
+      "start": 26.104,
+      "end": 30.098,
+      "text": "到现在还是，用seit：Ich wohne seit Mai hier."
+    },
+    {
+      "start": 31.298,
+      "end": 34.708,
+      "text": "动词要用现在时：Er ist seit einem Jahr hier."
+    },
+    {
+      "start": 36.158,
+      "end": 38.5,
+      "text": "aus后面，不能用die。"
+    },
+    {
+      "start": 38.85,
+      "end": 42.732,
+      "text": "阴性第三格，用der：Er kommt aus der Türkei."
+    },
+    {
+      "start": 44.182,
+      "end": 46.104,
+      "text": "Ich wohne ... einem Jahr hier."
+    },
+    {
+      "start": 46.454,
+      "end": 47.453,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.953,
+      "end": 53.275,
+      "text": "答案是B，从过去到现在，用seit"
+    },
+    {
+      "start": 53.625,
+      "end": 55.36,
+      "text": "Ich wohne seit einem Jahr hier."
+    },
+    {
+      "start": 56.81,
+      "end": 60.409,
+      "text": "用seit的时候，动词还是现在时。"
+    }
+  ]
+}

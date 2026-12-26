@@ -1,0 +1,24 @@
+{
+  "title": "War und hatte",
+  "meaning": "说过去，先学这两个词",
+  "hero": ["Gestern **war** ich krank.", "昨天我病了。", "War und hatte"],
+  "chips": "bin → war|habe → hatte",
+  "say": "说过去的事，先学这两个词。",
+  "slides": [
+    ["sein 变成 war",
+      ["p", "Gestern **war** ich krank.", "昨天我病了。", "[bin]变成[war]：[]"],
+      ["p", "**Warst** du in Berlin?", "你当时在柏林吗？", "你，用[warst]：[]"]],
+    ["haben 变成 hatte",
+      ["p", "Ich **hatte** keine Zeit.", "我当时没有时间 · die Zeit", "[habe]变成[hatte]：[]"],
+      ["p", "**Hattest** du Hunger?", "你当时饿了吗？· der Hunger", "你，用[hattest]：[]"]],
+    ["他和我们",
+      ["p", "Er **war** zu Hause.", "他当时在家 · das Haus", "他和我，形式一样：[]"],
+      ["p", "Wir **waren** müde.", "我们当时累了。", "我们，用[waren]：[]"]],
+    ["易错点：他，不加 T",
+      ["w", "Er **wart** krank.", "他作主语，后面不能加 T。"],
+      ["r", "Er **war** krank.", "他当时病了。", "和[ich war]一样：[]"]]
+  ],
+  "quiz": ["Anna （） gestern Zeit.", "安娜昨天有时间。", "hatte", "hattest", "A", "安娜就是她，用[hatte]"],
+  "ending": ["两个词的过去式",
+    {"show": "list", "items": ["ich / er war · du warst", "ich / er hatte · du hattest", "wir waren · wir hatten"], "say": "我和他，形式总是一样。"}]
+}

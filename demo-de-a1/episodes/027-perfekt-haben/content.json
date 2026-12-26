@@ -1,0 +1,23 @@
+{
+  "title": "Das Perfekt mit haben",
+  "meaning": "“我学了”，要用两个动词",
+  "hero": ["Ich **habe** Deutsch **gelernt**.", "我学了德语 · das Deutsch", "Das Perfekt mit haben"],
+  "chips": "haben|过去分词",
+  "say": "说做过的事，要用两个部分。",
+  "slides": [
+    ["haben 加过去分词",
+      ["p", "Ich **habe** Deutsch **gelernt**.", "我学了德语。", "[habe]第二位，分词在句尾：[]"],
+      ["p", "Er **hat** heute **gearbeitet**.", "他今天上班了。", "词干以 T 结尾，多加 E：[]"]],
+    ["常见的不规则分词",
+      ["p", "Ich **habe** Brot **gegessen**.", "我吃了面包 · das Brot", "吃，变成[gegessen]：[]"],
+      ["p", "Wir **haben** Tee **getrunken**.", "我们喝了茶 · der Tee", "喝，变成[getrunken]：[]"]],
+    ["问句：haben 开头",
+      ["p", "**Hast** du den Film **gesehen**?", "你看了这部电影吗？· der Film", "看，变成[gesehen]：[]"]],
+    ["易错点：分词放句尾",
+      ["w", "Ich habe **gekauft** ein Buch.", "分词没有放到句尾。"],
+      ["r", "Ich habe ein Buch **gekauft**.", "我买了一本书 · das Buch", "[gekauft]要放最后：[]"]]
+  ],
+  "quiz": ["Was hast du heute （）?", "你今天做了什么？", "machen", "gemacht", "B", "前面有[hast]，用分词[gemacht]"],
+  "ending": ["两个部分，各有位置",
+    {"show": "list", "items": ["haben：按人称变化", "过去分词：放句尾", "lernen → gelernt · essen → gegessen"], "say": "不规则的分词，见一个记一个。"}]
+}

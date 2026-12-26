@@ -1,0 +1,81 @@
+{
+  "key": "9bd66e05f70d",
+  "total": 60.017,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.566,
+      "text": "A1语法：Gern, lieber, am liebsten"
+    },
+    {
+      "start": 3.916,
+      "end": 6.54,
+      "text": "喜欢做什么，加一个小词就行。"
+    },
+    {
+      "start": 7.14,
+      "end": 10.137,
+      "text": "喜欢做，用gern：Ich koche gern."
+    },
+    {
+      "start": 11.337,
+      "end": 15.114,
+      "text": "不喜欢，加上nicht：Ich trinke nicht gern Kaffee."
+    },
+    {
+      "start": 16.564,
+      "end": 19.926,
+      "text": "更喜欢，用lieber：Ich trinke lieber Tee."
+    },
+    {
+      "start": 21.126,
+      "end": 25.207,
+      "text": "和什么比，用als：Ich trinke lieber Tee als Kaffee."
+    },
+    {
+      "start": 26.657,
+      "end": 30.836,
+      "text": "最喜欢，用am liebsten：Am liebsten trinke ich Wasser."
+    },
+    {
+      "start": 32.036,
+      "end": 35.119,
+      "text": "问最喜欢做什么：Was machst du am liebsten?"
+    },
+    {
+      "start": 36.569,
+      "end": 38.104,
+      "text": "动词不在第二位了。"
+    },
+    {
+      "start": 38.454,
+      "end": 41.481,
+      "text": "gern放在动词后面：Ich lese gern."
+    },
+    {
+      "start": 42.931,
+      "end": 45.694,
+      "text": "Ich trinke ... Wasser als Tee."
+    },
+    {
+      "start": 46.044,
+      "end": 47.048,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.548,
+      "end": 53.045,
+      "text": "答案是A，后面有als，用lieber"
+    },
+    {
+      "start": 53.395,
+      "end": 55.389,
+      "text": "Ich trinke lieber Wasser als Tee."
+    },
+    {
+      "start": 56.839,
+      "end": 59.417,
+      "text": "把动词换掉，就能说很多爱好。"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "key": "7115f2fdca6e",
+  "total": 56.578,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.156,
+      "text": "A1语法：Ein und kein"
+    },
+    {
+      "start": 2.506,
+      "end": 5.681,
+      "text": "ein是“一个”，前面加 K 就是否定。"
+    },
+    {
+      "start": 6.281,
+      "end": 9.219,
+      "text": "阳性，用ein：Das ist ein Hund."
+    },
+    {
+      "start": 10.419,
+      "end": 13.429,
+      "text": "阴性，用eine：Das ist eine Katze."
+    },
+    {
+      "start": 14.879,
+      "end": 17.999,
+      "text": "中性，和阳性一样：Das ist ein Auto."
+    },
+    {
+      "start": 19.199,
+      "end": 22.485,
+      "text": "复数，前面什么都不加：Das sind Autos."
+    },
+    {
+      "start": 23.935,
+      "end": 26.982,
+      "text": "阳性，用kein：Das ist kein Hund."
+    },
+    {
+      "start": 28.182,
+      "end": 31.938,
+      "text": "复数的否定，用keine：Ich habe keine Kinder."
+    },
+    {
+      "start": 33.388,
+      "end": 35.988,
+      "text": "Lampe是阴性，后面少了 E。"
+    },
+    {
+      "start": 36.338,
+      "end": 39.55,
+      "text": "阴性，要用eine：Das ist eine Lampe."
+    },
+    {
+      "start": 41.0,
+      "end": 43.089,
+      "text": "Das ist ... Auto."
+    },
+    {
+      "start": 43.439,
+      "end": 44.439,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.939,
+      "end": 50.444,
+      "text": "答案是A，Auto是中性，用kein"
+    },
+    {
+      "start": 50.794,
+      "end": 52.098,
+      "text": "Das ist kein Auto."
+    },
+    {
+      "start": 53.548,
+      "end": 55.978,
+      "text": "阴性和复数，都要多一个 E。"
+    }
+  ]
+}

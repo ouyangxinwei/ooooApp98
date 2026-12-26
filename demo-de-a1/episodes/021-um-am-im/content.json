@@ -1,0 +1,24 @@
+{
+  "title": "Um, am, im",
+  "meaning": "说时间，三个小词怎么分？",
+  "hero": ["Ich komme **am** Montag.", "我星期一来 · der Montag", "Um, am, im"],
+  "chips": "um 钟点|am 星期|im 月份",
+  "say": "三个小词，看后面是哪种时间。",
+  "slides": [
+    ["钟点 um，星期 am",
+      ["p", "Ich komme **um** neun Uhr.", "我九点来 · die Uhr", "几点钟，用[um]：[]"],
+      ["p", "Ich komme **am** Montag.", "我星期一来。", "星期几，用[am]：[]"]],
+    ["早上、晚上 am，夜里例外",
+      ["p", "**Am** Abend lese ich.", "晚上我看书 · der Abend", "早上、晚上，也用[am]：[]"],
+      ["p", "**In der** Nacht schlafe ich.", "夜里我睡觉 · die Nacht", "夜里例外，用[in der]：[]"]],
+    ["月份、季节 im",
+      ["p", "**Im** Mai fahre ich nach Wien.", "五月我去维也纳 · der Mai", "月份，用[im]：[]"],
+      ["p", "**Im** Sommer ist es warm.", "夏天很暖和 · der Sommer", "季节，也用[im]：[]"]],
+    ["易错点：星期别用 im",
+      ["w", "Ich arbeite **im** Montag.", "星期前面，不能用[im]。"],
+      ["r", "Ich arbeite **am** Montag.", "我星期一上班。", "星期几，要用[am]：[]"]]
+  ],
+  "quiz": ["Der Film beginnt （） acht Uhr.", "电影八点开始。", "am", "um", "B", "几点钟，用[um]"],
+  "ending": ["三个词，三种时间",
+    {"show": "list", "items": ["um：几点钟", "am：星期、早上、晚上", "im：月份、季节"], "say": "只有夜里特别，用[in der Nacht]。"}]
+}

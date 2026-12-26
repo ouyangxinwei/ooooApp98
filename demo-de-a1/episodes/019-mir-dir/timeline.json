@@ -1,0 +1,81 @@
+{
+  "key": "063c564c3f02",
+  "total": 54.644,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.377,
+      "text": "A1语法：Mir und dir"
+    },
+    {
+      "start": 2.727,
+      "end": 5.935,
+      "text": "有些动词后面，代词要用第三格。"
+    },
+    {
+      "start": 6.535,
+      "end": 9.55,
+      "text": "问熟人，用dir：Wie geht es dir?"
+    },
+    {
+      "start": 10.75,
+      "end": 13.69,
+      "text": "问您，用Ihnen：Wie geht es Ihnen?"
+    },
+    {
+      "start": 15.14,
+      "end": 18.084,
+      "text": "帮我，用mir：Kannst du mir helfen?"
+    },
+    {
+      "start": 19.284,
+      "end": 22.163,
+      "text": "谢谢你，用dir：Ich danke dir."
+    },
+    {
+      "start": 23.613,
+      "end": 26.039,
+      "text": "他，用ihm：Ich helfe ihm."
+    },
+    {
+      "start": 27.239,
+      "end": 30.44,
+      "text": "她喜欢，用ihr：Das Buch gefällt ihr."
+    },
+    {
+      "start": 31.89,
+      "end": 34.538,
+      "text": "helfen后面，不能用第四格。"
+    },
+    {
+      "start": 34.888,
+      "end": 37.757,
+      "text": "第三格，用dir：Ich helfe dir."
+    },
+    {
+      "start": 39.207,
+      "end": 40.42,
+      "text": "Das Buch gefällt ...."
+    },
+    {
+      "start": 40.77,
+      "end": 41.77,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.27,
+      "end": 48.196,
+      "text": "答案是B，gefallen后面，用第三格mir"
+    },
+    {
+      "start": 48.546,
+      "end": 50.0,
+      "text": "Das Buch gefällt mir."
+    },
+    {
+      "start": 51.45,
+      "end": 54.044,
+      "text": "这几个动词，和第三格一起记。"
+    }
+  ]
+}

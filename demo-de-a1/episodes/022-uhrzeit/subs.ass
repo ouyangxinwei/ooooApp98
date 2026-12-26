@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.77,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Wie spät ist es?
+Dialogue: 0,0:00:02.92,0:00:05.79,Main,,0,0,0,,{\fnMicrosoft YaHei}德语说几点半，要看下一个钟点。
+Dialogue: 0,0:00:06.19,0:00:09.32,Main,,0,0,0,,{\fnMicrosoft YaHei}问时间：{\fnSegoe UI}Wie spät ist es?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在几点？
+Dialogue: 0,0:00:09.52,0:00:12.73,Main,,0,0,0,,{\fnMicrosoft YaHei}三点整：{\fnSegoe UI}Es ist drei Uhr.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在三点 · die Uhr
+Dialogue: 0,0:00:13.18,0:00:17.19,Main,,0,0,0,,{\fnMicrosoft YaHei}三点半，要说四：{\fnSegoe UI}Es ist halb vier.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在三点半。
+Dialogue: 0,0:00:17.39,0:00:21.40,Main,,0,0,0,,{\fnMicrosoft YaHei}七点半，要说八：{\fnSegoe UI}Es ist halb acht.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在七点半。
+Dialogue: 0,0:00:21.84,0:00:25.62,Main,,0,0,0,,{\fnMicrosoft YaHei}两点过十分：{\fnSegoe UI}Es ist zehn nach zwei.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在两点十分。
+Dialogue: 0,0:00:25.82,0:00:29.67,Main,,0,0,0,,{\fnMicrosoft YaHei}差五分九点：{\fnSegoe UI}Es ist fünf vor neun.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在差五分九点。
+Dialogue: 0,0:00:30.12,0:00:32.93,Main,,0,0,0,,{\fnMicrosoft YaHei}后面有{\fnSegoe UI}Uhr{\fnMicrosoft YaHei}，不能用{\fnSegoe UI}eins。
+Dialogue: 0,0:00:33.08,0:00:36.33,Main,,0,0,0,,{\fnMicrosoft YaHei}要去掉 S：{\fnSegoe UI}Es ist ein Uhr.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}现在一点。
+Dialogue: 0,0:00:36.78,0:00:39.46,Main,,0,0,0,,{\fnSegoe UI}17:30 Uhr: Es ist ....
+Dialogue: 0,0:00:39.61,0:00:40.81,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.11,0:00:47.00,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，五点半，要说下一个钟点，六
+Dialogue: 0,0:00:47.16,0:00:51.21,Main,,0,0,0,,{\fnSegoe UI}17:30 Uhr: Es ist halb sechs.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}17 点 30 分：现在五点半。
+Dialogue: 0,0:00:51.66,0:00:54.47,Main,,0,0,0,,{\fnMicrosoft YaHei}听到{\fnSegoe UI}halb{\fnMicrosoft YaHei}，记得减半个小时。

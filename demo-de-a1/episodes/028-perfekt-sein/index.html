@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- 画面模板：build.py 会在此填入内容和时间轴。画面只由 render(t) 决定，便于逐帧采集；直接打开会自动播放（无声）。 -->
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>德语 A1 语法</title>
+<style>
+  :root{--bg:#0e1524;--panel:#1a2540;--text:#eef2fa;--muted:#a9b6d0;--accent:#6fb1ff;--good:#45d497;--bad:#f58080;--gold:#f7cb63;--border:#2f4068}
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:var(--text);
+    font-family:"Microsoft YaHei",sans-serif;background:radial-gradient(1300px 800px at 75% -10%,#20335f,var(--bg))}
+  [lang=ja]{font-family:"Yu Gothic","Meiryo",sans-serif;font-weight:700}
+  header{display:flex;align-items:center;padding:44px 90px 24px;font-size:34px}
+  header .tag{margin-left:32px;color:var(--accent);font-size:28px}
+  #no{margin-left:auto;color:var(--muted);font-size:28px}
+  .progress{height:8px;margin:0 90px;background:#22304f;border-radius:4px;overflow:hidden}
+  #bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--good))}
+  .slide{position:absolute;left:90px;right:90px;top:165px;height:690px;display:flex;flex-direction:column;justify-content:center;gap:36px}
+  h2{margin:0;font-size:52px;color:var(--accent)}
+  rt{font-size:.42em;font-weight:500;color:var(--muted)}
+  b{color:var(--gold)}
+  .zh{font-size:38px;color:var(--muted);margin-top:16px}
+  .hero .ja{font-size:120px;line-height:1.6}
+  .hero .zh{font-size:46px}
+  .chips{display:flex;gap:28px}
+  .chips span{background:var(--panel);border:2px solid var(--border);border-radius:60px;padding:16px 46px;font-size:42px;line-height:1.6}
+  .formula{display:flex;align-items:center;gap:36px;font-size:76px;line-height:1.7}
+  .formula>*{background:var(--panel);border:2px solid var(--border);border-radius:24px;padding:20px 56px}
+  .formula i{background:none;border:0;padding:0;font-style:normal;color:var(--muted)}
+  .card{background:var(--panel);border-left:10px solid var(--accent);border-radius:20px;padding:24px 48px 30px}
+  .card .ja{font-size:58px;line-height:1.75}
+  .wrong{border-color:var(--bad)} .wrong .ja{color:var(--bad)}
+  .right{border-color:var(--good)} .right .ja{color:var(--good)}
+  .list div{font-size:50px;line-height:1.55;padding:10px 0;border-bottom:2px solid var(--border)}
+  .list i{display:inline-block;width:90px;font-style:normal;color:var(--accent)}
+  .options{display:flex;gap:40px}
+  .options div{flex:1;background:var(--panel);border:4px solid var(--border);border-radius:20px;padding:18px 48px;font-size:54px;line-height:1.75}
+  .options .ok{border-color:var(--good);color:var(--good)}
+
+  [lang=de]{font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-weight:600}
+  .hero .ja{font-size:120px} .hero .zh{font-size:52px} .chips span{font-size:50px}
+  .card .ja{font-size:66px;line-height:1.35} .card .zh{font-size:44px;margin-top:12px}
+  .options div{font-size:60px;line-height:1.4} .list div{font-size:76px;line-height:1.5;padding:22px 0}
+  .list:has(div:nth-child(5)) div{font-size:60px;padding:6px 0}
+  h2{font-size:58px}
+</style>
+</head>
+<body>
+<header><span lang="de" id="title"></span><span class="tag" id="tag"></span><span id="no"></span></header>
+<div class="progress"><div id="bar"></div></div>
+<div id="slides"></div>
+<script>
+const DATA = {"title": "Das Perfekt mit sein", "tag": "德语 A1 语法", "slides": [{"heading": "“我去了”，不用 haben", "blocks": [{"type": "hero", "cue": 0, "ja": "Er **ist** nach Hause **gegangen**.", "zh": "他回家了 · das Haus"}, {"type": "chips", "cue": 1, "items": ["去别处", "状态变化", "bleiben"], "ja": false}], "cues": [{"parts": [{"zh": "A1语法："}, {"de": "Das Perfekt mit sein"}], "start": 0.3, "end": 2.679, "hold": 0.2}, {"parts": [{"zh": "去了别处，前面要用"}, {"de": "sein。"}], "start": 3.029, "end": 5.51, "hold": 0.2}], "start": 0}, {"heading": "去了别处", "blocks": [{"type": "pair", "cue": 0, "ja": "Ich **bin** nach Köln **gefahren**.", "zh": "我去了科隆。"}, {"type": "pair", "cue": 1, "ja": "Er **ist** nach Hause **gegangen**.", "zh": "他回家了。"}], "cues": [{"parts": [{"zh": "坐车去，用"}, {"de": "bin："}, {"de": "Ich bin nach Köln gefahren."}], "tr": "我去了科隆。", "start": 6.11, "end": 9.656, "hold": 1.0}, {"parts": [{"zh": "走了，用"}, {"de": "ist："}, {"de": "Er ist nach Hause gegangen."}], "tr": "他回家了。", "start": 10.856, "end": 14.068, "hold": 1.0}], "start": 6.11}, {"heading": "状态变了", "blocks": [{"type": "pair", "cue": 0, "ja": "Ich **bin** um sechs **aufgestanden**.", "zh": "我六点起的床。"}, {"type": "pair", "cue": 1, "ja": "Das Kind **ist eingeschlafen**.", "zh": "孩子睡着了。"}], "cues": [{"parts": [{"zh": "起床，也用"}, {"de": "sein："}, {"de": "Ich bin um sechs aufgestanden."}], "tr": "我六点起的床。", "start": 15.518, "end": 19.779, "hold": 1.0}, {"parts": [{"zh": "睡着，也用"}, {"de": "sein："}, {"de": "Das Kind ist eingeschlafen."}], "tr": "孩子睡着了。", "start": 20.979, "end": 24.839, "hold": 1.0}], "start": 15.518}, {"heading": "两个特别的词", "blocks": [{"type": "pair", "cue": 0, "ja": "Wir **sind** zu Hause **geblieben**.", "zh": "我们待在家里了。"}, {"type": "pair", "cue": 1, "ja": "Ich **bin** in Wien **gewesen**.", "zh": "我去过维也纳。"}], "cues": [{"parts": [{"de": "bleiben"}, {"zh": "，也用"}, {"de": "sein："}, {"de": "Wir sind zu Hause geblieben."}], "tr": "我们待在家里了。", "start": 26.289, "end": 29.754, "hold": 1.0}, {"parts": [{"de": "sein"}, {"zh": "自己，也用"}, {"de": "sein："}, {"de": "Ich bin in Wien gewesen."}], "tr": "我去过维也纳。", "start": 30.954, "end": 35.224, "hold": 1.0}], "start": 26.289}, {"heading": "易错点：去别处别用 haben", "blocks": [{"type": "wrong", "cue": 0, "ja": "Ich **habe** nach Berlin gefahren."}, {"type": "right", "cue": 1, "ja": "Ich **bin** nach Berlin gefahren.", "zh": "我去了柏林。"}], "cues": [{"parts": [{"zh": "去了别处，不能用"}, {"de": "haben。"}], "start": 36.674, "end": 39.023, "hold": 0.2}, {"parts": [{"zh": "主语是我，用"}, {"de": "bin："}, {"de": "Ich bin nach Berlin gefahren."}], "tr": "我去了柏林。", "start": 39.373, "end": 43.646, "hold": 1.0}], "start": 36.674}, {"heading": "小练习", "blocks": [{"type": "example", "cue": 0, "ja": "Anna _____ gestern gekommen."}, {"type": "options", "cue": 1, "items": ["A　ist", "B　hat"], "answer": 0, "answerCue": 2}, {"type": "right", "cue": 3, "ja": "Anna **ist** gestern gekommen.", "zh": "安娜昨天来了。"}], "cues": [{"parts": [{"de": "Anna ... gestern gekommen."}], "start": 45.096, "end": 46.947, "hold": 0.2}, {"parts": [{"zh": "该选哪一个？"}], "pause": 2.5, "start": 47.297, "end": 48.301, "hold": 0.2}, {"parts": [{"zh": "答案是A，来，也是换了地方，用"}, {"de": "ist"}], "pause": 0.35, "start": 50.801, "end": 54.421, "hold": 0.2}, {"parts": [{"de": "Anna ist gestern gekommen."}], "tr": "安娜昨天来了。", "start": 54.771, "end": 56.579, "hold": 1.0}], "start": 45.096}, {"heading": "这些情况用 sein", "blocks": [{"type": "list", "cue": 0, "items": ["去别处：gefahren、gegangen", "状态变了：aufgestanden", "bleiben、sein 也一样"]}], "cues": [{"parts": [{"zh": "其他动词，大多用"}, {"de": "haben。"}], "start": 58.029, "end": 60.512, "hold": 0.2}], "start": 58.029}], "total": 61.112};
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+// {漢字|かな} -> 注音；**文字** -> 强调
+const fmt = s => esc(s).replace(/\{([^|{}]+)\|([^{}]+)\}/g, "<ruby>$1<rt>$2</rt></ruby>").replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+const ja = s => `<div class="ja" lang="de">${fmt(s)}</div>`;
+const zh = s => s ? `<div class="zh">${fmt(s)}</div>` : "";
+const mark = {wrong: "✗ ", right: "✓ "};
+function block(b) {
+  if (b.type === "hero") return `<div class="hero">${ja(b.ja)}${zh(b.zh)}</div>`;
+  if (b.type === "chips") return `<div class="chips"${b.ja ? ' lang="de"' : ""}>${b.items.map(x => `<span>${fmt(x)}</span>`).join("")}</div>`;
+  if (b.type === "formula") return `<div class="formula"><span>${fmt(b.left)}</span><i>+</i><span lang="de">${fmt(b.right)}</span></div>`;
+  if (b.type === "list") return `<div class="list" lang="de">${b.items.map((x, i) => `<div><i>${i + 1}</i>${fmt(x)}</div>`).join("")}</div>`;
+  if (b.type === "options") return `<div class="options" lang="de">${b.items.map(x => `<div>${fmt(x)}</div>`).join("")}</div>`;
+  if (["example", "pair", "wrong", "right"].includes(b.type)) return `<div class="card ${b.type}">${ja((mark[b.type] || "") + b.ja)}${zh(b.zh)}</div>`;
+  throw new Error("未知的 block 类型: " + b.type);
+}
+const $ = id => document.getElementById(id);
+$("title").innerHTML = fmt(DATA.title); $("tag").textContent = DATA.tag;
+const items = [];
+DATA.slides.forEach(s => {
+  const el = document.createElement("section");
+  el.className = "slide"; el.innerHTML = `<h2>${fmt(s.heading)}</h2>`;
+  s.blocks.forEach(b => {
+    const w = document.createElement("div"); w.innerHTML = block(b); el.append(w);
+    items.push({el: w, at: s.cues[b.cue].start, ok: b.type === "options" ? w.querySelectorAll(".options div")[b.answer] : null,
+                okAt: b.type === "options" ? s.cues[b.answerCue].start : 0});
+  });
+  $("slides").append(el); s.el = el;
+});
+const FADE = 0.4;
+// 返回画面状态签名；签名不变就说明画面不变，采集时可复用上一帧
+function render(t) {
+  let cur = 0;
+  DATA.slides.forEach((s, i) => { if (t >= s.start) cur = i; });
+  DATA.slides.forEach((s, i) => s.el.style.display = i === cur ? "flex" : "none");
+  const p = Math.floor(t) / DATA.total;
+  $("bar").style.width = p * 100 + "%";
+  $("no").textContent = `${cur + 1} / ${DATA.slides.length}`;
+  const sig = [cur, p];
+  items.forEach(x => {
+    const o = Math.min(1, Math.max(0, (t - x.at) / FADE));
+    x.el.style.opacity = o; x.el.style.transform = `translateY(${(1 - o) * 16}px)`;
+    if (x.ok) x.ok.classList.toggle("ok", t >= x.okAt);
+    sig.push(o.toFixed(3), x.ok && t >= x.okAt ? 1 : 0);
+  });
+  return sig.join();
+}
+// 返回放不下的页；内容区为 x 90～1830、y 165～855，下方留给字幕
+function check() {
+  const bad = [];
+  DATA.slides.forEach((s, i) => {
+    render(s.cues[s.cues.length - 1].end);
+    const out = [...s.el.querySelectorAll("*")].some(e => {
+      const r = e.getBoundingClientRect();
+      return r.width && (r.left < 89 || r.right > 1831 || r.top < 164 || r.bottom > 856);
+    });
+    if (out) bad.push(`第 ${i + 1} 页「${s.heading}」`);
+  });
+  return bad;
+}
+render(0);
+if (!location.hash.includes("capture")) {
+  const t0 = performance.now();
+  (function tick() { render(Math.min(DATA.total, (performance.now() - t0) / 1000)); requestAnimationFrame(tick); })();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "key": "23c5dae099db",
+  "total": 52.114,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.477,
+      "text": "A1语法：Trennbare Verben"
+    },
+    {
+      "start": 2.827,
+      "end": 5.81,
+      "text": "有些动词会分开，前缀跑到句尾。"
+    },
+    {
+      "start": 6.41,
+      "end": 9.4,
+      "text": "起床，aufstehen：Ich stehe um sieben auf."
+    },
+    {
+      "start": 10.6,
+      "end": 13.804,
+      "text": "买东西，einkaufen：Heute kaufe ich ein."
+    },
+    {
+      "start": 15.254,
+      "end": 18.499,
+      "text": "开始，anfangen：Der Film fängt jetzt an."
+    },
+    {
+      "start": 19.699,
+      "end": 22.705,
+      "text": "问句，前缀也在句尾：Kommst du mit?"
+    },
+    {
+      "start": 24.155,
+      "end": 28.194,
+      "text": "有können时，写在一起：Ich kann nicht mitkommen."
+    },
+    {
+      "start": 29.644,
+      "end": 31.62,
+      "text": "前缀还连在动词前面。"
+    },
+    {
+      "start": 31.97,
+      "end": 35.232,
+      "text": "auf要放到最后：Ich stehe um acht auf."
+    },
+    {
+      "start": 36.682,
+      "end": 38.028,
+      "text": "Er ... heute ein."
+    },
+    {
+      "start": 38.378,
+      "end": 39.377,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 41.877,
+      "end": 45.91,
+      "text": "答案是A，ein已经在句尾，这里用kauft"
+    },
+    {
+      "start": 46.26,
+      "end": 47.614,
+      "text": "Er kauft heute ein."
+    },
+    {
+      "start": 49.064,
+      "end": 51.514,
+      "text": "说到句尾，别忘了补上前缀。"
+    }
+  ]
+}

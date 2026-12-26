@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.58,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Nicht oder kein
+Dialogue: 0,0:00:02.72,0:00:06.16,Main,,0,0,0,,{\fnMicrosoft YaHei}两个词都表示否定，要看否定的是什么。
+Dialogue: 0,0:00:06.56,0:00:11.76,Main,,0,0,0,,{\fnMicrosoft YaHei}名词前没有{\fnSegoe UI}das{\fnMicrosoft YaHei}，用{\fnSegoe UI}kein：{\fnSegoe UI}Ich habe kein Auto.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我没有车。
+Dialogue: 0,0:00:11.96,0:00:17.01,Main,,0,0,0,,{\fnMicrosoft YaHei}阳性第四格，用{\fnSegoe UI}keinen：{\fnSegoe UI}Ich trinke keinen Kaffee.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我不喝咖啡 · der Kaffee
+Dialogue: 0,0:00:17.46,0:00:22.08,Main,,0,0,0,,{\fnMicrosoft YaHei}否定动作，用{\fnSegoe UI}nicht：{\fnSegoe UI}Ich arbeite heute nicht.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我今天不上班。
+Dialogue: 0,0:00:22.28,0:00:27.62,Main,,0,0,0,,{\fnMicrosoft YaHei}名词前有{\fnSegoe UI}das{\fnMicrosoft YaHei}，也用{\fnSegoe UI}nicht：{\fnSegoe UI}Ich kaufe das Buch nicht.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我不买这本书。
+Dialogue: 0,0:00:28.07,0:00:31.88,Main,,0,0,0,,{\fnMicrosoft YaHei}放在形容词前面：{\fnSegoe UI}Das ist nicht gut.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这不好。
+Dialogue: 0,0:00:32.34,0:00:35.38,Main,,0,0,0,,{\fnSegoe UI}Hund{\fnMicrosoft YaHei}是名词，前面不能这样用。
+Dialogue: 0,0:00:35.53,0:00:40.22,Main,,0,0,0,,{\fnMicrosoft YaHei}否定名词，用{\fnSegoe UI}keinen：{\fnSegoe UI}Ich habe keinen Hund.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我没有狗 · der Hund
+Dialogue: 0,0:00:40.67,0:00:42.44,Main,,0,0,0,,{\fnSegoe UI}Anna ist ... müde.
+Dialogue: 0,0:00:42.59,0:00:43.79,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.09,0:00:50.00,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}müde{\fnMicrosoft YaHei}是形容词，用{\fnSegoe UI}nicht
+Dialogue: 0,0:00:50.15,0:00:52.65,Main,,0,0,0,,{\fnSegoe UI}Anna ist nicht müde.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜不累。
+Dialogue: 0,0:00:53.10,0:00:55.92,Main,,0,0,0,,{\fnMicrosoft YaHei}先看后面的词，再选否定词。

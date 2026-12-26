@@ -1,0 +1,23 @@
+{
+  "title": "Trennbare Verben",
+  "meaning": "一个动词，为什么分成两半？",
+  "hero": ["Heute **kaufe** ich **ein**.", "今天我去买东西。", "Trennbare Verben"],
+  "chips": "auf-stehen|ein-kaufen|mit-kommen",
+  "say": "有些动词会分开，前缀跑到句尾。",
+  "slides": [
+    ["前缀放到句尾",
+      ["p", "Ich **stehe** um sieben **auf**.", "我七点起床。", "起床，[aufstehen]：[]"],
+      ["p", "Heute **kaufe** ich **ein**.", "今天我去买东西。", "买东西，[einkaufen]：[]"]],
+    ["别的句子也一样",
+      ["p", "Der Film **fängt** jetzt **an**.", "电影现在开始。", "开始，[anfangen]：[]"],
+      ["p", "**Kommst** du **mit**?", "你一起来吗？", "问句，前缀也在句尾：[]"]],
+    ["和 können 连用，不分开",
+      ["p", "Ich kann nicht **mitkommen**.", "我不能一起去。", "有[können]时，写在一起：[]"]],
+    ["易错点：前缀没分开",
+      ["w", "Ich **aufstehe** um acht.", "前缀还连在动词前面。"],
+      ["r", "Ich **stehe** um acht **auf**.", "我八点起床。", "[auf]要放到最后：[]"]]
+  ],
+  "quiz": ["Er （） heute ein.", "他今天去买东西。", "kauft", "einkauft", "A", "[ein]已经在句尾，这里用[kauft]"],
+  "ending": ["动词第二位，前缀在句尾",
+    {"show": "list", "items": ["aufstehen → ich stehe auf", "einkaufen → ich kaufe ein", "können + 原形：不分开"], "say": "说到句尾，别忘了补上前缀。"}]
+}

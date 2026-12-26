@@ -1,0 +1,23 @@
+{
+  "title": "Es gibt",
+  "meaning": "“这里有……”，不用 haben",
+  "hero": ["Hier **gibt es** ein Café.", "这里有一家咖啡馆 · das Café", "Es gibt"],
+  "chips": "es gibt|gibt es …?",
+  "say": "说某个地方有什么，用[es gibt]。",
+  "slides": [
+    ["某个地方有什么",
+      ["p", "Hier **gibt es** ein Café.", "这里有一家咖啡馆。", "说这里有什么：[]"],
+      ["p", "**Gibt es** hier **einen** Park?", "这里有公园吗？· der Park", "后面用第四格[einen]：[]"]],
+    ["复数也不变",
+      ["p", "Hier **gibt es** viele Autos.", "这里有很多车 · das Auto", "复数，也用[gibt]：[]"],
+      ["p", "Hier **gibt es** keinen Bus.", "这里没有公交车 · der Bus", "说没有，用[keinen]：[]"]],
+    ["某个人有：用 haben",
+      ["p", "Anna **hat** ein Auto.", "安娜有一辆车。", "人有什么，才用[haben]：[]"]],
+    ["易错点：动词不变复数",
+      ["w", "Hier **geben** es viele Hotels.", "复数，也不能用[geben]。"],
+      ["r", "Hier **gibt** es viele Hotels.", "这里有很多酒店 · das Hotel", "单数复数，都用[gibt]：[]"]]
+  ],
+  "quiz": ["Es gibt hier （） Supermarkt.", "这里有一家超市 · der Supermarkt", "ein", "einen", "B", "[Supermarkt]是阳性，用[einen]"],
+  "ending": ["es gibt 的用法",
+    {"show": "list", "items": ["es gibt + 第四格", "单数、复数：都用 gibt", "某人有：用 haben"], "say": "地方有什么，就说[es gibt]。"}]
+}

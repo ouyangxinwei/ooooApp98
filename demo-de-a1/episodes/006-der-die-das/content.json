@@ -1,0 +1,24 @@
+{
+  "title": "Der, die, das",
+  "meaning": "名词分三种性，冠词要一起记",
+  "hero": ["**Der** Tisch ist neu.", "桌子是新的。", "Der, die, das"],
+  "chips": "der 阳性|die 阴性|das 中性",
+  "say": "德语名词分三种性，每种冠词都不同。",
+  "slides": [
+    ["阳性 der，阴性 die",
+      ["p", "**Der** Tisch ist neu.", "桌子是新的。", "阳性，用[der]：[]"],
+      ["p", "**Die** Lampe ist alt.", "灯是旧的。", "阴性，用[die]：[]"]],
+    ["中性 das，名词都大写",
+      ["p", "**Das** Buch ist gut.", "这本书很好。", "中性，用[das]：[]"],
+      ["p", "Das **Haus** ist groß.", "这座房子很大。", "名词首字母，都要大写：[]"]],
+    ["有些词，看词尾就知道",
+      ["p", "**Die** Wohnung ist klein.", "这套房子很小。", "像[Wohnung]这样结尾，用[die]：[]"],
+      ["p", "**Das** Mädchen ist nett.", "这个女孩人很好。", "像[Mädchen]这样结尾，用[das]：[]"]],
+    ["易错点：别只背名词",
+      ["w", "**Die** Stuhl ist alt.", "[Stuhl]是阳性，不能用[die]。"],
+      ["r", "**Der** Stuhl ist alt.", "椅子是旧的。", "阳性，要用[der]：[]"]]
+  ],
+  "quiz": ["（） Zeitung ist neu.", "这份报纸是新的。", "Die", "Das", "A", "词尾和[Wohnung]一样，用[die]"],
+  "ending": ["冠词要和名词一起记",
+    {"show": "list", "items": ["der Tisch · 阳性", "die Lampe · 阴性", "das Buch · 中性"], "say": "背单词时，连冠词一起背。"}]
+}

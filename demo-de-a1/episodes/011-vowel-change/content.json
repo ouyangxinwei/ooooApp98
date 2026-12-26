@@ -1,0 +1,24 @@
+{
+  "title": "Verben mit Vokalwechsel",
+  "meaning": "你和他，动词的元音会变",
+  "hero": ["Er **spricht** Deutsch.", "他说德语 · das Deutsch", "Verben mit Vokalwechsel"],
+  "chips": "e → i|e → ie|a → ä",
+  "say": "有些动词，除了词尾，元音也要变。",
+  "slides": [
+    ["e 变成 i",
+      ["p", "Ich **spreche** Deutsch.", "我说德语。", "我，元音不变：[]"],
+      ["p", "Er **spricht** Deutsch.", "他说德语。", "他，元音变了：[]"]],
+    ["再看两个 e 的动词",
+      ["p", "Du **liest** viel.", "你读很多书。", "读，[lesen]变成[liest]：[]"],
+      ["p", "Anna **isst** Brot.", "安娜吃面包 · das Brot", "吃，[essen]变成[isst]：[]"]],
+    ["a 变成 ä",
+      ["p", "Du **fährst** nach Berlin.", "你坐车去柏林。", "[fahren]变成[fährst]：[]"],
+      ["p", "Er **schläft** lange.", "他睡很久。", "[schlafen]变成[schläft]：[]"]],
+    ["易错点：忘了变元音",
+      ["w", "Er **fahrt** nach Köln.", "只加了词尾，元音没有变。"],
+      ["r", "Er **fährt** nach Köln.", "他坐车去科隆。", "他，要用[fährt]：[]"]]
+  ],
+  "quiz": ["Du （） gut.", "你睡得好。", "schlafst", "schläfst", "B", "主语是[du]，元音也要变"],
+  "ending": ["只有 du 和 er / sie / es 变",
+    {"show": "list", "items": ["ich spreche · er spricht", "ich fahre · er fährt", "wir、ihr、sie：元音不变"], "say": "遇到你、他、她，就要想到变元音。"}]
+}

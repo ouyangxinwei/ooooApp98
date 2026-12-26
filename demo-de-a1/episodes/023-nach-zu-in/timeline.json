@@ -1,0 +1,81 @@
+{
+  "key": "82c4759523e9",
+  "total": 59.096,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.816,
+      "text": "A1语法：Nach, zu, in"
+    },
+    {
+      "start": 3.166,
+      "end": 5.301,
+      "text": "都是“去”，要看去的是哪里。"
+    },
+    {
+      "start": 5.901,
+      "end": 9.387,
+      "text": "去城市，用nach：Ich fahre nach Berlin."
+    },
+    {
+      "start": 10.587,
+      "end": 14.372,
+      "text": "多数国家，也用nach：Wir fahren nach China."
+    },
+    {
+      "start": 15.822,
+      "end": 19.144,
+      "text": "去某人那里，用zu：Ich gehe zu Anna."
+    },
+    {
+      "start": 20.344,
+      "end": 24.129,
+      "text": "国名带冠词，用in：Er fährt in die Schweiz."
+    },
+    {
+      "start": 25.579,
+      "end": 28.91,
+      "text": "回家，固定用nach：Ich gehe nach Hause."
+    },
+    {
+      "start": 30.11,
+      "end": 33.272,
+      "text": "在家，固定用zu：Ich bin zu Hause."
+    },
+    {
+      "start": 34.722,
+      "end": 36.818,
+      "text": "去城市，不能用zu。"
+    },
+    {
+      "start": 37.168,
+      "end": 40.69,
+      "text": "城市前面，用nach：Ich fahre nach Köln."
+    },
+    {
+      "start": 42.14,
+      "end": 44.764,
+      "text": "Ich bleibe heute ... Hause."
+    },
+    {
+      "start": 45.114,
+      "end": 46.117,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 48.617,
+      "end": 52.343,
+      "text": "答案是B，是在家，不是回家，用zu"
+    },
+    {
+      "start": 52.693,
+      "end": 54.421,
+      "text": "Ich bleibe heute zu Hause."
+    },
+    {
+      "start": 55.871,
+      "end": 58.496,
+      "text": "回家和在家，整个短语一起记。"
+    }
+  ]
+}

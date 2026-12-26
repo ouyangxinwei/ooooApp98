@@ -1,0 +1,24 @@
+{
+  "title": "Aus, von, seit",
+  "meaning": "三个常用词，后面都用第三格",
+  "hero": ["Ich komme **aus** China.", "我来自中国。", "Aus, von, seit"],
+  "chips": "aus 来自|von 从|seit 自从",
+  "say": "这三个词后面，都用第三格。",
+  "slides": [
+    ["aus：来自某国、某城",
+      ["p", "Ich komme **aus** China.", "我来自中国。", "来自哪里，用[aus]：[]"],
+      ["p", "Er kommt **aus der** Schweiz.", "他来自瑞士 · die Schweiz", "国名带冠词，用第三格：[]"]],
+    ["von：从某人那里",
+      ["p", "Ich komme **vom** Arzt.", "我从医生那里来 · der Arzt", "[von dem]缩成[vom]：[]"],
+      ["p", "Der Brief ist **von** Anna.", "这封信是安娜写来的。", "谁写来的，用[von]：[]"]],
+    ["seit：从过去到现在",
+      ["p", "Ich wohne **seit** Mai hier.", "我从五月起住在这里 · der Mai", "到现在还是，用[seit]：[]"],
+      ["p", "Er ist **seit einem** Jahr hier.", "他来这里一年了 · das Jahr", "动词要用现在时：[]"]],
+    ["易错点：aus 后面别用 die",
+      ["w", "Er kommt aus **die** Türkei.", "[aus]后面，不能用[die]。"],
+      ["r", "Er kommt aus **der** Türkei.", "他来自土耳其 · die Türkei", "阴性第三格，用[der]：[]"]]
+  ],
+  "quiz": ["Ich wohne （） einem Jahr hier.", "我在这里住了一年了 · das Jahr", "aus", "seit", "B", "从过去到现在，用[seit]"],
+  "ending": ["后面都用第三格",
+    {"show": "list", "items": ["aus：来自某国、某城", "von：从某人那里", "seit：从过去到现在"], "say": "用[seit]的时候，动词还是现在时。"}]
+}

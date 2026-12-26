@@ -1,0 +1,24 @@
+{
+  "title": "Mir und dir",
+  "meaning": "“帮我、谢谢你”，用第三格",
+  "hero": ["Wie geht es **dir**?", "你好吗？", "Mir und dir"],
+  "chips": "ich → mir|du → dir|Sie → Ihnen",
+  "say": "有些动词后面，代词要用第三格。",
+  "slides": [
+    ["问候",
+      ["p", "Wie geht es **dir**?", "你好吗？", "问熟人，用[dir]：[]"],
+      ["p", "Wie geht es **Ihnen**?", "您好吗？", "问您，用[Ihnen]：[]"]],
+    ["帮助和感谢",
+      ["p", "Kannst du **mir** helfen?", "你能帮我吗？", "帮我，用[mir]：[]"],
+      ["p", "Ich danke **dir**.", "我谢谢你。", "谢谢你，用[dir]：[]"]],
+    ["他 ihm，她 ihr",
+      ["p", "Ich helfe **ihm**.", "我帮他。", "他，用[ihm]：[]"],
+      ["p", "Das Buch gefällt **ihr**.", "她喜欢这本书。", "她喜欢，用[ihr]：[]"]],
+    ["易错点：helfen 后面",
+      ["w", "Ich helfe **dich**.", "[helfen]后面，不能用第四格。"],
+      ["r", "Ich helfe **dir**.", "我帮你。", "第三格，用[dir]：[]"]]
+  ],
+  "quiz": ["Das Buch gefällt （）.", "我喜欢这本书。", "mich", "mir", "B", "[gefallen]后面，用第三格[mir]"],
+  "ending": ["第三格代词",
+    {"show": "list", "items": ["ich → mir · du → dir", "er → ihm · sie → ihr", "Sie → Ihnen"], "say": "这几个动词，和第三格一起记。"}]
+}

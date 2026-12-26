@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.68,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Trennbare Verben
+Dialogue: 0,0:00:02.83,0:00:06.01,Main,,0,0,0,,{\fnMicrosoft YaHei}有些动词会分开，前缀跑到句尾。
+Dialogue: 0,0:00:06.41,0:00:10.40,Main,,0,0,0,,{\fnMicrosoft YaHei}起床，{\fnSegoe UI}aufstehen：{\fnSegoe UI}Ich stehe um sieben auf.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我七点起床。
+Dialogue: 0,0:00:10.60,0:00:14.80,Main,,0,0,0,,{\fnMicrosoft YaHei}买东西，{\fnSegoe UI}einkaufen：{\fnSegoe UI}Heute kaufe ich ein.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}今天我去买东西。
+Dialogue: 0,0:00:15.25,0:00:19.50,Main,,0,0,0,,{\fnMicrosoft YaHei}开始，{\fnSegoe UI}anfangen：{\fnSegoe UI}Der Film fängt jetzt an.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}电影现在开始。
+Dialogue: 0,0:00:19.70,0:00:23.70,Main,,0,0,0,,{\fnMicrosoft YaHei}问句，前缀也在句尾：{\fnSegoe UI}Kommst du mit?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你一起来吗？
+Dialogue: 0,0:00:24.16,0:00:29.19,Main,,0,0,0,,{\fnMicrosoft YaHei}有{\fnSegoe UI}können{\fnMicrosoft YaHei}时，写在一起：{\fnSegoe UI}Ich kann nicht mitkommen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我不能一起去。
+Dialogue: 0,0:00:29.64,0:00:31.82,Main,,0,0,0,,{\fnMicrosoft YaHei}前缀还连在动词前面。
+Dialogue: 0,0:00:31.97,0:00:36.23,Main,,0,0,0,,{\fnSegoe UI}auf{\fnMicrosoft YaHei}要放到最后：{\fnSegoe UI}Ich stehe um acht auf.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我八点起床。
+Dialogue: 0,0:00:36.68,0:00:38.23,Main,,0,0,0,,{\fnSegoe UI}Er ... heute ein.
+Dialogue: 0,0:00:38.38,0:00:39.58,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:41.88,0:00:46.11,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}ein{\fnMicrosoft YaHei}已经在句尾，这里用{\fnSegoe UI}kauft
+Dialogue: 0,0:00:46.26,0:00:48.61,Main,,0,0,0,,{\fnSegoe UI}Er kauft heute ein.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他今天去买东西。
+Dialogue: 0,0:00:49.06,0:00:51.71,Main,,0,0,0,,{\fnMicrosoft YaHei}说到句尾，别忘了补上前缀。

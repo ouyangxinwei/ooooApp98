@@ -1,0 +1,76 @@
+{
+  "key": "1727b064ec08",
+  "total": 55.689,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 1.962,
+      "text": "A1语法：Es gibt"
+    },
+    {
+      "start": 2.312,
+      "end": 5.14,
+      "text": "说某个地方有什么，用es gibt。"
+    },
+    {
+      "start": 5.74,
+      "end": 8.496,
+      "text": "说这里有什么：Hier gibt es ein Café."
+    },
+    {
+      "start": 9.696,
+      "end": 13.232,
+      "text": "后面用第四格einen：Gibt es hier einen Park?"
+    },
+    {
+      "start": 14.682,
+      "end": 18.433,
+      "text": "复数，也用gibt：Hier gibt es viele Autos."
+    },
+    {
+      "start": 19.633,
+      "end": 23.303,
+      "text": "说没有，用keinen：Hier gibt es keinen Bus."
+    },
+    {
+      "start": 24.753,
+      "end": 28.576,
+      "text": "人有什么，才用haben：Anna hat ein Auto."
+    },
+    {
+      "start": 30.026,
+      "end": 32.208,
+      "text": "复数，也不能用geben。"
+    },
+    {
+      "start": 32.558,
+      "end": 36.654,
+      "text": "单数复数，都用gibt：Hier gibt es viele Hotels."
+    },
+    {
+      "start": 38.104,
+      "end": 40.882,
+      "text": "Es gibt hier ... Supermarkt."
+    },
+    {
+      "start": 41.232,
+      "end": 42.236,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.736,
+      "end": 48.697,
+      "text": "答案是B，Supermarkt是阳性，用einen"
+    },
+    {
+      "start": 49.047,
+      "end": 51.144,
+      "text": "Es gibt hier einen Supermarkt."
+    },
+    {
+      "start": 52.594,
+      "end": 55.089,
+      "text": "地方有什么，就说es gibt。"
+    }
+  ]
+}

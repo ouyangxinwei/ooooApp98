@@ -1,0 +1,24 @@
+{
+  "title": "Wie spät ist es?",
+  "meaning": "三点半，为什么说“半四”？",
+  "hero": ["Es ist **halb vier**.", "现在三点半。", "Wie spät ist es?"],
+  "chips": "halb 半|nach 过|vor 差",
+  "say": "德语说几点半，要看下一个钟点。",
+  "slides": [
+    ["问时间，说整点",
+      ["p", "**Wie spät** ist es?", "现在几点？", "问时间：[]"],
+      ["p", "Es ist **drei Uhr**.", "现在三点 · die Uhr", "三点整：[]"]],
+    ["几点半：说下一个钟点",
+      ["p", "Es ist **halb vier**.", "现在三点半。", "三点半，要说四：[]"],
+      ["p", "Es ist **halb acht**.", "现在七点半。", "七点半，要说八：[]"]],
+    ["nach 是过，vor 是差",
+      ["p", "Es ist **zehn nach zwei**.", "现在两点十分。", "两点过十分：[]"],
+      ["p", "Es ist **fünf vor neun**.", "现在差五分九点。", "差五分九点：[]"]],
+    ["易错点：一点钟",
+      ["w", "Es ist **eins** Uhr.", "后面有[Uhr]，不能用[eins]。"],
+      ["r", "Es ist **ein** Uhr.", "现在一点。", "要去掉 S：[]"]]
+  ],
+  "quiz": ["17:30 Uhr: Es ist （）.", "17 点 30 分：现在五点半。", "halb sechs", "halb fünf", "A", "五点半，要说下一个钟点，六"],
+  "ending": ["说时间的三个词",
+    {"show": "list", "items": ["halb + 下一个钟点", "nach：过了几分", "vor：还差几分"], "say": "听到[halb]，记得减半个小时。"}]
+}

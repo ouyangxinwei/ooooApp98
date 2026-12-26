@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.02,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Nach, zu, in
+Dialogue: 0,0:00:03.17,0:00:05.50,Main,,0,0,0,,{\fnMicrosoft YaHei}都是“去”，要看去的是哪里。
+Dialogue: 0,0:00:05.90,0:00:10.39,Main,,0,0,0,,{\fnMicrosoft YaHei}去城市，用{\fnSegoe UI}nach：{\fnSegoe UI}Ich fahre nach Berlin.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去柏林。
+Dialogue: 0,0:00:10.59,0:00:15.37,Main,,0,0,0,,{\fnMicrosoft YaHei}多数国家，也用{\fnSegoe UI}nach：{\fnSegoe UI}Wir fahren nach China.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们去中国。
+Dialogue: 0,0:00:15.82,0:00:20.14,Main,,0,0,0,,{\fnMicrosoft YaHei}去某人那里，用{\fnSegoe UI}zu：{\fnSegoe UI}Ich gehe zu Anna.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去安娜那里。
+Dialogue: 0,0:00:20.34,0:00:25.13,Main,,0,0,0,,{\fnMicrosoft YaHei}国名带冠词，用{\fnSegoe UI}in：{\fnSegoe UI}Er fährt in die Schweiz.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他去瑞士 · die Schweiz
+Dialogue: 0,0:00:25.58,0:00:29.91,Main,,0,0,0,,{\fnMicrosoft YaHei}回家，固定用{\fnSegoe UI}nach：{\fnSegoe UI}Ich gehe nach Hause.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我回家 · das Haus
+Dialogue: 0,0:00:30.11,0:00:34.27,Main,,0,0,0,,{\fnMicrosoft YaHei}在家，固定用{\fnSegoe UI}zu：{\fnSegoe UI}Ich bin zu Hause.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在家。
+Dialogue: 0,0:00:34.72,0:00:37.02,Main,,0,0,0,,{\fnMicrosoft YaHei}去城市，不能用{\fnSegoe UI}zu。
+Dialogue: 0,0:00:37.17,0:00:41.69,Main,,0,0,0,,{\fnMicrosoft YaHei}城市前面，用{\fnSegoe UI}nach：{\fnSegoe UI}Ich fahre nach Köln.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去科隆。
+Dialogue: 0,0:00:42.14,0:00:44.96,Main,,0,0,0,,{\fnSegoe UI}Ich bleibe heute ... Hause.
+Dialogue: 0,0:00:45.11,0:00:46.32,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.62,0:00:52.54,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，是在家，不是回家，用{\fnSegoe UI}zu
+Dialogue: 0,0:00:52.69,0:00:55.42,Main,,0,0,0,,{\fnSegoe UI}Ich bleibe heute zu Hause.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我今天待在家里。
+Dialogue: 0,0:00:55.87,0:00:58.70,Main,,0,0,0,,{\fnMicrosoft YaHei}回家和在家，整个短语一起记。

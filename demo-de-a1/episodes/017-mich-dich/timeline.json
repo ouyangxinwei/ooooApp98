@@ -1,0 +1,81 @@
+{
+  "key": "e4235af17559",
+  "total": 59.839,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.161,
+      "text": "A1语法：Mich und dich"
+    },
+    {
+      "start": 2.511,
+      "end": 5.81,
+      "text": "代词放在动词后面作对象，也要变。"
+    },
+    {
+      "start": 6.41,
+      "end": 9.379,
+      "text": "你，du变成dich：Ich liebe dich."
+    },
+    {
+      "start": 10.579,
+      "end": 13.788,
+      "text": "我，ich变成mich：Rufst du mich an?"
+    },
+    {
+      "start": 15.238,
+      "end": 18.274,
+      "text": "他，er变成ihn：Ich sehe ihn."
+    },
+    {
+      "start": 19.474,
+      "end": 22.004,
+      "text": "她，还是sie：Ich sehe sie."
+    },
+    {
+      "start": 23.454,
+      "end": 28.266,
+      "text": "阳性的东西，也用ihn：Der Tisch? Ich kaufe ihn."
+    },
+    {
+      "start": 29.466,
+      "end": 32.997,
+      "text": "für后面，也用第四格：Das ist für dich."
+    },
+    {
+      "start": 34.447,
+      "end": 36.777,
+      "text": "für后面，不能用ich。"
+    },
+    {
+      "start": 37.127,
+      "end": 40.021,
+      "text": "第四格，用mich：Das ist für mich."
+    },
+    {
+      "start": 41.471,
+      "end": 44.523,
+      "text": "Der Stuhl ist gut. Ich kaufe ...."
+    },
+    {
+      "start": 44.873,
+      "end": 45.873,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 48.373,
+      "end": 51.794,
+      "text": "答案是A，Stuhl是阳性，用ihn"
+    },
+    {
+      "start": 52.144,
+      "end": 55.443,
+      "text": "Der Stuhl ist gut. Ich kaufe ihn."
+    },
+    {
+      "start": 56.893,
+      "end": 59.239,
+      "text": "阳性的东西，也要用ihn。"
+    }
+  ]
+}

@@ -21,12 +21,12 @@
 - **012 Trennbare Verben**：前缀放到句尾（Ich stehe um sieben auf）；动词部分仍在第二位；和情态动词连用时不分开。
 - **013 Können und müssen**：情态动词在第二位，另一个动词用原形放句尾；ich 和 er 的形式相同，没有 -t；können 表示会、能，müssen 表示必须。
 - **014 Ich möchte**：点餐、购物时的客气说法；后面接第四格名词，或句尾放动词原形；ich möchte、er möchte 同形；möchte 是想要，mag 是喜欢。
-- **015 Der Imperativ**：对 du 去掉 -st 和 du（Komm!）；对 ihr 用原来的动词形式，不说 ihr；对 Sie 用动词加 Sie；加 bitte 更客气。
+- **015 Der Imperativ**：对 du 去掉 -st 和 du（Komm!），a → ä 的动词不变音（Fahr!）；对 ihr 用原来的动词形式，不说 ihr；对 Sie 用动词加 Sie；加 bitte 更客气。
 
 ## 04 代词与格
 - **016 Mein und dein**：我的 mein、你的 dein、他的 sein、她的 ihr；阴性和复数加 -e；词尾和 ein / kein 一样。
 - **017 Mich und dich**：第四格代词 mich、dich、ihn、sie、es；物品也按词性用 ihn / sie / es；für 后面用第四格。
-- **018 Mit dem, mit der**：mit 后面用第三格；der / das → dem，die → der；交通工具用 mit（mit dem Bus）。
+- **018 Mit dem, mit der**：mit 后面用第三格；der / das → dem，die → der；ein → einem，eine → einer；交通工具用 mit（mit dem Bus）。
 - **019 Mir und dir**：第三格代词 mir、dir、ihm、ihr、Ihnen；helfen、danken、gefallen 后面用第三格；Wie geht es dir / Ihnen?。
 - **020 Es gibt**：表示“某处有”，单数、复数都用 es gibt；后面用第四格；haben 表示某人拥有。
 

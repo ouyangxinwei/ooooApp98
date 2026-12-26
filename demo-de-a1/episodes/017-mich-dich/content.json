@@ -1,0 +1,24 @@
+{
+  "title": "Mich und dich",
+  "meaning": "“我爱你”的“你”，不用 du",
+  "hero": ["Ich liebe **dich**.", "我爱你。", "Mich und dich"],
+  "chips": "ich → mich|du → dich|er → ihn",
+  "say": "代词放在动词后面作对象，也要变。",
+  "slides": [
+    ["我 mich，你 dich",
+      ["p", "Ich liebe **dich**.", "我爱你。", "你，[du]变成[dich]：[]"],
+      ["p", "Rufst du **mich** an?", "你给我打电话吗？", "我，[ich]变成[mich]：[]"]],
+    ["他 ihn，她 sie",
+      ["p", "Ich sehe **ihn**.", "我看见他了。", "他，[er]变成[ihn]：[]"],
+      ["p", "Ich sehe **sie**.", "我看见她了。", "她，还是[sie]：[]"]],
+    ["东西和 für",
+      ["p", "Der Tisch? Ich kaufe **ihn**.", "这张桌子？我买。", "阳性的东西，也用[ihn]：[]"],
+      ["p", "Das ist **für dich**.", "这是给你的。", "[für]后面，也用第四格：[]"]],
+    ["易错点：für 后面别用 ich",
+      ["w", "Das ist für **ich**.", "[für]后面，不能用[ich]。"],
+      ["r", "Das ist für **mich**.", "这是给我的。", "第四格，用[mich]：[]"]]
+  ],
+  "quiz": ["Der Stuhl ist gut. Ich kaufe （）.", "这把椅子很好，我买。", "ihn", "es", "A", "[Stuhl]是阳性，用[ihn]"],
+  "ending": ["第四格代词",
+    {"show": "list", "items": ["ich → mich · du → dich", "er → ihn", "sie、es：不变"], "say": "阳性的东西，也要用[ihn]。"}]
+}

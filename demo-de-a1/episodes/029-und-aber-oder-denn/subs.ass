@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.64,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Und, aber, oder, denn
+Dialogue: 0,0:00:03.78,0:00:06.69,Main,,0,0,0,,{\fnMicrosoft YaHei}这四个词连接句子，不影响语序。
+Dialogue: 0,0:00:07.09,0:00:11.42,Main,,0,0,0,,{\fnMicrosoft YaHei}和，用{\fnSegoe UI}und：{\fnSegoe UI}Anna kocht und ich lese.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜做饭，我看书。
+Dialogue: 0,0:00:11.62,0:00:15.72,Main,,0,0,0,,{\fnMicrosoft YaHei}二选一，用{\fnSegoe UI}oder：{\fnSegoe UI}Kaffee oder Tee?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}咖啡还是茶？
+Dialogue: 0,0:00:16.17,0:00:21.17,Main,,0,0,0,,{\fnMicrosoft YaHei}但是，用{\fnSegoe UI}aber：{\fnSegoe UI}Ich bin müde, aber ich arbeite.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我累了，但是还在工作。
+Dialogue: 0,0:00:21.37,0:00:26.09,Main,,0,0,0,,{\fnMicrosoft YaHei}因为，用{\fnSegoe UI}denn：{\fnSegoe UI}Ich esse, denn ich habe Hunger.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在吃东西，因为我饿了 · der Hunger
+Dialogue: 0,0:00:26.54,0:00:31.26,Main,,0,0,0,,{\fnMicrosoft YaHei}问句，语序也不变：{\fnSegoe UI}Kommst du oder bleibst du hier?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你来，还是留在这里？
+Dialogue: 0,0:00:31.72,0:00:34.54,Main,,0,0,0,,{\fnSegoe UI}denn{\fnMicrosoft YaHei}不占位置，语序不该变。
+Dialogue: 0,0:00:34.69,0:00:40.18,Main,,0,0,0,,{\fnSegoe UI}denn{\fnMicrosoft YaHei}后面，先放主语：{\fnSegoe UI}Ich trinke, denn ich habe Durst.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我在喝水，因为我渴了 · der Durst
+Dialogue: 0,0:00:40.63,0:00:42.28,Main,,0,0,0,,{\fnSegoe UI}Ich bin krank, aber ....
+Dialogue: 0,0:00:42.43,0:00:43.63,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.93,0:00:49.80,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}aber{\fnMicrosoft YaHei}不占位置，先放主语
+Dialogue: 0,0:00:49.95,0:00:53.24,Main,,0,0,0,,{\fnSegoe UI}Ich bin krank, aber ich arbeite.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我病了，但是还在工作。
+Dialogue: 0,0:00:53.70,0:00:56.31,Main,,0,0,0,,{\fnMicrosoft YaHei}加上连接词，后面照常说。

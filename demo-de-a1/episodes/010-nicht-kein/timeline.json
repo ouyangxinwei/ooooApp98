@@ -1,0 +1,76 @@
+{
+  "key": "177c2df0f347",
+  "total": 56.315,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.375,
+      "text": "A1语法：Nicht oder kein"
+    },
+    {
+      "start": 2.725,
+      "end": 5.961,
+      "text": "两个词都表示否定，要看否定的是什么。"
+    },
+    {
+      "start": 6.561,
+      "end": 10.757,
+      "text": "名词前没有das，用kein：Ich habe kein Auto."
+    },
+    {
+      "start": 11.957,
+      "end": 16.011,
+      "text": "阳性第四格，用keinen：Ich trinke keinen Kaffee."
+    },
+    {
+      "start": 17.461,
+      "end": 21.083,
+      "text": "否定动作，用nicht：Ich arbeite heute nicht."
+    },
+    {
+      "start": 22.283,
+      "end": 26.618,
+      "text": "名词前有das，也用nicht：Ich kaufe das Buch nicht."
+    },
+    {
+      "start": 28.068,
+      "end": 30.885,
+      "text": "放在形容词前面：Das ist nicht gut."
+    },
+    {
+      "start": 32.335,
+      "end": 35.177,
+      "text": "Hund是名词，前面不能这样用。"
+    },
+    {
+      "start": 35.527,
+      "end": 39.223,
+      "text": "否定名词，用keinen：Ich habe keinen Hund."
+    },
+    {
+      "start": 40.673,
+      "end": 42.237,
+      "text": "Anna ist ... müde."
+    },
+    {
+      "start": 42.587,
+      "end": 43.591,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.091,
+      "end": 49.797,
+      "text": "答案是A，müde是形容词，用nicht"
+    },
+    {
+      "start": 50.147,
+      "end": 51.649,
+      "text": "Anna ist nicht müde."
+    },
+    {
+      "start": 53.099,
+      "end": 55.715,
+      "text": "先看后面的词，再选否定词。"
+    }
+  ]
+}

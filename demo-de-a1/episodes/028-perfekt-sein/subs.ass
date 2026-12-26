@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.88,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Das Perfekt mit sein
+Dialogue: 0,0:00:03.03,0:00:05.71,Main,,0,0,0,,{\fnMicrosoft YaHei}去了别处，前面要用{\fnSegoe UI}sein。
+Dialogue: 0,0:00:06.11,0:00:10.66,Main,,0,0,0,,{\fnMicrosoft YaHei}坐车去，用{\fnSegoe UI}bin：{\fnSegoe UI}Ich bin nach Köln gefahren.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去了科隆。
+Dialogue: 0,0:00:10.86,0:00:15.07,Main,,0,0,0,,{\fnMicrosoft YaHei}走了，用{\fnSegoe UI}ist：{\fnSegoe UI}Er ist nach Hause gegangen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他回家了。
+Dialogue: 0,0:00:15.52,0:00:20.78,Main,,0,0,0,,{\fnMicrosoft YaHei}起床，也用{\fnSegoe UI}sein：{\fnSegoe UI}Ich bin um sechs aufgestanden.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我六点起的床。
+Dialogue: 0,0:00:20.98,0:00:25.84,Main,,0,0,0,,{\fnMicrosoft YaHei}睡着，也用{\fnSegoe UI}sein：{\fnSegoe UI}Das Kind ist eingeschlafen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}孩子睡着了。
+Dialogue: 0,0:00:26.29,0:00:30.75,Main,,0,0,0,,{\fnSegoe UI}bleiben{\fnMicrosoft YaHei}，也用{\fnSegoe UI}sein：{\fnSegoe UI}Wir sind zu Hause geblieben.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们待在家里了。
+Dialogue: 0,0:00:30.95,0:00:36.22,Main,,0,0,0,,{\fnSegoe UI}sein{\fnMicrosoft YaHei}自己，也用{\fnSegoe UI}sein：{\fnSegoe UI}Ich bin in Wien gewesen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去过维也纳。
+Dialogue: 0,0:00:36.67,0:00:39.22,Main,,0,0,0,,{\fnMicrosoft YaHei}去了别处，不能用{\fnSegoe UI}haben。
+Dialogue: 0,0:00:39.37,0:00:44.65,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是我，用{\fnSegoe UI}bin：{\fnSegoe UI}Ich bin nach Berlin gefahren.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我去了柏林。
+Dialogue: 0,0:00:45.10,0:00:47.15,Main,,0,0,0,,{\fnSegoe UI}Anna ... gestern gekommen.
+Dialogue: 0,0:00:47.30,0:00:48.50,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:50.80,0:00:54.62,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，来，也是换了地方，用{\fnSegoe UI}ist
+Dialogue: 0,0:00:54.77,0:00:57.58,Main,,0,0,0,,{\fnSegoe UI}Anna ist gestern gekommen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜昨天来了。
+Dialogue: 0,0:00:58.03,0:01:00.71,Main,,0,0,0,,{\fnMicrosoft YaHei}其他动词，大多用{\fnSegoe UI}haben。

@@ -1,0 +1,24 @@
+{
+  "title": "Nach, zu, in",
+  "meaning": "都是“去”，该用哪个词？",
+  "hero": ["Ich fahre **nach** Berlin.", "我去柏林。", "Nach, zu, in"],
+  "chips": "nach 城市|zu 人|in die …",
+  "say": "都是“去”，要看去的是哪里。",
+  "slides": [
+    ["城市、多数国家：nach",
+      ["p", "Ich fahre **nach** Berlin.", "我去柏林。", "去城市，用[nach]：[]"],
+      ["p", "Wir fahren **nach** China.", "我们去中国。", "多数国家，也用[nach]：[]"]],
+    ["zu 和 in die",
+      ["p", "Ich gehe **zu** Anna.", "我去安娜那里。", "去某人那里，用[zu]：[]"],
+      ["p", "Er fährt **in die** Schweiz.", "他去瑞士 · die Schweiz", "国名带冠词，用[in]：[]"]],
+    ["回家和在家",
+      ["p", "Ich gehe **nach Hause**.", "我回家 · das Haus", "回家，固定用[nach]：[]"],
+      ["p", "Ich bin **zu Hause**.", "我在家。", "在家，固定用[zu]：[]"]],
+    ["易错点：去城市别用 zu",
+      ["w", "Ich fahre **zu** Köln.", "去城市，不能用[zu]。"],
+      ["r", "Ich fahre **nach** Köln.", "我去科隆。", "城市前面，用[nach]：[]"]]
+  ],
+  "quiz": ["Ich bleibe heute （） Hause.", "我今天待在家里。", "nach", "zu", "B", "是在家，不是回家，用[zu]"],
+  "ending": ["看去的是哪里",
+    {"show": "list", "items": ["城市、多数国家：nach", "某人那里：zu", "回家 nach Hause · 在家 zu Hause"], "say": "回家和在家，整个短语一起记。"}]
+}

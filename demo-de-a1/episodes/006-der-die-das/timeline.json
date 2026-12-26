@@ -1,0 +1,81 @@
+{
+  "key": "ad5cc5fb3131",
+  "total": 61.093,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.752,
+      "text": "A1语法：Der, die, das"
+    },
+    {
+      "start": 3.102,
+      "end": 6.505,
+      "text": "德语名词分三种性，每种冠词都不同。"
+    },
+    {
+      "start": 7.105,
+      "end": 10.262,
+      "text": "阳性，用der：Der Tisch ist neu."
+    },
+    {
+      "start": 11.462,
+      "end": 14.566,
+      "text": "阴性，用die：Die Lampe ist alt."
+    },
+    {
+      "start": 16.016,
+      "end": 19.02,
+      "text": "中性，用das：Das Buch ist gut."
+    },
+    {
+      "start": 20.22,
+      "end": 24.046,
+      "text": "名词首字母，都要大写：Das Haus ist groß."
+    },
+    {
+      "start": 25.496,
+      "end": 30.102,
+      "text": "像Wohnung这样结尾，用die：Die Wohnung ist klein."
+    },
+    {
+      "start": 31.302,
+      "end": 36.226,
+      "text": "像Mädchen这样结尾，用das：Das Mädchen ist nett."
+    },
+    {
+      "start": 37.676,
+      "end": 40.439,
+      "text": "Stuhl是阳性，不能用die。"
+    },
+    {
+      "start": 40.789,
+      "end": 44.183,
+      "text": "阳性，要用der：Der Stuhl ist alt."
+    },
+    {
+      "start": 45.633,
+      "end": 46.892,
+      "text": "... Zeitung ist neu."
+    },
+    {
+      "start": 47.242,
+      "end": 48.242,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 50.742,
+      "end": 54.856,
+      "text": "答案是A，词尾和Wohnung一样，用die"
+    },
+    {
+      "start": 55.206,
+      "end": 56.661,
+      "text": "Die Zeitung ist neu."
+    },
+    {
+      "start": 58.111,
+      "end": 60.493,
+      "text": "背单词时，连冠词一起背。"
+    }
+  ]
+}

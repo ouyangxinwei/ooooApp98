@@ -1,6 +1,6 @@
 # demo-de-a1 · 德语 A1 语法短片
 
-中文讲解 + 德语例句，面向零基础学习者，共 30 条、6 期，每期 5 条，每条约 50～60 秒。每条要讲的要点见 [catalog.md](catalog.md)，视频和条目的对应关系见 [videos.json](videos.json)（做到哪一期就写到哪一期）。
+中文讲解 + 德语例句，面向零基础学习者，共 30 条、6 期，每期 5 条，每条约 50～60 秒。每条要讲的要点见 [catalog.md](catalog.md)，视频和条目的对应关系见 [videos.json](videos.json)。
 
 先在 `catalog.md` 列要点并核对语法，再写 `content.json`，字段见 [N1 的写法](../demo-n1-60s/README.md#contentjson-写法)。德语例句写在日语的位置，不用注音；其他约定：
 

@@ -1,0 +1,81 @@
+{
+  "key": "7c51e393b1fe",
+  "total": 55.949,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.186,
+      "text": "A1语法：Mein und dein"
+    },
+    {
+      "start": 2.536,
+      "end": 6.035,
+      "text": "词尾和ein一样，要看后面的名词。"
+    },
+    {
+      "start": 6.635,
+      "end": 9.675,
+      "text": "阳性，用mein：Das ist mein Vater."
+    },
+    {
+      "start": 10.875,
+      "end": 13.916,
+      "text": "阴性，用meine：Das ist meine Mutter."
+    },
+    {
+      "start": 15.366,
+      "end": 18.451,
+      "text": "中性，用dein：Ist das dein Auto?"
+    },
+    {
+      "start": 19.651,
+      "end": 22.861,
+      "text": "复数，用deine：Sind das deine Kinder?"
+    },
+    {
+      "start": 24.311,
+      "end": 27.314,
+      "text": "他的，用sein：Das ist sein Hund."
+    },
+    {
+      "start": 28.514,
+      "end": 31.298,
+      "text": "她的，用ihr：Das ist ihr Hund."
+    },
+    {
+      "start": 32.748,
+      "end": 35.305,
+      "text": "Katze是阴性，后面少了 E。"
+    },
+    {
+      "start": 35.655,
+      "end": 38.906,
+      "text": "阴性，要用meine：Das ist meine Katze."
+    },
+    {
+      "start": 40.356,
+      "end": 42.424,
+      "text": "Ist das ... Lampe?"
+    },
+    {
+      "start": 42.774,
+      "end": 43.784,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.284,
+      "end": 49.912,
+      "text": "答案是B，Lampe是阴性，用deine"
+    },
+    {
+      "start": 50.262,
+      "end": 51.519,
+      "text": "Ist das deine Lampe?"
+    },
+    {
+      "start": 52.969,
+      "end": 55.349,
+      "text": "阴性和复数，后面要加 E。"
+    }
+  ]
+}

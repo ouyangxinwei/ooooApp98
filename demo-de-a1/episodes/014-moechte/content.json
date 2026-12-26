@@ -1,0 +1,24 @@
+{
+  "title": "Ich möchte",
+  "meaning": "点餐、购物，最常用的一句",
+  "hero": ["Ich **möchte** eine Suppe.", "我想要一份汤 · die Suppe", "Ich möchte"],
+  "chips": "想要什么|想做什么",
+  "say": "想要什么东西，这样说很客气。",
+  "slides": [
+    ["想要什么东西",
+      ["p", "Ich **möchte** eine Suppe.", "我想要一份汤。", "阴性，用[eine]：[]"],
+      ["p", "Ich **möchte** einen Kaffee.", "我想要一杯咖啡 · der Kaffee", "阳性第四格，用[einen]：[]"]],
+    ["想做什么：原形放句尾",
+      ["p", "Ich **möchte** Deutsch **lernen**.", "我想学德语 · das Deutsch", "想做什么，原形放句尾：[]"],
+      ["p", "**Möchten** Sie **bezahlen**?", "您想结账吗？", "客气地问您：[]"]],
+    ["möchte 和 mag 不一样",
+      ["p", "Ich **mag** Tee.", "我喜欢茶 · der Tee", "平时喜欢，用[mag]：[]"],
+      ["p", "Ich **möchte** jetzt Tee.", "我现在想喝茶。", "现在想要，用[möchte]：[]"]],
+    ["易错点：他，不加 T",
+      ["w", "Er **möchtet** Wasser.", "他作主语，后面不能加 T。"],
+      ["r", "Er **möchte** Wasser.", "他想要水 · das Wasser", "他和我，形式一样：[]"]]
+  ],
+  "quiz": ["Anna （） einen Tee.", "安娜想要一杯茶。", "möchte", "möchten", "A", "安娜就是她，用[möchte]"],
+  "ending": ["möchte 的用法",
+    {"show": "list", "items": ["ich / er möchte · du möchtest", "möchte + 第四格名词", "möchte … + 动词原形"], "say": "下次点餐，就从这一句开始。"}]
+}

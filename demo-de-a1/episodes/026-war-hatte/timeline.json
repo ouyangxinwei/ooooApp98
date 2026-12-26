@@ -1,0 +1,81 @@
+{
+  "key": "930dbdf5f441",
+  "total": 53.969,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.437,
+      "text": "A1语法：War und hatte"
+    },
+    {
+      "start": 2.787,
+      "end": 5.267,
+      "text": "说过去的事，先学这两个词。"
+    },
+    {
+      "start": 5.867,
+      "end": 8.953,
+      "text": "bin变成war：Gestern war ich krank."
+    },
+    {
+      "start": 10.153,
+      "end": 13.157,
+      "text": "你，用warst：Warst du in Berlin?"
+    },
+    {
+      "start": 14.607,
+      "end": 17.917,
+      "text": "habe变成hatte：Ich hatte keine Zeit."
+    },
+    {
+      "start": 19.117,
+      "end": 22.095,
+      "text": "你，用hattest：Hattest du Hunger?"
+    },
+    {
+      "start": 23.545,
+      "end": 26.561,
+      "text": "他和我，形式一样：Er war zu Hause."
+    },
+    {
+      "start": 27.761,
+      "end": 30.743,
+      "text": "我们，用waren：Wir waren müde."
+    },
+    {
+      "start": 32.193,
+      "end": 34.437,
+      "text": "他作主语，后面不能加 T。"
+    },
+    {
+      "start": 34.787,
+      "end": 37.537,
+      "text": "和ich war一样：Er war krank."
+    },
+    {
+      "start": 38.987,
+      "end": 40.679,
+      "text": "Anna ... gestern Zeit."
+    },
+    {
+      "start": 41.029,
+      "end": 42.028,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.528,
+      "end": 47.733,
+      "text": "答案是A，安娜就是她，用hatte"
+    },
+    {
+      "start": 48.083,
+      "end": 49.883,
+      "text": "Anna hatte gestern Zeit."
+    },
+    {
+      "start": 51.333,
+      "end": 53.369,
+      "text": "我和他，形式总是一样。"
+    }
+  ]
+}

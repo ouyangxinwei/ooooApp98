@@ -1,0 +1,81 @@
+{
+  "key": "96f585219f2e",
+  "total": 60.716,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.705,
+      "text": "A1语法：Mit dem, mit der"
+    },
+    {
+      "start": 3.055,
+      "end": 5.809,
+      "text": "mit后面，名词要用第三格。"
+    },
+    {
+      "start": 6.409,
+      "end": 10.388,
+      "text": "阳性，der变成dem：Ich fahre mit dem Bus."
+    },
+    {
+      "start": 11.588,
+      "end": 15.575,
+      "text": "中性，das变成dem：Ich fahre mit dem Auto."
+    },
+    {
+      "start": 17.025,
+      "end": 20.991,
+      "text": "阴性，die变成der：Ich fahre mit der U-Bahn."
+    },
+    {
+      "start": 22.191,
+      "end": 25.947,
+      "text": "和某人，也用mit：Er spricht mit der Lehrerin."
+    },
+    {
+      "start": 27.397,
+      "end": 30.861,
+      "text": "ein变成einem：Ich spreche mit einem Kind."
+    },
+    {
+      "start": 32.061,
+      "end": 35.613,
+      "text": "eine变成einer：Ich spreche mit einer Frau."
+    },
+    {
+      "start": 37.063,
+      "end": 39.867,
+      "text": "den是阳性第四格，这里不对。"
+    },
+    {
+      "start": 40.217,
+      "end": 43.75,
+      "text": "第三格，要用dem：Ich fahre mit dem Zug."
+    },
+    {
+      "start": 45.2,
+      "end": 47.567,
+      "text": "Ich fahre mit ... Taxi."
+    },
+    {
+      "start": 47.917,
+      "end": 48.916,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 51.416,
+      "end": 55.011,
+      "text": "答案是A，Taxi是中性，用dem"
+    },
+    {
+      "start": 55.361,
+      "end": 56.884,
+      "text": "Ich fahre mit dem Taxi."
+    },
+    {
+      "start": 58.334,
+      "end": 60.116,
+      "text": "坐什么车，就这样说。"
+    }
+  ]
+}

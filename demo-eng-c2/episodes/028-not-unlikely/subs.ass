@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.58,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}not unlikely
+Dialogue: 0,0:00:02.73,0:00:06.13,Main,,0,0,0,,{\fnSegoe UI}not unlikely{\fnMicrosoft YaHei}，为什么不直接说{\fnSegoe UI}likely？
+Dialogue: 0,0:00:06.53,0:00:10.48,Main,,0,0,0,,{\fnMicrosoft YaHei}比较肯定：{\fnSegoe UI}It's likely that prices will rise.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}价格很可能会涨。
+Dialogue: 0,0:00:10.68,0:00:15.06,Main,,0,0,0,,{\fnMicrosoft YaHei}有所保留：{\fnSegoe UI}It's not unlikely that prices will rise.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}价格不是没有可能涨。
+Dialogue: 0,0:00:15.51,0:00:19.30,Main,,0,0,0,,{\fnMicrosoft YaHei}并不意外：{\fnSegoe UI}Her decision was not unexpected.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她的决定并不让人意外。
+Dialogue: 0,0:00:19.50,0:00:23.60,Main,,0,0,0,,{\fnMicrosoft YaHei}并非没有：{\fnSegoe UI}The plan is not without its problems.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这个计划并非没有问题。
+Dialogue: 0,0:00:24.05,0:00:27.08,Main,,0,0,0,,{\fnMicrosoft YaHei}有些方言会说，但标准英语不用。
+Dialogue: 0,0:00:27.23,0:00:30.72,Main,,0,0,0,,{\fnMicrosoft YaHei}标准说法：{\fnSegoe UI}I don't know anything about it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这件事我一点也不知道。
+Dialogue: 0,0:00:31.17,0:00:33.36,Main,,0,0,0,,{\fnSegoe UI}It's not ... for trains to be late.
+Dialogue: 0,0:00:33.51,0:00:34.71,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:37.01,0:00:40.38,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}it's not{\fnMicrosoft YaHei}后面用形容词
+Dialogue: 0,0:00:40.53,0:00:43.78,Main,,0,0,0,,{\fnSegoe UI}It's not uncommon for trains to be late.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}火车晚点并不少见。
+Dialogue: 0,0:00:44.24,0:00:47.42,Main,,0,0,0,,{\fnMicrosoft YaHei}双重否定语气更保留，别用太多。

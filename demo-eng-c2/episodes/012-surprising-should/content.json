@@ -1,0 +1,22 @@
+{
+  "title": "Surprising Should",
+  "meaning": "这里的 should 不是“应该”",
+  "hero": ["It's odd that he **should**…", "表示意外，或者说出看法", "surprising should"],
+  "chips": "意外|看法|不是应该",
+  "say": "[It's odd that he should say that]，是说应该吗？",
+  "slides": [
+    ["表示意外，不是“应该”",
+      ["p", "It's odd that he **should say** that.", "他竟然那么说，真奇怪。", "觉得意外：[]"],
+      ["p", "I'm surprised that you **should think** so.", "你竟然这么想，我很惊讶。", "也是意外：[]"]],
+    ["日常说法，可以不用 should",
+      ["p", "It's odd that he **said** that.", "他那么说，真奇怪。", "更常见：[]"]],
+    ["易错点：说过去，用 should have done",
+      ["w", "It's a pity she **should left** so soon.", "[should]后面，不能用过去式。"],
+      ["r", "It's a pity she **should have left** so soon.", "她这么快就走了，真可惜。", "已经发生：[]"]],
+    ["讲故事时：没想到竟是",
+      ["p", "I turned round, and **who should I see** but Tom!", "我一转身，竟然看见了 Tom！", "没想到：[]"]]
+  ],
+  "quiz": ["It's strange that he should （） it.", "他竟然会忘记，真奇怪。", "forgot", "forget", "B", "[should]后面用动词原形"],
+  "ending": ["看前面是什么词",
+    {"show": "list", "items": ["odd / surprised / pity + should", "说过去：should have done", "日常：直接用一般时态"], "say": "前面表示意外，[should]就不是应该。"}]
+}

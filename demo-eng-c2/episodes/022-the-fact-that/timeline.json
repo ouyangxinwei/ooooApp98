@@ -1,0 +1,76 @@
+{
+  "key": "73f0cc4b72b5",
+  "total": 54.109,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.3,
+      "text": "C2语法：the fact that"
+    },
+    {
+      "start": 2.65,
+      "end": 5.679,
+      "text": "the fact that，能换成which吗？"
+    },
+    {
+      "start": 6.279,
+      "end": 9.789,
+      "text": "事实就是他撒谎：The fact that he lied upset me."
+    },
+    {
+      "start": 10.989,
+      "end": 14.232,
+      "text": "他提到的事实：The fact that he mentioned was wrong."
+    },
+    {
+      "start": 15.682,
+      "end": 18.328,
+      "text": "说明内容时，不能用which。"
+    },
+    {
+      "start": 18.678,
+      "end": 21.97,
+      "text": "只能用that：The fact that he lied upset me."
+    },
+    {
+      "start": 23.42,
+      "end": 26.637,
+      "text": "传言的内容：There's a rumour that the shop is closing."
+    },
+    {
+      "start": 27.837,
+      "end": 31.141,
+      "text": "想法的内容：I don't like the idea that we might fail."
+    },
+    {
+      "start": 32.591,
+      "end": 36.2,
+      "text": "后面接句子：Despite the fact that it rained, we had fun."
+    },
+    {
+      "start": 37.65,
+      "end": 39.602,
+      "text": "I heard the news ... she had won."
+    },
+    {
+      "start": 39.952,
+      "end": 40.962,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.462,
+      "end": 46.938,
+      "text": "答案是B，说明消息的内容，用that"
+    },
+    {
+      "start": 47.288,
+      "end": 49.12,
+      "text": "I heard the news that she had won."
+    },
+    {
+      "start": 50.57,
+      "end": 53.509,
+      "text": "从句本身完整，就只能用that。"
+    }
+  ]
+}

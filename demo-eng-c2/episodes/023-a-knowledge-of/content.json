@@ -1,0 +1,21 @@
+{
+  "title": "A Knowledge Of",
+  "meaning": "抽象名词，什么时候加 a？",
+  "hero": ["**a** good knowledge **of**…", "不可数，有时也能加 a", "a knowledge of"],
+  "chips": "泛指不加|具体可加|advice 例外",
+  "say": "[knowledge]不可数，为什么前面有[a]？",
+  "slides": [
+    ["泛指，还是具体的一种？",
+      ["p", "**Knowledge** is power.", "知识就是力量。", "泛指，不加[a]：[]"],
+      ["p", "She has **a good knowledge of** Japanese.", "她精通日语。", "某方面的，加[a]：[]"]],
+    ["有修饰语时，常加 a",
+      ["p", "He felt **a deep sadness** when he left.", "离开时，他感到一阵深深的悲伤。", "某种悲伤：[]"],
+      ["p", "We need **a better understanding of** the risks.", "我们需要更了解这些风险。", "某种了解：[]"]],
+    ["易错点：不是所有词都可以",
+      ["w", "She gave me **a good advice**.", "[advice]不能加[a]。"],
+      ["r", "She gave me **some good advice**.", "她给了我一些好建议。", "要用[some]：[]"]]
+  ],
+  "quiz": ["I've got （） for you.", "我有好消息告诉你。", "some good news", "a good news", "A", "[news]不可数，不能加[a]"],
+  "ending": ["先问：是泛指吗？",
+    {"show": "list", "items": ["泛指：不加 a", "具体的一种：a … knowledge of", "advice / news：一直不加 a"], "say": "具体的一种可以加[a]，但要逐词记。"}]
+}

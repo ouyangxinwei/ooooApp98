@@ -1,0 +1,21 @@
+{
+  "title": "Not Unlikely",
+  "meaning": "双重否定，语气有保留",
+  "hero": ["**not un**likely", "不等于直接说 likely", "not unlikely"],
+  "chips": "有保留|不意外|并非没有",
+  "say": "[not unlikely]，为什么不直接说[likely]？",
+  "slides": [
+    ["直接肯定，还是有所保留？",
+      ["p", "It's **likely** that prices will rise.", "价格很可能会涨。", "比较肯定：[]"],
+      ["p", "It's **not unlikely** that prices will rise.", "价格不是没有可能涨。", "有所保留：[]"]],
+    ["书面语里，常见的搭配",
+      ["p", "Her decision was **not unexpected**.", "她的决定并不让人意外。", "并不意外：[]"],
+      ["p", "The plan is **not without** its problems.", "这个计划并非没有问题。", "并非没有：[]"]],
+    ["两个否定词，要小心",
+      ["p", "△ I **don't** know **nothing** about it.", "不推荐：有些方言会说，标准英语不用", "有些方言会说，但标准英语不用。"],
+      ["r", "I **don't** know **anything** about it.", "这件事我一点也不知道。", "标准说法：[]"]]
+  ],
+  "quiz": ["It's not （） for trains to be late.", "火车晚点并不少见。", "uncommon", "uncommonly", "A", "[it's not]后面用形容词"],
+  "ending": ["先问：想说得多肯定？",
+    {"show": "list", "items": ["比较肯定：likely", "有所保留：not unlikely", "少用：太多会显得绕"], "say": "双重否定语气更保留，别用太多。"}]
+}

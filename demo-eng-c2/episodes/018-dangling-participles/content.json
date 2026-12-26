@@ -1,0 +1,23 @@
+{
+  "title": "Dangling Participles",
+  "meaning": "到底是谁在做？",
+  "hero": ["**Walking home, I**…", "分词的主语，要和主句一致", "dangling participles"],
+  "chips": "主语一致|改成从句|固定说法",
+  "say": "[Walking home, the rain started]，是谁在走路？",
+  "slides": [
+    ["分词的主语，要和主句一致",
+      ["p", "△ **Walking home, the rain** started.", "不推荐：读起来像是雨在走路", "这样写，像是雨在走路。"],
+      ["r", "**Walking home, I** got caught in the rain.", "我走回家时，淋了雨。", "走路的人是我：[]"]],
+    ["也可以改成完整从句",
+      ["p", "**As I was walking** home, the rain started.", "我走回家时，下起了雨。", "说清是谁：[]"]],
+    ["写报告时，很容易出现",
+      ["p", "△ **Having read** the report, **two questions** remain.", "不推荐：问题不会读报告", "读报告的，不是问题。"],
+      ["r", "**Having read** the report, **I** have two questions.", "读完报告，我有两个问题。", "读报告的是我：[]"]],
+    ["这些已经固定，不受限制",
+      ["p", "**Considering** the price, it's a good hotel.", "考虑到价格，这家酒店不错。", "考虑到：[]"],
+      ["p", "**Generally speaking**, it works well.", "总的来说，效果不错。", "总的来说：[]"]]
+  ],
+  "quiz": ["Opening the door, （）.", "我打开门，看见一只猫。", "I saw a cat", "a cat was there", "A", "开门的是人，主句主语要用[I]"],
+  "ending": ["先问：是谁在做？",
+    {"show": "list", "items": ["主句主语 = 做动作的人", "对不上：改成 as / when 从句", "considering 等固定说法除外"], "say": "写完检查一下，分词的动作是谁做的。"}]
+}

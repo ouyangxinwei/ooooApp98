@@ -1,0 +1,21 @@
+{
+  "title": "Be That As It May",
+  "meaning": "用动词原形的固定说法",
+  "hero": ["**Be** that as it may…", "“尽管如此”的正式说法", "be that as it may"],
+  "chips": "尽管如此|无论如何|如有需要",
+  "say": "[Be that as it may]，为什么用[be]开头？",
+  "slides": [
+    ["尽管如此，无论如何",
+      ["p", "**Be that as it may**, we still have to pay.", "尽管如此，我们还是得付钱。", "尽管如此：[]"],
+      ["p", "**Come what may**, I'll be there for you.", "无论如何，我都会支持你。", "无论发生什么：[]"]],
+    ["一句话带过，或者如有需要",
+      ["p", "**Suffice it to say**, the trip was a disaster.", "只需说一句，这次旅行糟透了。", "一句话带过：[]"],
+      ["p", "**If need be**, I can work at the weekend.", "如有需要，我周末可以上班。", "如有需要：[]"]],
+    ["易错点：不加 s",
+      ["w", "**Comes** what may, I'll be there.", "固定说法里，动词不加[s]。"],
+      ["r", "**Come** what may, I'll be there.", "无论如何，我都会到场。", "用动词原形：[]"]]
+  ],
+  "quiz": ["If need （）, we'll call a doctor.", "如有需要，我们会叫医生。", "be", "is", "A", "固定说法，用动词原形[be]"],
+  "ending": ["当成整体来记",
+    {"show": "list", "items": ["be that as it may：尽管如此", "come what may：无论如何", "if need be：如有需要"], "say": "这些是固定说法，整句记住就好。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "As Is Often the Case",
+  "meaning": "正如常见的那样",
+  "hero": ["**As is** often the case", "as 指代整件事，自己作主语", "as is often the case"],
+  "chips": "指代整件事|不加 it|可放句首",
+  "say": "[As is often the case]，主语在哪里？",
+  "slides": [
+    ["as 指代整件事",
+      ["p", "**As is often the case**, the plan changed.", "计划又变了，这是常有的事。", "常有的事：[]"],
+      ["p", "**As was expected**, the meeting ran late.", "不出所料，会议延时了。", "不出所料：[]"]],
+    ["as 也可以作宾语",
+      ["p", "She was late, **as I had predicted**.", "正如我预料的，她迟到了。", "我预料到的事：[]"]],
+    ["易错点：不用再加 it",
+      ["w", "As **it is** often the case, he was late.", "[as]已经是主语，不用再加[it]。"],
+      ["r", "As **is** often the case, he was late.", "他又迟到了，这是常有的事。", "去掉[it]：[]"]],
+    ["which 也指整件事，但只能放后面",
+      ["p", "He was late, **which** annoyed everyone.", "他迟到了，这让大家很不高兴。", "放在主句后：[]"]]
+  ],
+  "quiz": ["（） is well known, smoking is harmful.", "众所周知，吸烟有害。", "Which", "As", "B", "放在句首，只能用[as]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["as is often the case：常有的事", "as 作主语，不加 it", "放句首用 as，不用 which"], "say": "[as]指整件事，可以放句首。"}]
+}

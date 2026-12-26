@@ -1,0 +1,23 @@
+{
+  "title": "All I Did Was",
+  "meaning": "我只不过是……",
+  "hero": ["**All I did was** ask", "all 在这里表示“只”", "all I did was"],
+  "chips": "只做了|只想要|唯一能做",
+  "say": "我只不过问了一句，英语怎么说？",
+  "slides": [
+    ["all 在这里表示“只”",
+      ["p", "**All I did was ask** a question.", "我只不过问了一个问题。", "只做了这件事：[]"],
+      ["p", "**All I want is** a good night's sleep.", "我只想好好睡一觉。", "只想要：[]"]],
+    ["was 后面，两种都可以",
+      ["p", "All I did was **ask** a question.", "我只不过问了一个问题。", "动词原形，更常见：[]"],
+      ["p", "All I did was **to ask** a question.", "我只不过问了一个问题。", "加[to]，较正式：[]"]],
+    ["易错点：不说 all what",
+      ["w", "**All what I did** was ask.", "[all]后面，不能接[what]。"],
+      ["r", "**All that I did** was ask.", "我只不过问了一句。", "用[that]，也可以省略：[]"]],
+    ["相近的说法",
+      ["p", "**The only thing we can do is** wait for an answer.", "我们唯一能做的，就是等答复。", "唯一能做的：[]"]]
+  ],
+  "quiz": ["（） I need is a few more minutes.", "我只需要再多几分钟。", "All", "All what", "A", "[all]后面不接[what]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["All I did was (to) do", "All I want is + 名词", "不说 all what"], "say": "这里的[all]不是全部，而是只。"}]
+}

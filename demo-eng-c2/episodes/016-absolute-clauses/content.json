@@ -1,0 +1,22 @@
+{
+  "title": "Absolute Clauses",
+  "meaning": "分词自带主语",
+  "hero": ["**Weather permitting**…", "分词前面，有自己的主语", "absolute clauses"],
+  "chips": "天气允许|总的来看|自带主语",
+  "say": "天气允许的话，用两个词怎么说？",
+  "slides": [
+    ["常见的固定说法",
+      ["p", "**Weather permitting**, we'll eat outside.", "天气允许的话，我们在外面吃。", "天气允许：[]"],
+      ["p", "**All things considered**, it was a good year.", "总的来看，这是不错的一年。", "总的来看：[]"]],
+    ["分词有自己的主语",
+      ["p", "**His work finished**, he went home.", "工作做完后，他就回家了。", "工作是被做完的：[]"]],
+    ["易错点：两个完整句子，不能只用逗号",
+      ["w", "The weather **was** fine, we ate outside.", "标准书面语里，这样连接不对。"],
+      ["r", "The weather **being** fine, we ate outside.", "天气不错，我们就在外面吃了。", "改成分词：[]"]],
+    ["日常说法：用 because 或 so",
+      ["p", "The weather was fine, **so** we ate outside.", "天气不错，所以我们在外面吃了。", "更自然：[]"]]
+  ],
+  "quiz": ["The last bus （） left, we had to walk.", "末班车已经开走，我们只好走路。", "had", "having", "B", "中间没有连词，所以用分词[having]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["名词 + 分词，后面接主句", "主动用 -ing，被动用过去分词", "较书面，日常用 because / so"], "say": "分词自带主语，中间就不用连词。"}]
+}

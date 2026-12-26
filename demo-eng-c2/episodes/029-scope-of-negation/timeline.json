@@ -1,0 +1,76 @@
+{
+  "key": "1431babd3522",
+  "total": 52.926,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.601,
+      "text": "C2语法：scope of negation"
+    },
+    {
+      "start": 2.951,
+      "end": 5.747,
+      "text": "All the students didn't pass，有人及格吗？"
+    },
+    {
+      "start": 6.347,
+      "end": 9.026,
+      "text": "部分及格：Not all the students passed."
+    },
+    {
+      "start": 10.226,
+      "end": 12.829,
+      "text": "一个也没有：None of the students passed."
+    },
+    {
+      "start": 14.279,
+      "end": 17.333,
+      "text": "可能是不全及格，也可能是全没及格。"
+    },
+    {
+      "start": 17.683,
+      "end": 21.585,
+      "text": "想说清楚，就用not all或者none。"
+    },
+    {
+      "start": 22.185,
+      "end": 25.321,
+      "text": "是没走，还是走了但不是因为生气？"
+    },
+    {
+      "start": 25.671,
+      "end": 28.978,
+      "text": "这样就清楚了：I left, but not because I was angry."
+    },
+    {
+      "start": 30.428,
+      "end": 33.691,
+      "text": "比否定后面更自然：I don't think it's a good idea."
+    },
+    {
+      "start": 35.141,
+      "end": 37.269,
+      "text": "... birds can fly, but most can."
+    },
+    {
+      "start": 37.619,
+      "end": 38.623,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 41.123,
+      "end": 44.969,
+      "text": "答案是A，大多数会飞，所以是not all"
+    },
+    {
+      "start": 45.319,
+      "end": 47.891,
+      "text": "Not all birds can fly, but most can."
+    },
+    {
+      "start": 49.341,
+      "end": 52.326,
+      "text": "先想清楚否定什么，再放not。"
+    }
+  ]
+}

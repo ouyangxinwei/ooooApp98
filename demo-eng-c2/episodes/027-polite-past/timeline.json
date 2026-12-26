@@ -1,0 +1,76 @@
+{
+  "key": "773c2c9f2c9a",
+  "total": 48.877,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.739,
+      "text": "C2语法：polite past forms"
+    },
+    {
+      "start": 3.089,
+      "end": 5.546,
+      "text": "I was wondering，是说以前在想吗？"
+    },
+    {
+      "start": 6.146,
+      "end": 8.002,
+      "text": "比较直接：Can you help me?"
+    },
+    {
+      "start": 9.202,
+      "end": 11.809,
+      "text": "更客气：I was wondering if you could help me."
+    },
+    {
+      "start": 13.259,
+      "end": 15.91,
+      "text": "现在想问：I wanted to ask you something."
+    },
+    {
+      "start": 17.11,
+      "end": 19.809,
+      "text": "现在希望：I was hoping we could talk today."
+    },
+    {
+      "start": 21.259,
+      "end": 23.548,
+      "text": "店员这样问：Did you want a receipt?"
+    },
+    {
+      "start": 24.998,
+      "end": 27.616,
+      "text": "if后面，不能用疑问语序。"
+    },
+    {
+      "start": 27.966,
+      "end": 30.953,
+      "text": "用陈述语序：I was wondering if you could help me."
+    },
+    {
+      "start": 32.403,
+      "end": 34.289,
+      "text": "I was wondering if ... free tomorrow."
+    },
+    {
+      "start": 34.639,
+      "end": 35.643,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 38.143,
+      "end": 41.306,
+      "text": "答案是B，if后面用陈述语序"
+    },
+    {
+      "start": 41.656,
+      "end": 43.577,
+      "text": "I was wondering if you were free tomorrow."
+    },
+    {
+      "start": 45.027,
+      "end": 48.277,
+      "text": "形式是过去，说的是现在，更客气。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.99,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}so and such inversion
+Dialogue: 0,0:00:03.14,0:00:06.78,Main,,0,0,0,,{\fnMicrosoft YaHei}需求太大，票都卖光了，怎么说更有力？
+Dialogue: 0,0:00:07.18,0:00:11.73,Main,,0,0,0,,{\fnMicrosoft YaHei}一般说法：{\fnSegoe UI}The demand was so great that tickets sold out.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}需求太大，票都卖光了。
+Dialogue: 0,0:00:11.93,0:00:17.12,Main,,0,0,0,,{\fnMicrosoft YaHei}书面、更有力：{\fnSegoe UI}So great was the demand that tickets sold out.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}需求如此之大，票都卖光了。
+Dialogue: 0,0:00:17.57,0:00:22.62,Main,,0,0,0,,{\fnSegoe UI}such was{\fnMicrosoft YaHei}加名词：{\fnSegoe UI}Such was the noise that we had to leave.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}噪音大到我们只好离开。
+Dialogue: 0,0:00:23.07,0:00:28.57,Main,,0,0,0,,{\fnMicrosoft YaHei}一般动词，要加{\fnSegoe UI}did：{\fnSegoe UI}So badly did he play that he was dropped.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他打得太差，被踢出了阵容。
+Dialogue: 0,0:00:29.02,0:00:32.28,Main,,0,0,0,,{\fnSegoe UI}so{\fnMicrosoft YaHei}提前了，后面却没有倒装。
+Dialogue: 0,0:00:32.43,0:00:37.28,Main,,0,0,0,,{\fnMicrosoft YaHei}动词要放到主语前：{\fnSegoe UI}So tired was I that I fell asleep.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我累得睡着了。
+Dialogue: 0,0:00:37.73,0:00:40.10,Main,,0,0,0,,{\fnSegoe UI}... was his anger that nobody dared to speak.
+Dialogue: 0,0:00:40.25,0:00:41.44,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.74,0:00:48.77,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，后面是名词{\fnSegoe UI}his anger{\fnMicrosoft YaHei}，用{\fnSegoe UI}such was
+Dialogue: 0,0:00:48.92,0:00:52.38,Main,,0,0,0,,{\fnSegoe UI}Such was his anger that nobody dared to speak.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他气得没人敢说话。
+Dialogue: 0,0:00:52.83,0:00:55.44,Main,,0,0,0,,{\fnMicrosoft YaHei}程度提前，后面就要倒装。

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.50,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}the fact that
+Dialogue: 0,0:00:02.65,0:00:05.88,Main,,0,0,0,,{\fnSegoe UI}the fact that{\fnMicrosoft YaHei}，能换成{\fnSegoe UI}which{\fnMicrosoft YaHei}吗？
+Dialogue: 0,0:00:06.28,0:00:10.79,Main,,0,0,0,,{\fnMicrosoft YaHei}事实就是他撒谎：{\fnSegoe UI}The fact that he lied upset me.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他撒谎这件事，让我很难过。
+Dialogue: 0,0:00:10.99,0:00:15.23,Main,,0,0,0,,{\fnMicrosoft YaHei}他提到的事实：{\fnSegoe UI}The fact that he mentioned was wrong.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他提到的那个事实是错的。
+Dialogue: 0,0:00:15.68,0:00:18.53,Main,,0,0,0,,{\fnMicrosoft YaHei}说明内容时，不能用{\fnSegoe UI}which。
+Dialogue: 0,0:00:18.68,0:00:22.97,Main,,0,0,0,,{\fnMicrosoft YaHei}只能用{\fnSegoe UI}that：{\fnSegoe UI}The fact that he lied upset me.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他撒谎这件事，让我很难过。
+Dialogue: 0,0:00:23.42,0:00:27.64,Main,,0,0,0,,{\fnMicrosoft YaHei}传言的内容：{\fnSegoe UI}There's a rumour that the shop is closing.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}有传言说，那家店要关门。
+Dialogue: 0,0:00:27.84,0:00:32.14,Main,,0,0,0,,{\fnMicrosoft YaHei}想法的内容：{\fnSegoe UI}I don't like the idea that we might fail.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我不喜欢我们可能失败这种想法。
+Dialogue: 0,0:00:32.59,0:00:37.20,Main,,0,0,0,,{\fnMicrosoft YaHei}后面接句子：{\fnSegoe UI}Despite the fact that it rained, we had fun.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}虽然下了雨，我们还是玩得很开心。
+Dialogue: 0,0:00:37.65,0:00:39.80,Main,,0,0,0,,{\fnSegoe UI}I heard the news ... she had won.
+Dialogue: 0,0:00:39.95,0:00:41.16,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:43.46,0:00:47.14,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，说明消息的内容，用{\fnSegoe UI}that
+Dialogue: 0,0:00:47.29,0:00:50.12,Main,,0,0,0,,{\fnSegoe UI}I heard the news that she had won.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我听说了她获胜的消息。
+Dialogue: 0,0:00:50.57,0:00:53.71,Main,,0,0,0,,{\fnMicrosoft YaHei}从句本身完整，就只能用{\fnSegoe UI}that。

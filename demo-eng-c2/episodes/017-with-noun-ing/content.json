@@ -1,0 +1,21 @@
+{
+  "title": "With + Noun + -ing",
+  "meaning": "用 with 交代背景",
+  "hero": ["**with** prices **rising**", "with + 名词 + 状态", "with plus noun plus ing"],
+  "chips": "-ing|过去分词|形容词|介词短语",
+  "say": "物价在涨，大家花钱少了，怎么连成一句？",
+  "slides": [
+    ["正在发生，还是已经完成？",
+      ["p", "**With prices rising**, people are spending less.", "物价在涨，大家花钱少了。", "正在发生：[]"],
+      ["p", "**With the work done**, we went for a drink.", "工作做完了，我们去喝了一杯。", "已经完成：[]"]],
+    ["后面也可以接形容词、介词短语",
+      ["p", "She slept **with the window open**.", "她开着窗睡觉。", "接形容词：[]"],
+      ["p", "He stood there **with his hands in his pockets**.", "他双手插兜站在那里。", "接介词短语：[]"]],
+    ["易错点：with 后面不接完整句子",
+      ["w", "With prices **are rising**, people spend less.", "[with]后面，不能接完整句子。"],
+      ["r", "With prices **rising**, people spend less.", "物价在涨，大家花钱少了。", "去掉[are]：[]"]]
+  ],
+  "quiz": ["With exams （）, she can't go out.", "考试快到了，她不能出去玩。", "approach", "approaching", "B", "[with]加名词，后面用[-ing]"],
+  "ending": ["看是主动还是被动",
+    {"show": "list", "items": ["主动、正在：with + 名词 + -ing", "被动、完成：with + 名词 + 过去分词", "状态：with + 名词 + 形容词"], "say": "[with]后面是名词加状态，不是完整句子。"}]
+}

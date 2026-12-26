@@ -1,0 +1,22 @@
+{
+  "title": "Inversion after As and Than",
+  "meaning": "书面语里的“其他人也是”",
+  "hero": ["…, **as do** most people", "as 和 than 后面，也能倒装", "inversion after as and than"],
+  "chips": "as do|as did|than do",
+  "say": "[as do most people]，为什么[do]在前面？",
+  "slides": [
+    ["as + 助动词 + 主语",
+      ["p", "She travels a lot, **as do** most of her colleagues.", "她常出差，她的多数同事也是。", "现在：[]"],
+      ["p", "He believed the story, **as did** everyone else.", "他相信了，其他人也都相信了。", "过去：[]"]],
+    ["than 后面，也可以倒装",
+      ["p", "Cities use more energy **than do** rural areas.", "城市用的能源比乡村多。", "正式书面语：[]"]],
+    ["日常说法更简单",
+      ["p", "She travels a lot, and her colleagues **do too**.", "她常出差，她的同事也是。", "口语里这样说：[]"]],
+    ["易错点：助动词要对应",
+      ["w", "She speaks French, as **is** her brother.", "前面是[speaks]，后面不能用[is]。"],
+      ["r", "She speaks French, as **does** her brother.", "她会说法语，她弟弟也会。", "要用[does]：[]"]]
+  ],
+  "quiz": ["He was late, as （） most of the guests.", "他迟到了，大多数客人也迟到了。", "were", "did", "A", "前面是[was]，后面也用[be]动词"],
+  "ending": ["看前面的动词",
+    {"show": "list", "items": ["一般动词：as do / does / did", "be 动词：as is / are / was / were", "日常：do too"], "say": "倒装较书面，助动词要和前面对应。"}]
+}

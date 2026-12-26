@@ -1,0 +1,21 @@
+{
+  "title": "Tired As He Was",
+  "meaning": "形容词提前，表示“虽然”",
+  "hero": ["**Tired as** he was…", "这里的 as，意思是“虽然”", "tired as he was"],
+  "chips": "形容词 + as|much as|try as",
+  "say": "[Tired as he was]，是因为累，还是虽然累？",
+  "slides": [
+    ["这里的 as，表示“虽然”",
+      ["p", "**Tired as he was**, he kept working.", "他虽然累，还是继续工作。", "虽然累：[]"],
+      ["p", "**As tired as he was**, he kept working.", "他虽然累，还是继续工作。", "美式也常说：[]"]],
+    ["两个常见的变化",
+      ["p", "**Much as I like** him, I can't work with him.", "我虽然很喜欢他，却没法和他共事。", "虽然很喜欢：[]"],
+      ["p", "**Try as she might**, she couldn't open the door.", "她怎么努力，也打不开门。", "怎么努力也不行：[]"]],
+    ["易错点：不能换成 although",
+      ["w", "Tired **although** he was, he kept working.", "[although]只能放在从句开头。"],
+      ["r", "Tired **though** he was, he kept working.", "他虽然累，还是继续工作。", "可以换成[though]：[]"]]
+  ],
+  "quiz": ["（） as it may seem, the story is true.", "虽然听起来奇怪，但这个故事是真的。", "Strange", "Strangely", "A", "[seem]后面接形容词，所以用[strange]"],
+  "ending": ["记住这三种说法",
+    {"show": "list", "items": ["形容词 + as / though + 主语 + be", "much as I like", "try as she might"], "say": "形容词提前加[as]，意思是虽然。"}]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Responsible People or People Responsible",
+  "meaning": "形容词换位置，意思也变",
+  "hero": ["the people **responsible**", "放前面和放后面，意思不同", "responsible people or people responsible"],
+  "chips": "responsible|present|concerned",
+  "say": "[responsible]放在后面，意思会变吗？",
+  "slides": [
+    ["有责任心，还是该负责？",
+      ["p", "We need **responsible people** for this job.", "这份工作需要有责任心的人。", "有责任心：[]"],
+      ["p", "We must find **the people responsible**.", "我们必须找到该负责的人。", "该负责的：[]"]],
+    ["现任，还是在场？",
+      ["p", "**The present manager** started in May.", "现任经理是五月上任的。", "现任：[]"],
+      ["p", "**The people present** all agreed.", "在场的人都同意了。", "在场：[]"]],
+    ["担心，还是有关？",
+      ["p", "**Concerned parents** called the school.", "担心的家长给学校打了电话。", "担心：[]"],
+      ["p", "**The parents concerned** have been informed.", "已经通知了有关家长。", "有关的：[]"]],
+    ["易错点：something 后面放形容词",
+      ["w", "I noticed **strange something**.", "[something]前面，不放形容词。"],
+      ["r", "I noticed **something strange**.", "我注意到一件奇怪的事。", "要放后面：[]"]]
+  ],
+  "quiz": ["Let's try （） this time.", "这次我们试点新的吧。", "something new", "new something", "A", "形容词要放在[something]后面"],
+  "ending": ["放后面时，意思是……",
+    {"show": "list", "items": ["responsible：该负责的", "present：在场的", "concerned：有关的"], "say": "同一个词，位置不同，意思就不同。"}]
+}

@@ -1,0 +1,57 @@
+1
+00:00:00,300 --> 00:00:02,599
+C2语法：surprising should
+
+2
+00:00:02,749 --> 00:00:05,752
+It's odd that he should say that，是说应该吗？
+
+3
+00:00:06,152 --> 00:00:09,662
+觉得意外：It's odd that he should say that.
+他竟然那么说，真奇怪。
+
+4
+00:00:09,862 --> 00:00:13,638
+也是意外：I'm surprised that you should think so.
+你竟然这么想，我很惊讶。
+
+5
+00:00:14,088 --> 00:00:17,273
+更常见：It's odd that he said that.
+他那么说，真奇怪。
+
+6
+00:00:17,723 --> 00:00:20,395
+should后面，不能用过去式。
+
+7
+00:00:20,545 --> 00:00:24,683
+已经发生：It's a pity she should have left so soon.
+她这么快就走了，真可惜。
+
+8
+00:00:25,133 --> 00:00:29,551
+没想到：I turned round, and who should I see but Tom!
+我一转身，竟然看见了 Tom！
+
+9
+00:00:30,001 --> 00:00:31,947
+It's strange that he should ... it.
+
+10
+00:00:32,097 --> 00:00:33,301
+该选哪一个？
+
+11
+00:00:35,601 --> 00:00:39,250
+答案是B，should后面用动词原形
+
+12
+00:00:39,400 --> 00:00:42,211
+It's strange that he should forget it.
+他竟然会忘记，真奇怪。
+
+13
+00:00:42,661 --> 00:00:45,947
+前面表示意外，should就不是应该。

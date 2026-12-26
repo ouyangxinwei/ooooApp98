@@ -1,0 +1,22 @@
+{
+  "title": "Fronting",
+  "meaning": "把重点提到句首",
+  "hero": ["**This** I can't accept", "宾语提前，后面不倒装", "fronting"],
+  "chips": "突出重点|形成对比|不倒装",
+  "say": "这一点我不能接受，英语也能先说这一点吗？",
+  "slides": [
+    ["宾语提前，突出重点",
+      ["p", "I can't accept **this**.", "我不能接受这一点。", "一般语序：[]"],
+      ["p", "**This** I can't accept.", "这一点，我不能接受。", "突出重点：[]"]],
+    ["用来对比，接住上文",
+      ["p", "Some people agreed. **Others** I had to persuade.", "有些人同意了，其他人我得去说服。", "形成对比：[]"]],
+    ["易错点：宾语提前，不倒装",
+      ["w", "This **can't I** accept.", "只是把宾语提前，主谓不用倒装。"],
+      ["r", "This **I can't** accept.", "这一点，我不能接受。", "保持陈述语序：[]"]],
+    ["表语提前，主语较长时可以倒装",
+      ["p", "**More important is** the question of who will pay.", "更重要的是，谁来付钱。", "长主语放最后：[]"]]
+  ],
+  "quiz": ["His name （）, but his face I remember.", "他的名字我忘了，但他的脸我记得。", "I forget", "do I forget", "A", "宾语提前，后面不倒装"],
+  "ending": ["先看提前的是什么",
+    {"show": "list", "items": ["宾语提前：不倒装", "表语提前：长主语放最后"], "say": "把重点提前，但宾语提前不用倒装。"}]
+}

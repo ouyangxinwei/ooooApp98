@@ -1,0 +1,23 @@
+{
+  "title": "Scope of Negation",
+  "meaning": "not 到底否定了什么？",
+  "hero": ["**not all** / **none**", "否定的范围，决定意思", "scope of negation"],
+  "chips": "不是全部|一个也没有|有歧义",
+  "say": "[All the students didn't pass]，有人及格吗？",
+  "slides": [
+    ["不是全部，还是一个也没有？",
+      ["p", "**Not all** the students passed.", "不是所有学生都及格了。", "部分及格：[]"],
+      ["p", "**None of** the students passed.", "没有一个学生及格。", "一个也没有：[]"]],
+    ["all … not：有歧义",
+      ["p", "△ **All** the students **didn't** pass.", "不推荐：两种意思都可能", "可能是不全及格，也可能是全没及格。"],
+      {"say": "想说清楚，就用[not all]或者[none]。"}],
+    ["not … because：也有歧义",
+      ["p", "△ I **didn't** leave **because** I was angry.", "不推荐：到底走没走？", "是没走，还是走了但不是因为生气？"],
+      ["r", "I left, but **not because** I was angry.", "我走了，但不是因为生气。", "这样就清楚了：[]"]],
+    ["否定常放在 think 前面",
+      ["p", "I **don't think** it's a good idea.", "我觉得这不是个好主意。", "比否定后面更自然：[]"]]
+  ],
+  "quiz": ["（） birds can fly, but most can.", "不是所有鸟都会飞，但大多数会。", "Not all", "No", "A", "大多数会飞，所以是[not all]"],
+  "ending": ["写完检查一遍",
+    {"show": "list", "items": ["不是全部：not all", "一个也没有：none / no", "怕有歧义：换个说法"], "say": "先想清楚否定什么，再放[not]。"}]
+}

@@ -1,0 +1,71 @@
+{
+  "key": "64594d96489e",
+  "total": 50.405,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.721,
+      "text": "C2语法：as is often the case"
+    },
+    {
+      "start": 3.071,
+      "end": 5.598,
+      "text": "As is often the case，主语在哪里？"
+    },
+    {
+      "start": 6.198,
+      "end": 9.657,
+      "text": "常有的事：As is often the case, the plan changed."
+    },
+    {
+      "start": 10.857,
+      "end": 14.191,
+      "text": "不出所料：As was expected, the meeting ran late."
+    },
+    {
+      "start": 15.641,
+      "end": 18.842,
+      "text": "我预料到的事：She was late, as I had predicted."
+    },
+    {
+      "start": 20.292,
+      "end": 23.617,
+      "text": "as已经是主语，不用再加it。"
+    },
+    {
+      "start": 23.967,
+      "end": 27.304,
+      "text": "去掉it：As is often the case, he was late."
+    },
+    {
+      "start": 28.754,
+      "end": 31.917,
+      "text": "放在主句后：He was late, which annoyed everyone."
+    },
+    {
+      "start": 33.367,
+      "end": 35.553,
+      "text": "... is well known, smoking is harmful."
+    },
+    {
+      "start": 35.903,
+      "end": 36.907,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 39.407,
+      "end": 42.886,
+      "text": "答案是B，放在句首，只能用as"
+    },
+    {
+      "start": 43.236,
+      "end": 45.556,
+      "text": "As is well known, smoking is harmful."
+    },
+    {
+      "start": 47.006,
+      "end": 49.805,
+      "text": "as指整件事，可以放句首。"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "key": "a6d2be96cf2e",
+  "total": 50.68,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.305,
+      "text": "C2语法：a friend of mine"
+    },
+    {
+      "start": 2.655,
+      "end": 5.804,
+      "text": "我的一个朋友，能说a my friend吗？"
+    },
+    {
+      "start": 6.404,
+      "end": 8.764,
+      "text": "最常见：A friend of mine works there."
+    },
+    {
+      "start": 9.964,
+      "end": 12.553,
+      "text": "意思相近：One of my friends works there."
+    },
+    {
+      "start": 14.003,
+      "end": 16.987,
+      "text": "a和my，不能放在一起。"
+    },
+    {
+      "start": 17.337,
+      "end": 19.585,
+      "text": "要这样说：She is a friend of mine."
+    },
+    {
+      "start": 21.035,
+      "end": 24.399,
+      "text": "这里是抱怨：That dog of his kept me awake all night."
+    },
+    {
+      "start": 25.599,
+      "end": 28.391,
+      "text": "这里是喜欢：I love that smile of hers."
+    },
+    {
+      "start": 29.841,
+      "end": 32.831,
+      "text": "加不加都可以：He's a colleague of my sister's."
+    },
+    {
+      "start": 34.281,
+      "end": 35.215,
+      "text": "Is she a friend of ...?"
+    },
+    {
+      "start": 35.565,
+      "end": 36.565,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 39.065,
+      "end": 43.401,
+      "text": "答案是A，of后面用yours，不用you"
+    },
+    {
+      "start": 43.751,
+      "end": 45.0,
+      "text": "Is she a friend of yours?"
+    },
+    {
+      "start": 46.45,
+      "end": 50.08,
+      "text": "of后面，用mine，不用me。"
+    }
+  ]
+}

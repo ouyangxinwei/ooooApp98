@@ -1,0 +1,23 @@
+{
+  "title": "Place Inversion",
+  "meaning": "地点放前面，动词跟着走",
+  "hero": ["On the wall **hung** a portrait", "先给场景，再让人物出场", "place inversion"],
+  "chips": "地点提前|动词提前|代词例外",
+  "say": "墙上挂着一幅画，英语也能先说墙上吗？",
+  "slides": [
+    ["地点 + 动词 + 主语",
+      ["p", "On the wall **hung** a large portrait.", "墙上挂着一幅大肖像。", "先说地点：[]"],
+      ["p", "At the end of the road **stands** an old church.", "路的尽头有一座老教堂。", "再说主语：[]"]],
+    ["故事里，让人物出场",
+      ["p", "Next to the door **sat** a man I had never met.", "门边坐着一个我没见过的人。", "最后才出场：[]"]],
+    ["易错点：不加 did",
+      ["w", "On the hill **did stand** a castle.", "这种倒装，不加[did]。"],
+      ["r", "On the hill **stood** a castle.", "山上矗立着一座城堡。", "动词直接提前：[]"]],
+    ["易错点：代词作主语，不倒装",
+      ["w", "Here **comes she**.", "主语是代词，不能这样倒装。"],
+      ["r", "Here **she comes**.", "她来了。", "代词放在动词前：[]"]]
+  ],
+  "quiz": ["Where's the bus? Look, here （）!", "公交车呢？看，来了！", "comes it", "it comes", "B", "主语是代词[it]，不倒装"],
+  "ending": ["先看主语是什么",
+    {"show": "list", "items": ["名词：地点 + 动词 + 名词", "代词：不倒装", "不加 did"], "say": "名词作主语才倒装，代词不倒装。"}]
+}

@@ -1,0 +1,71 @@
+{
+  "key": "531ff9820b99",
+  "total": 55.843,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.786,
+      "text": "C2语法：so and such inversion"
+    },
+    {
+      "start": 3.136,
+      "end": 6.582,
+      "text": "需求太大，票都卖光了，怎么说更有力？"
+    },
+    {
+      "start": 7.182,
+      "end": 10.73,
+      "text": "一般说法：The demand was so great that tickets sold out."
+    },
+    {
+      "start": 11.93,
+      "end": 16.118,
+      "text": "书面、更有力：So great was the demand that tickets sold out."
+    },
+    {
+      "start": 17.568,
+      "end": 21.619,
+      "text": "such was加名词：Such was the noise that we had to leave."
+    },
+    {
+      "start": 23.069,
+      "end": 27.57,
+      "text": "一般动词，要加did：So badly did he play that he was dropped."
+    },
+    {
+      "start": 29.02,
+      "end": 32.082,
+      "text": "so提前了，后面却没有倒装。"
+    },
+    {
+      "start": 32.432,
+      "end": 36.28,
+      "text": "动词要放到主语前：So tired was I that I fell asleep."
+    },
+    {
+      "start": 37.73,
+      "end": 39.896,
+      "text": "... was his anger that nobody dared to speak."
+    },
+    {
+      "start": 40.246,
+      "end": 41.245,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 43.745,
+      "end": 48.572,
+      "text": "答案是B，后面是名词his anger，用such was"
+    },
+    {
+      "start": 48.922,
+      "end": 51.377,
+      "text": "Such was his anger that nobody dared to speak."
+    },
+    {
+      "start": 52.827,
+      "end": 55.243,
+      "text": "程度提前，后面就要倒装。"
+    }
+  ]
+}

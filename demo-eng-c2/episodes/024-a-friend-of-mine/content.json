@@ -1,0 +1,23 @@
+{
+  "title": "A Friend of Mine",
+  "meaning": "为什么不说 of me？",
+  "hero": ["a friend of **mine**", "of 后面，用 mine 而不是 me", "a friend of mine"],
+  "chips": "of mine|of his|带感情",
+  "say": "我的一个朋友，能说[a my friend]吗？",
+  "slides": [
+    ["我的一个朋友",
+      ["p", "**A friend of mine** works there.", "我有个朋友在那里工作。", "最常见：[]"],
+      ["p", "**One of my friends** works there.", "我的一个朋友在那里工作。", "意思相近：[]"]],
+    ["易错点：a 和 my 不能连用",
+      ["w", "She is **a my friend**.", "[a]和[my]，不能放在一起。"],
+      ["r", "She is **a friend of mine**.", "她是我的一个朋友。", "要这样说：[]"]],
+    ["that … of his：带感情",
+      ["p", "**That dog of his** kept me awake all night.", "他那条狗，吵得我一夜没睡。", "这里是抱怨：[]"],
+      ["p", "I love **that smile of hers**.", "我喜欢她的那个笑容。", "这里是喜欢：[]"]],
+    ["接名词时，可以加 's",
+      ["p", "He's **a colleague of my sister's**.", "他是我姐姐的一位同事。", "加不加都可以：[]"]]
+  ],
+  "quiz": ["Is she a friend of （）?", "她是你的朋友吗？", "yours", "you", "A", "[of]后面用[yours]，不用[you]"],
+  "ending": ["记住这两个结构",
+    {"show": "list", "items": ["a friend of mine / yours / his", "that … of his：带感情"], "say": "[of]后面，用[mine]，不用[me]。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Not So Much A As B",
+  "meaning": "与其说 A，不如说 B",
+  "hero": ["**not so much** shy **as** careful", "重点在后面那一个", "not so much as"],
+  "chips": "不如说|两者都不|仅仅",
+  "say": "与其说他害羞，不如说他谨慎，怎么说？",
+  "slides": [
+    ["与其说 A，不如说 B",
+      ["p", "He's **not so much** shy **as** careful.", "与其说他害羞，不如说他谨慎。", "重点是谨慎：[]"],
+      ["p", "It's **not so much** the money **as** the time.", "问题不在钱，而在时间。", "重点是时间：[]"]],
+    ["no more … than：两者都不是",
+      ["p", "A whale is **no more** a fish **than** a horse is.", "鲸鱼和马一样，都不是鱼。", "都不是鱼：[]"]],
+    ["no more than：仅仅",
+      ["p", "It took **no more than** ten minutes.", "只花了十分钟而已。", "强调很少：[]"]],
+    ["易错点：后面搭配 as",
+      ["w", "It's not so much a job **than** a hobby.", "[not so much]后面，不搭配[than]。"],
+      ["r", "It's not so much a job **as** a hobby.", "与其说是工作，不如说是爱好。", "要用[as]：[]"]]
+  ],
+  "quiz": ["She isn't so much angry （） tired.", "与其说她生气，不如说她累了。", "than", "as", "B", "[not so much]搭配[as]"],
+  "ending": ["记住这三个结构",
+    {"show": "list", "items": ["not so much A as B：不如说 B", "no more A than B：两者都不是", "no more than：仅仅"], "say": "看清搭配的是[as]，还是[than]。"}]
+}

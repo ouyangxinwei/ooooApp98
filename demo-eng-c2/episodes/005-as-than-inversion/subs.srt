@@ -1,0 +1,57 @@
+1
+00:00:00,300 --> 00:00:03,293
+C2语法：inversion after as and than
+
+2
+00:00:03,443 --> 00:00:07,044
+as do most people，为什么do在前面？
+
+3
+00:00:07,444 --> 00:00:11,944
+现在：She travels a lot, as do most of her colleagues.
+她常出差，她的多数同事也是。
+
+4
+00:00:12,144 --> 00:00:16,352
+过去：He believed the story, as did everyone else.
+他相信了，其他人也都相信了。
+
+5
+00:00:16,802 --> 00:00:21,787
+正式书面语：Cities use more energy than do rural areas.
+城市用的能源比乡村多。
+
+6
+00:00:22,237 --> 00:00:27,195
+口语里这样说：She travels a lot, and her colleagues do too.
+她常出差，她的同事也是。
+
+7
+00:00:27,645 --> 00:00:31,350
+前面是speaks，后面不能用is。
+
+8
+00:00:31,500 --> 00:00:36,111
+要用does：She speaks French, as does her brother.
+她会说法语，她弟弟也会。
+
+9
+00:00:36,561 --> 00:00:39,018
+He was late, as ... most of the guests.
+
+10
+00:00:39,168 --> 00:00:40,372
+该选哪一个？
+
+11
+00:00:42,672 --> 00:00:47,724
+答案是A，前面是was，后面也用be动词
+
+12
+00:00:47,874 --> 00:00:51,021
+He was late, as were most of the guests.
+他迟到了，大多数客人也迟到了。
+
+13
+00:00:51,471 --> 00:00:55,012
+倒装较书面，助动词要和前面对应。

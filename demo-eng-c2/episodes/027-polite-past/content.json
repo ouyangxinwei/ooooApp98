@@ -1,0 +1,23 @@
+{
+  "title": "Polite Past Forms",
+  "meaning": "用过去式，说现在的事",
+  "hero": ["I **was wondering** if…", "拉开距离，听起来更客气", "polite past forms"],
+  "chips": "was wondering|wanted|was hoping",
+  "say": "[I was wondering]，是说以前在想吗？",
+  "slides": [
+    ["直接问，还是更客气？",
+      ["p", "**Can** you help me?", "你能帮我吗？", "比较直接：[]"],
+      ["p", "I **was wondering** if you could help me.", "不知道您能不能帮我一下。", "更客气：[]"]],
+    ["说的都是现在",
+      ["p", "I **wanted** to ask you something.", "我想问您一件事。", "现在想问：[]"],
+      ["p", "I **was hoping** we could talk today.", "我希望今天能和您谈谈。", "现在希望：[]"]],
+    ["服务场合，也常听到",
+      ["p", "**Did** you **want** a receipt?", "您需要收据吗？", "店员这样问：[]"]],
+    ["易错点：if 后面不倒装",
+      ["w", "I was wondering if **could you** help me.", "[if]后面，不能用疑问语序。"],
+      ["r", "I was wondering if **you could** help me.", "不知道您能不能帮我一下。", "用陈述语序：[]"]]
+  ],
+  "quiz": ["I was wondering if （） free tomorrow.", "不知道您明天有没有空。", "were you", "you were", "B", "[if]后面用陈述语序"],
+  "ending": ["记住这三个开头",
+    {"show": "list", "items": ["I was wondering if …", "I wanted to ask …", "I was hoping …"], "say": "形式是过去，说的是现在，更客气。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "There's No Denying",
+  "meaning": "没法否认，没法预料",
+  "hero": ["There's **no denying**…", "there's no + doing：没法做到", "there's no denying"],
+  "chips": "no denying|no telling|there being",
+  "say": "不可否认，英语有个很地道的说法，是什么？",
+  "slides": [
+    ["there's no + doing：没法做到",
+      ["p", "**There's no denying** that she's talented.", "不可否认，她很有才华。", "没法否认：[]"],
+      ["p", "**There's no telling** what he'll do next.", "谁也说不准他接下来会做什么。", "没法预料：[]"]],
+    ["no point：意思不同",
+      ["p", "**There's no point** arguing with him.", "和他争论没有意义。", "是没有意义：[]"]],
+    ["易错点：要用 doing",
+      ["w", "There's no **deny** that it was a mistake.", "[no]后面，不能用动词原形。"],
+      ["r", "There's no **denying** that it was a mistake.", "不可否认，那是个错误。", "要用[denying]：[]"]],
+    ["正式文体：there being",
+      ["p", "**There being** no objections, the meeting ended.", "由于没有异议，会议就结束了。", "表示原因：[]"]]
+  ],
+  "quiz": ["There's no （） what will happen.", "没人知道会发生什么。", "to know", "knowing", "B", "[there's no]后面接[doing]，表示没法做到"],
+  "ending": ["记住这三个说法",
+    {"show": "list", "items": ["there's no denying：不可否认", "there's no telling：说不准", "there being：由于有（正式）"], "say": "表示没法做到，就用[there's no doing]。"}]
+}

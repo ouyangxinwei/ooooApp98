@@ -1,0 +1,57 @@
+1
+00:00:00,300 --> 00:00:02,986
+C2语法：so and such inversion
+
+2
+00:00:03,136 --> 00:00:06,782
+需求太大，票都卖光了，怎么说更有力？
+
+3
+00:00:07,182 --> 00:00:11,730
+一般说法：The demand was so great that tickets sold out.
+需求太大，票都卖光了。
+
+4
+00:00:11,930 --> 00:00:17,118
+书面、更有力：So great was the demand that tickets sold out.
+需求如此之大，票都卖光了。
+
+5
+00:00:17,568 --> 00:00:22,619
+such was加名词：Such was the noise that we had to leave.
+噪音大到我们只好离开。
+
+6
+00:00:23,069 --> 00:00:28,570
+一般动词，要加did：So badly did he play that he was dropped.
+他打得太差，被踢出了阵容。
+
+7
+00:00:29,020 --> 00:00:32,282
+so提前了，后面却没有倒装。
+
+8
+00:00:32,432 --> 00:00:37,280
+动词要放到主语前：So tired was I that I fell asleep.
+我累得睡着了。
+
+9
+00:00:37,730 --> 00:00:40,096
+... was his anger that nobody dared to speak.
+
+10
+00:00:40,246 --> 00:00:41,445
+该选哪一个？
+
+11
+00:00:43,745 --> 00:00:48,772
+答案是B，后面是名词his anger，用such was
+
+12
+00:00:48,922 --> 00:00:52,377
+Such was his anger that nobody dared to speak.
+他气得没人敢说话。
+
+13
+00:00:52,827 --> 00:00:55,443
+程度提前，后面就要倒装。

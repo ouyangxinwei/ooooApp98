@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.03,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}will and would for habits
+Dialogue: 0,0:00:03.18,0:00:06.18,Main,,0,0,0,,{\fnSegoe UI}He'll sit there for hours{\fnMicrosoft YaHei}，说的是将来吗？
+Dialogue: 0,0:00:06.58,0:00:10.94,Main,,0,0,0,,{\fnMicrosoft YaHei}现在的习惯：{\fnSegoe UI}He'll sit there for hours, doing nothing.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他会在那里坐上几小时，什么都不做。
+Dialogue: 0,0:00:11.14,0:00:15.78,Main,,0,0,0,,{\fnMicrosoft YaHei}过去的习惯：{\fnSegoe UI}As kids, we would play outside all day.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}小时候，我们会整天在外面玩。
+Dialogue: 0,0:00:16.24,0:00:19.80,Main,,0,0,0,,{\fnMicrosoft YaHei}表示抱怨：{\fnSegoe UI}She WILL keep interrupting me!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她偏要不停打断我！
+Dialogue: 0,0:00:20.00,0:00:23.08,Main,,0,0,0,,{\fnMicrosoft YaHei}果然如此：{\fnSegoe UI}You WOULD say that!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你当然会这么说！
+Dialogue: 0,0:00:23.53,0:00:26.03,Main,,0,0,0,,{\fnMicrosoft YaHei}拥有是状态，不用{\fnSegoe UI}would。
+Dialogue: 0,0:00:26.18,0:00:30.52,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}used to：{\fnSegoe UI}I used to have a dog as a child.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我小时候养过一只狗。
+Dialogue: 0,0:00:30.96,0:00:32.86,Main,,0,0,0,,{\fnSegoe UI}I ... live here when I was a child.
+Dialogue: 0,0:00:33.01,0:00:34.21,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:36.51,0:00:40.55,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，住在哪里是状态，用{\fnSegoe UI}used to
+Dialogue: 0,0:00:40.70,0:00:43.66,Main,,0,0,0,,{\fnSegoe UI}I used to live here when I was a child.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我小时候住在这里。
+Dialogue: 0,0:00:44.11,0:00:47.24,Main,,0,0,0,,{\fnMicrosoft YaHei}说习惯可以用，说过去的状态不行。

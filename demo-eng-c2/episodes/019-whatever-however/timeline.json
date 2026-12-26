@@ -1,0 +1,76 @@
+{
+  "key": "19aa1aecf992",
+  "total": 52.383,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.585,
+      "text": "C2语法：whatever and however"
+    },
+    {
+      "start": 2.935,
+      "end": 5.487,
+      "text": "However hard I try，是说然而吗？"
+    },
+    {
+      "start": 6.087,
+      "end": 9.315,
+      "text": "无论做什么：Whatever you do, don't press that button."
+    },
+    {
+      "start": 10.515,
+      "end": 14.145,
+      "text": "无论多努力：However hard I try, I can't remember."
+    },
+    {
+      "start": 15.595,
+      "end": 19.179,
+      "text": "意思一样：No matter how hard I try, I can't remember."
+    },
+    {
+      "start": 20.629,
+      "end": 22.216,
+      "text": "hard的位置不对。"
+    },
+    {
+      "start": 22.566,
+      "end": 26.282,
+      "text": "要紧跟在后面：However hard I try, I can't sleep."
+    },
+    {
+      "start": 27.732,
+      "end": 30.52,
+      "text": "省略了is或was。"
+    },
+    {
+      "start": 30.87,
+      "end": 32.891,
+      "text": "Whatever the reason, you should have called."
+    },
+    {
+      "start": 34.341,
+      "end": 36.203,
+      "text": "... rich he is, he isn't happy."
+    },
+    {
+      "start": 36.553,
+      "end": 37.554,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 40.054,
+      "end": 44.395,
+      "text": "答案是A，后面是形容词rich，用however"
+    },
+    {
+      "start": 44.745,
+      "end": 47.087,
+      "text": "However rich he is, he isn't happy."
+    },
+    {
+      "start": 48.537,
+      "end": 51.783,
+      "text": "however后面，紧跟形容词或副词。"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.64,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}there's no denying
+Dialogue: 0,0:00:02.79,0:00:06.55,Main,,0,0,0,,{\fnMicrosoft YaHei}不可否认，英语有个很地道的说法，是什么？
+Dialogue: 0,0:00:06.95,0:00:10.97,Main,,0,0,0,,{\fnMicrosoft YaHei}没法否认：{\fnSegoe UI}There's no denying that she's talented.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不可否认，她很有才华。
+Dialogue: 0,0:00:11.17,0:00:15.07,Main,,0,0,0,,{\fnMicrosoft YaHei}没法预料：{\fnSegoe UI}There's no telling what he'll do next.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}谁也说不准他接下来会做什么。
+Dialogue: 0,0:00:15.52,0:00:19.36,Main,,0,0,0,,{\fnMicrosoft YaHei}是没有意义：{\fnSegoe UI}There's no point arguing with him.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}和他争论没有意义。
+Dialogue: 0,0:00:19.81,0:00:22.78,Main,,0,0,0,,{\fnSegoe UI}no{\fnMicrosoft YaHei}后面，不能用动词原形。
+Dialogue: 0,0:00:22.93,0:00:27.47,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}denying：{\fnSegoe UI}There's no denying that it was a mistake.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}不可否认，那是个错误。
+Dialogue: 0,0:00:27.92,0:00:32.36,Main,,0,0,0,,{\fnMicrosoft YaHei}表示原因：{\fnSegoe UI}There being no objections, the meeting ended.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}由于没有异议，会议就结束了。
+Dialogue: 0,0:00:32.80,0:00:34.64,Main,,0,0,0,,{\fnSegoe UI}There's no ... what will happen.
+Dialogue: 0,0:00:34.79,0:00:36.00,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:38.30,0:00:43.14,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}there's no{\fnMicrosoft YaHei}后面接{\fnSegoe UI}doing{\fnMicrosoft YaHei}，表示没法做到
+Dialogue: 0,0:00:43.29,0:00:45.99,Main,,0,0,0,,{\fnSegoe UI}There's no knowing what will happen.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}没人知道会发生什么。
+Dialogue: 0,0:00:46.44,0:00:49.63,Main,,0,0,0,,{\fnMicrosoft YaHei}表示没法做到，就用{\fnSegoe UI}there's no doing。

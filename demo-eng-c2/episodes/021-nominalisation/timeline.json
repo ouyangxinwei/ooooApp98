@@ -1,0 +1,76 @@
+{
+  "key": "427e311ca3e6",
+  "total": 52.401,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.484,
+      "text": "C2语法：nominalisation"
+    },
+    {
+      "start": 2.834,
+      "end": 5.1,
+      "text": "论文里，为什么那么多名词？"
+    },
+    {
+      "start": 5.7,
+      "end": 10.101,
+      "text": "日常：They decided to close the school. People were angry."
+    },
+    {
+      "start": 11.301,
+      "end": 14.428,
+      "text": "书面：The decision to close the school angered people."
+    },
+    {
+      "start": 15.878,
+      "end": 19.83,
+      "text": "动作变成主语：The introduction of the new law reduced crime."
+    },
+    {
+      "start": 21.28,
+      "end": 23.361,
+      "text": "语法没错，但有点啰嗦。"
+    },
+    {
+      "start": 23.711,
+      "end": 26.36,
+      "text": "直接用动词：We analysed the data."
+    },
+    {
+      "start": 27.81,
+      "end": 30.478,
+      "text": "the后面，不能直接用动词。"
+    },
+    {
+      "start": 30.828,
+      "end": 33.974,
+      "text": "要用decision：The decision to leave was hard."
+    },
+    {
+      "start": 35.424,
+      "end": 37.372,
+      "text": "His ... to help surprised us all."
+    },
+    {
+      "start": 37.722,
+      "end": 38.722,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 41.222,
+      "end": 45.146,
+      "text": "答案是B，his后面要用名词refusal"
+    },
+    {
+      "start": 45.496,
+      "end": 47.695,
+      "text": "His refusal to help surprised us all."
+    },
+    {
+      "start": 49.145,
+      "end": 51.801,
+      "text": "名词更书面，但不是越多越好。"
+    }
+  ]
+}

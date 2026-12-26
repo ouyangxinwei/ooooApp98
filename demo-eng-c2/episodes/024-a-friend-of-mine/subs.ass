@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.51,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}a friend of mine
+Dialogue: 0,0:00:02.66,0:00:06.00,Main,,0,0,0,,{\fnMicrosoft YaHei}我的一个朋友，能说{\fnSegoe UI}a my friend{\fnMicrosoft YaHei}吗？
+Dialogue: 0,0:00:06.40,0:00:09.76,Main,,0,0,0,,{\fnMicrosoft YaHei}最常见：{\fnSegoe UI}A friend of mine works there.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我有个朋友在那里工作。
+Dialogue: 0,0:00:09.96,0:00:13.55,Main,,0,0,0,,{\fnMicrosoft YaHei}意思相近：{\fnSegoe UI}One of my friends works there.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我的一个朋友在那里工作。
+Dialogue: 0,0:00:14.00,0:00:17.19,Main,,0,0,0,,{\fnSegoe UI}a{\fnMicrosoft YaHei}和{\fnSegoe UI}my{\fnMicrosoft YaHei}，不能放在一起。
+Dialogue: 0,0:00:17.34,0:00:20.58,Main,,0,0,0,,{\fnMicrosoft YaHei}要这样说：{\fnSegoe UI}She is a friend of mine.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她是我的一个朋友。
+Dialogue: 0,0:00:21.04,0:00:25.40,Main,,0,0,0,,{\fnMicrosoft YaHei}这里是抱怨：{\fnSegoe UI}That dog of his kept me awake all night.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他那条狗，吵得我一夜没睡。
+Dialogue: 0,0:00:25.60,0:00:29.39,Main,,0,0,0,,{\fnMicrosoft YaHei}这里是喜欢：{\fnSegoe UI}I love that smile of hers.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我喜欢她的那个笑容。
+Dialogue: 0,0:00:29.84,0:00:33.83,Main,,0,0,0,,{\fnMicrosoft YaHei}加不加都可以：{\fnSegoe UI}He's a colleague of my sister's.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他是我姐姐的一位同事。
+Dialogue: 0,0:00:34.28,0:00:35.42,Main,,0,0,0,,{\fnSegoe UI}Is she a friend of ...?
+Dialogue: 0,0:00:35.56,0:00:36.76,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:39.06,0:00:43.60,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}of{\fnMicrosoft YaHei}后面用{\fnSegoe UI}yours{\fnMicrosoft YaHei}，不用{\fnSegoe UI}you
+Dialogue: 0,0:00:43.75,0:00:46.00,Main,,0,0,0,,{\fnSegoe UI}Is she a friend of yours?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她是你的朋友吗？
+Dialogue: 0,0:00:46.45,0:00:50.28,Main,,0,0,0,,{\fnSegoe UI}of{\fnMicrosoft YaHei}后面，用{\fnSegoe UI}mine{\fnMicrosoft YaHei}，不用{\fnSegoe UI}me。

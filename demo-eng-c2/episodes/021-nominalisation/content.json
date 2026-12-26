@@ -1,0 +1,23 @@
+{
+  "title": "Nominalisation",
+  "meaning": "把动词变成名词",
+  "hero": ["decide → **the decision**", "更书面，但也容易啰嗦", "nominalisation"],
+  "chips": "更书面|更紧凑|别太啰嗦",
+  "say": "论文里，为什么那么多名词？",
+  "slides": [
+    ["两句话，压缩成一句",
+      ["p", "They **decided** to close the school. People were angry.", "他们决定关闭学校，大家很生气。", "日常：[]"],
+      ["p", "**The decision** to close the school angered people.", "关闭学校的决定激怒了大家。", "书面：[]"]],
+    ["报告和论文里很常见",
+      ["p", "**The introduction of** the new law reduced crime.", "新法的实施减少了犯罪。", "动作变成主语：[]"]],
+    ["动词能说清，就别绕",
+      ["p", "△ We **carried out an analysis of** the data.", "不推荐：意思简单，说法啰嗦", "语法没错，但有点啰嗦。"],
+      ["r", "We **analysed** the data.", "我们分析了数据。", "直接用动词：[]"]],
+    ["易错点：要变成名词形式",
+      ["w", "The **decide** to leave was hard.", "[the]后面，不能直接用动词。"],
+      ["r", "The **decision** to leave was hard.", "离开这个决定很难做。", "要用[decision]：[]"]]
+  ],
+  "quiz": ["His （） to help surprised us all.", "他拒绝帮忙，让我们都很意外。", "refuse", "refusal", "B", "[his]后面要用名词[refusal]"],
+  "ending": ["先问：有没有必要？",
+    {"show": "list", "items": ["正式文章：可以用名词", "动词能说清：直接用动词"], "say": "名词更书面，但不是越多越好。"}]
+}

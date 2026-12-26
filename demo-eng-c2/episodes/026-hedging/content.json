@@ -1,0 +1,23 @@
+{
+  "title": "Hedging",
+  "meaning": "把话说得留有余地",
+  "hero": ["It **would seem** that…", "不把话说死，更稳妥", "hedging"],
+  "chips": "would seem|suggest|tend to|arguably",
+  "say": "写报告时，怎么避免把话说死？",
+  "slides": [
+    ["数据和结论：留点余地",
+      ["p", "**It would seem that** the data is wrong.", "看来数据有误。", "看来是这样：[]"],
+      ["p", "The results **suggest that** the drug works.", "结果表明，这种药可能有效。", "不说[prove]：[]"]],
+    ["一般倾向，个人判断",
+      ["p", "Costs **tend to** rise in winter.", "成本往往在冬天上升。", "往往：[]"],
+      ["p", "This is **arguably** her best book.", "这可以说是她最好的书。", "可以说是：[]"]],
+    ["指出问题时，也更委婉",
+      ["p", "There **appears to be** a problem with the invoice.", "发票似乎有点问题。", "似乎有：[]"]],
+    ["留余地，一次就够",
+      ["p", "△ It **might possibly perhaps** be true.", "不推荐：一句里叠了三个", "叠得太多，反而没说清。"],
+      ["r", "It **may** be true.", "这可能是真的。", "一个就够：[]"]]
+  ],
+  "quiz": ["It would （） that he was right.", "看来他是对的。", "seems", "seem", "B", "[would]后面用动词原形"],
+  "ending": ["记住这三组",
+    {"show": "list", "items": ["看来：it would seem that", "表明：suggest that", "往往：tend to"], "say": "留点余地，但一句话用一次就够。"}]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "May Well or Might As Well",
+  "meaning": "很可能，还是不如就？",
+  "hero": ["may well / **might as well**", "多一个 as，意思就不同", "may well or might as well"],
+  "chips": "很可能|不如就|简直像",
+  "say": "[may well]和[might as well]，差在哪里？",
+  "slides": [
+    ["很可能，还是不如就？",
+      ["p", "She **may well** be right.", "她很可能是对的。", "很可能：[]"],
+      ["p", "We **might as well** walk. The bus is late.", "公交晚点了，我们不如走路吧。", "不如就：[]"]],
+    ["may as well：意思一样",
+      ["p", "You **may as well** stay for dinner.", "你不如留下来吃晚饭吧。", "也是不如就：[]"]],
+    ["might as well be doing：简直像",
+      ["p", "I **might as well** be talking to a wall.", "我简直像在对着墙说话。", "抱怨没用：[]"]],
+    ["易错点：后面不加 to",
+      ["w", "We might as well **to go** home.", "[might as well]后面，不加[to]。"],
+      ["r", "We might as well **go** home.", "我们不如回家吧。", "直接用动词原形：[]"]]
+  ],
+  "quiz": ["It's cloudy. It （） rain later.", "天阴了，晚点很可能会下雨。", "may well", "might as well", "A", "说的是可能性，用[may well]"],
+  "ending": ["看中间有没有 as",
+    {"show": "list", "items": ["may / might well：很可能", "may / might as well：不如就"], "say": "没有[as]是很可能，有[as]是不如就。"}]
+}

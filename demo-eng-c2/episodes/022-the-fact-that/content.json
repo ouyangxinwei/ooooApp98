@@ -1,0 +1,23 @@
+{
+  "title": "The Fact That",
+  "meaning": "that 后面，是内容还是修饰？",
+  "hero": ["**the fact that** he lied", "that 后面，就是事实的内容", "the fact that"],
+  "chips": "说明内容|修饰名词|不用 which",
+  "say": "[the fact that]，能换成[which]吗？",
+  "slides": [
+    ["说明内容，还是修饰名词？",
+      ["p", "**The fact that he lied** upset me.", "他撒谎这件事，让我很难过。", "事实就是他撒谎：[]"],
+      ["p", "**The fact that he mentioned** was wrong.", "他提到的那个事实是错的。", "他提到的事实：[]"]],
+    ["易错点：说明内容，不用 which",
+      ["w", "The fact **which** he lied upset me.", "说明内容时，不能用[which]。"],
+      ["r", "The fact **that** he lied upset me.", "他撒谎这件事，让我很难过。", "只能用[that]：[]"]],
+    ["这些名词也一样",
+      ["p", "There's **a rumour that** the shop is closing.", "有传言说，那家店要关门。", "传言的内容：[]"],
+      ["p", "I don't like **the idea that** we might fail.", "我不喜欢我们可能失败这种想法。", "想法的内容：[]"]],
+    ["despite 后面，可以接 the fact that",
+      ["p", "Despite **the fact that** it rained, we had fun.", "虽然下了雨，我们还是玩得很开心。", "后面接句子：[]"]]
+  ],
+  "quiz": ["I heard the news （） she had won.", "我听说了她获胜的消息。", "which", "that", "B", "说明消息的内容，用[that]"],
+  "ending": ["看从句缺不缺成分",
+    {"show": "list", "items": ["不缺：说明内容，只用 that", "缺宾语：修饰名词，that / which"], "say": "从句本身完整，就只能用[that]。"}]
+}

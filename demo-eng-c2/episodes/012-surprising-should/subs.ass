@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.60,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}surprising should
+Dialogue: 0,0:00:02.75,0:00:05.75,Main,,0,0,0,,{\fnSegoe UI}It's odd that he should say that{\fnMicrosoft YaHei}，是说应该吗？
+Dialogue: 0,0:00:06.15,0:00:09.66,Main,,0,0,0,,{\fnMicrosoft YaHei}觉得意外：{\fnSegoe UI}It's odd that he should say that.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他竟然那么说，真奇怪。
+Dialogue: 0,0:00:09.86,0:00:13.64,Main,,0,0,0,,{\fnMicrosoft YaHei}也是意外：{\fnSegoe UI}I'm surprised that you should think so.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你竟然这么想，我很惊讶。
+Dialogue: 0,0:00:14.09,0:00:17.27,Main,,0,0,0,,{\fnMicrosoft YaHei}更常见：{\fnSegoe UI}It's odd that he said that.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他那么说，真奇怪。
+Dialogue: 0,0:00:17.72,0:00:20.40,Main,,0,0,0,,{\fnSegoe UI}should{\fnMicrosoft YaHei}后面，不能用过去式。
+Dialogue: 0,0:00:20.54,0:00:24.68,Main,,0,0,0,,{\fnMicrosoft YaHei}已经发生：{\fnSegoe UI}It's a pity she should have left so soon.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她这么快就走了，真可惜。
+Dialogue: 0,0:00:25.13,0:00:29.55,Main,,0,0,0,,{\fnMicrosoft YaHei}没想到：{\fnSegoe UI}I turned round, and who should I see but Tom!\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我一转身，竟然看见了 Tom！
+Dialogue: 0,0:00:30.00,0:00:31.95,Main,,0,0,0,,{\fnSegoe UI}It's strange that he should ... it.
+Dialogue: 0,0:00:32.10,0:00:33.30,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:35.60,0:00:39.25,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}should{\fnMicrosoft YaHei}后面用动词原形
+Dialogue: 0,0:00:39.40,0:00:42.21,Main,,0,0,0,,{\fnSegoe UI}It's strange that he should forget it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他竟然会忘记，真奇怪。
+Dialogue: 0,0:00:42.66,0:00:45.95,Main,,0,0,0,,{\fnMicrosoft YaHei}前面表示意外，{\fnSegoe UI}should{\fnMicrosoft YaHei}就不是应该。

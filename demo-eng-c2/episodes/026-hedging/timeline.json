@@ -1,0 +1,76 @@
+{
+  "key": "ec7e206ce086",
+  "total": 48.55,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 1.958,
+      "text": "C2语法：hedging"
+    },
+    {
+      "start": 2.308,
+      "end": 5.001,
+      "text": "写报告时，怎么避免把话说死？"
+    },
+    {
+      "start": 5.601,
+      "end": 8.48,
+      "text": "看来是这样：It would seem that the data is wrong."
+    },
+    {
+      "start": 9.68,
+      "end": 13.262,
+      "text": "不说prove：The results suggest that the drug works."
+    },
+    {
+      "start": 14.712,
+      "end": 17.179,
+      "text": "往往：Costs tend to rise in winter."
+    },
+    {
+      "start": 18.379,
+      "end": 21.343,
+      "text": "可以说是：This is arguably her best book."
+    },
+    {
+      "start": 22.793,
+      "end": 25.952,
+      "text": "似乎有：There appears to be a problem with the invoice."
+    },
+    {
+      "start": 27.402,
+      "end": 29.392,
+      "text": "叠得太多，反而没说清。"
+    },
+    {
+      "start": 29.742,
+      "end": 31.684,
+      "text": "一个就够：It may be true."
+    },
+    {
+      "start": 33.134,
+      "end": 34.698,
+      "text": "It would ... that he was right."
+    },
+    {
+      "start": 35.048,
+      "end": 36.052,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 38.552,
+      "end": 41.938,
+      "text": "答案是B，would后面用动词原形"
+    },
+    {
+      "start": 42.288,
+      "end": 43.762,
+      "text": "It would seem that he was right."
+    },
+    {
+      "start": 45.212,
+      "end": 47.95,
+      "text": "留点余地，但一句话用一次就够。"
+    }
+  ]
+}

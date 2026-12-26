@@ -1,0 +1,76 @@
+{
+  "key": "ac010a406ab0",
+  "total": 53.367,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.373,
+      "text": "C2语法：place inversion"
+    },
+    {
+      "start": 2.723,
+      "end": 5.915,
+      "text": "墙上挂着一幅画，英语也能先说墙上吗？"
+    },
+    {
+      "start": 6.515,
+      "end": 9.475,
+      "text": "先说地点：On the wall hung a large portrait."
+    },
+    {
+      "start": 10.675,
+      "end": 14.08,
+      "text": "再说主语：At the end of the road stands an old church."
+    },
+    {
+      "start": 15.53,
+      "end": 19.2,
+      "text": "最后才出场：Next to the door sat a man I had never met."
+    },
+    {
+      "start": 20.65,
+      "end": 22.832,
+      "text": "这种倒装，不加did。"
+    },
+    {
+      "start": 23.182,
+      "end": 26.186,
+      "text": "动词直接提前：On the hill stood a castle."
+    },
+    {
+      "start": 27.636,
+      "end": 29.943,
+      "text": "主语是代词，不能这样倒装。"
+    },
+    {
+      "start": 30.293,
+      "end": 33.031,
+      "text": "代词放在动词前：Here she comes."
+    },
+    {
+      "start": 34.481,
+      "end": 37.212,
+      "text": "Where's the bus? Look, here ...!"
+    },
+    {
+      "start": 37.562,
+      "end": 38.566,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 41.066,
+      "end": 44.685,
+      "text": "答案是B，主语是代词it，不倒装"
+    },
+    {
+      "start": 45.035,
+      "end": 48.27,
+      "text": "Where's the bus? Look, here it comes!"
+    },
+    {
+      "start": 49.72,
+      "end": 52.767,
+      "text": "名词作主语才倒装，代词不倒装。"
+    }
+  ]
+}

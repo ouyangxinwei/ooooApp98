@@ -1,0 +1,22 @@
+{
+  "title": "Be To",
+  "meaning": "正式安排、命令、后来注定",
+  "hero": ["is to / **was to**", "新闻、通知和传记里常见", "be to"],
+  "chips": "正式安排|命令|后来注定",
+  "say": "新闻里常说[is to visit]，是什么意思？",
+  "slides": [
+    ["正式安排，还是命令？",
+      ["p", "The president **is to visit** Japan in May.", "总统将于五月访问日本。", "正式安排：[]"],
+      ["p", "You **are to report** to the manager at nine.", "你九点要向经理报到。", "命令：[]"]],
+    ["was to：后来注定发生",
+      ["p", "They said goodbye. They **were never to meet** again.", "他们道了别，此后再也没见面。", "后来的事：[]"]],
+    ["if … are to：要想",
+      ["p", "**If we are to succeed**, we need more time.", "要想成功，我们需要更多时间。", "要想做到：[]"]],
+    ["易错点：前面不加 will",
+      ["w", "The talks **will be to** start on Monday.", "[be to]本身就说将来，不加[will]。"],
+      ["r", "The talks **are to** start on Monday.", "会谈将于周一开始。", "直接用[are to]：[]"]]
+  ],
+  "quiz": ["The meeting is （） on Friday.", "会议将于周五举行。", "to hold", "to be held", "B", "会议是被举行的，用[to be held]"],
+  "ending": ["记住这三个意思",
+    {"show": "list", "items": ["正式安排或命令：is to do", "后来注定：was to do", "要想：if … are to do"], "say": "[be to]较正式，日常多用[going to]。"}]
+}

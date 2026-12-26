@@ -1,0 +1,76 @@
+{
+  "key": "5852bfa34f6a",
+  "total": 53.22,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.345,
+      "text": "C2语法：all I did was"
+    },
+    {
+      "start": 2.695,
+      "end": 5.139,
+      "text": "我只不过问了一句，英语怎么说？"
+    },
+    {
+      "start": 5.739,
+      "end": 8.845,
+      "text": "只做了这件事：All I did was ask a question."
+    },
+    {
+      "start": 10.045,
+      "end": 12.705,
+      "text": "只想要：All I want is a good night's sleep."
+    },
+    {
+      "start": 14.155,
+      "end": 17.881,
+      "text": "动词原形，更常见：All I did was ask a question."
+    },
+    {
+      "start": 19.081,
+      "end": 23.016,
+      "text": "加to，较正式：All I did was to ask a question."
+    },
+    {
+      "start": 24.466,
+      "end": 27.098,
+      "text": "all后面，不能接what。"
+    },
+    {
+      "start": 27.448,
+      "end": 30.999,
+      "text": "用that，也可以省略：All that I did was ask."
+    },
+    {
+      "start": 32.449,
+      "end": 35.954,
+      "text": "唯一能做的：The only thing we can do is wait for an answer."
+    },
+    {
+      "start": 37.404,
+      "end": 38.924,
+      "text": "... I need is a few more minutes."
+    },
+    {
+      "start": 39.274,
+      "end": 40.277,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 42.777,
+      "end": 45.9,
+      "text": "答案是A，all后面不接what"
+    },
+    {
+      "start": 46.25,
+      "end": 47.966,
+      "text": "All I need is a few more minutes."
+    },
+    {
+      "start": 49.416,
+      "end": 52.62,
+      "text": "这里的all不是全部，而是只。"
+    }
+  ]
+}

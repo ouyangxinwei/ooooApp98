@@ -1,0 +1,22 @@
+{
+  "title": "Spoken Tails",
+  "meaning": "先说感受，再补一句是什么",
+  "hero": ["They're great, **those shoes**", "口语里，把名词补在最后", "spoken tails"],
+  "chips": "先用代词|再补名词|口语",
+  "say": "真好看，那双鞋。英语也能这样说吗？",
+  "slides": [
+    ["先用代词，再补名词",
+      ["p", "**They**'re great, **those shoes**.", "真不错，那双鞋。", "补充是什么：[]"],
+      ["p", "**He**'s very clever, **your brother**.", "他很聪明，你弟弟。", "补充是谁：[]"]],
+    ["也可以先说名词",
+      ["p", "**Your brother**, is **he** coming tonight?", "你弟弟，他今晚来吗？", "先提话题，再问：[]"]],
+    ["易错点：前面的主语不能丢",
+      ["w", "**Are great**, those shoes.", "句子前面，少了主语。"],
+      ["r", "**They're** great, those shoes.", "真不错，那双鞋。", "要保留代词：[]"]],
+    ["写文章时，用一般语序",
+      ["p", "**Those shoes** are great.", "那双鞋很不错。", "书面语：[]"]]
+  ],
+  "quiz": ["（） a lovely place, this café.", "真是个好地方，这家咖啡馆。", "It's", "Is", "A", "前面的主语[it]不能省"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["先用代词，后补名词", "前面的主语不能丢", "用在口语，不用在正式文章"], "say": "说话时可以后补，写文章用一般语序。"}]
+}

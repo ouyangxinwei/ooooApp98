@@ -1,0 +1,71 @@
+{
+  "key": "72ae8b6436c1",
+  "total": 50.226,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.522,
+      "text": "C2语法：I find it odd that"
+    },
+    {
+      "start": 2.872,
+      "end": 6.069,
+      "text": "I find it odd that，这个it指什么？"
+    },
+    {
+      "start": 6.669,
+      "end": 9.675,
+      "text": "觉得奇怪：I find it odd that nobody complained."
+    },
+    {
+      "start": 10.875,
+      "end": 14.21,
+      "text": "明确表示：She made it clear that she wasn't interested."
+    },
+    {
+      "start": 15.66,
+      "end": 18.689,
+      "text": "很难做到：The noise made it hard to concentrate."
+    },
+    {
+      "start": 20.139,
+      "end": 23.121,
+      "text": "makes后面，少了占位的it。"
+    },
+    {
+      "start": 23.471,
+      "end": 26.89,
+      "text": "要加上it：The app makes it easy to pay bills."
+    },
+    {
+      "start": 28.34,
+      "end": 31.949,
+      "text": "客气地请求：I'd appreciate it if you could reply by Friday."
+    },
+    {
+      "start": 33.399,
+      "end": 35.082,
+      "text": "He found ... hard to say no."
+    },
+    {
+      "start": 35.432,
+      "end": 36.432,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 38.932,
+      "end": 43.317,
+      "text": "答案是A，用it占位，后面再接to do"
+    },
+    {
+      "start": 43.667,
+      "end": 45.189,
+      "text": "He found it hard to say no."
+    },
+    {
+      "start": 46.639,
+      "end": 49.626,
+      "text": "内容太长，就先用it占位。"
+    }
+  ]
+}

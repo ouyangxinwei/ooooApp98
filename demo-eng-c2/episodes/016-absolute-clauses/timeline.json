@@ -1,0 +1,71 @@
+{
+  "key": "7a7774127a29",
+  "total": 50.972,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.593,
+      "text": "C2语法：absolute clauses"
+    },
+    {
+      "start": 2.943,
+      "end": 5.507,
+      "text": "天气允许的话，用两个词怎么说？"
+    },
+    {
+      "start": 6.107,
+      "end": 9.151,
+      "text": "天气允许：Weather permitting, we'll eat outside."
+    },
+    {
+      "start": 10.351,
+      "end": 13.608,
+      "text": "总的来看：All things considered, it was a good year."
+    },
+    {
+      "start": 15.058,
+      "end": 18.439,
+      "text": "工作是被做完的：His work finished, he went home."
+    },
+    {
+      "start": 19.889,
+      "end": 22.424,
+      "text": "标准书面语里，这样连接不对。"
+    },
+    {
+      "start": 22.774,
+      "end": 26.325,
+      "text": "改成分词：The weather being fine, we ate outside."
+    },
+    {
+      "start": 27.775,
+      "end": 30.988,
+      "text": "更自然：The weather was fine, so we ate outside."
+    },
+    {
+      "start": 32.438,
+      "end": 34.967,
+      "text": "The last bus ... left, we had to walk."
+    },
+    {
+      "start": 35.317,
+      "end": 36.317,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 38.817,
+      "end": 43.158,
+      "text": "答案是B，中间没有连词，所以用分词having"
+    },
+    {
+      "start": 43.508,
+      "end": 46.085,
+      "text": "The last bus having left, we had to walk."
+    },
+    {
+      "start": 47.535,
+      "end": 50.372,
+      "text": "分词自带主语，中间就不用连词。"
+    }
+  ]
+}

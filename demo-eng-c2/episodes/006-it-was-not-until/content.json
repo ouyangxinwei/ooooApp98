@@ -1,0 +1,22 @@
+{
+  "title": "It Was Not Until",
+  "meaning": "直到……才",
+  "hero": ["It was **not until**… **that**…", "强调事情发生得晚", "it was not until"],
+  "chips": "not until|that|不倒装",
+  "say": "直到半夜雨才停，怎么强调这个才字？",
+  "slides": [
+    ["强调“直到……才”",
+      ["p", "The rain **didn't stop until** midnight.", "雨到半夜才停。", "一般说法：[]"],
+      ["p", "**It was not until** midnight **that** the rain stopped.", "直到半夜，雨才停。", "强调时间：[]"]],
+    ["until 后面，也可以接句子",
+      ["p", "**It wasn't until** I got home **that** I noticed.", "直到回到家，我才发现。", "接句子：[]"]],
+    ["易错点：that 后面不倒装",
+      ["w", "It was not until then that **did I understand**.", "[that]后面，不能倒装。"],
+      ["r", "It was not until then that **I understood**.", "直到那时，我才明白。", "用陈述语序：[]"]],
+    ["Not until 开头，才要倒装",
+      ["p", "**Not until** midnight **did** the rain stop.", "直到半夜，雨才停。", "主句倒装：[]"]]
+  ],
+  "quiz": ["It was not until 2010 （）.", "直到2010年，他们才见面。", "did they meet", "that they met", "B", "前面有[it was]，后面用[that]，不倒装"],
+  "ending": ["看用什么开头",
+    {"show": "list", "items": ["It was not until … that：不倒装", "Not until … did：要倒装"], "say": "有[it was]就不倒装，[not until]开头才倒装。"}]
+}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.68,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}nominalisation
+Dialogue: 0,0:00:02.83,0:00:05.30,Main,,0,0,0,,{\fnMicrosoft YaHei}论文里，为什么那么多名词？
+Dialogue: 0,0:00:05.70,0:00:11.10,Main,,0,0,0,,{\fnMicrosoft YaHei}日常：{\fnSegoe UI}They decided to close the school. People were angry.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们决定关闭学校，大家很生气。
+Dialogue: 0,0:00:11.30,0:00:15.43,Main,,0,0,0,,{\fnMicrosoft YaHei}书面：{\fnSegoe UI}The decision to close the school angered people.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}关闭学校的决定激怒了大家。
+Dialogue: 0,0:00:15.88,0:00:20.83,Main,,0,0,0,,{\fnMicrosoft YaHei}动作变成主语：{\fnSegoe UI}The introduction of the new law reduced crime.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}新法的实施减少了犯罪。
+Dialogue: 0,0:00:21.28,0:00:23.56,Main,,0,0,0,,{\fnMicrosoft YaHei}语法没错，但有点啰嗦。
+Dialogue: 0,0:00:23.71,0:00:27.36,Main,,0,0,0,,{\fnMicrosoft YaHei}直接用动词：{\fnSegoe UI}We analysed the data.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们分析了数据。
+Dialogue: 0,0:00:27.81,0:00:30.68,Main,,0,0,0,,{\fnSegoe UI}the{\fnMicrosoft YaHei}后面，不能直接用动词。
+Dialogue: 0,0:00:30.83,0:00:34.97,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}decision：{\fnSegoe UI}The decision to leave was hard.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}离开这个决定很难做。
+Dialogue: 0,0:00:35.42,0:00:37.57,Main,,0,0,0,,{\fnSegoe UI}His ... to help surprised us all.
+Dialogue: 0,0:00:37.72,0:00:38.92,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:41.22,0:00:45.35,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}his{\fnMicrosoft YaHei}后面要用名词{\fnSegoe UI}refusal
+Dialogue: 0,0:00:45.50,0:00:48.70,Main,,0,0,0,,{\fnSegoe UI}His refusal to help surprised us all.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他拒绝帮忙，让我们都很意外。
+Dialogue: 0,0:00:49.14,0:00:52.00,Main,,0,0,0,,{\fnMicrosoft YaHei}名词更书面，但不是越多越好。

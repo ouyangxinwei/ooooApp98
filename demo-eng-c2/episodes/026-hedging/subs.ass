@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.16,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}hedging
+Dialogue: 0,0:00:02.31,0:00:05.20,Main,,0,0,0,,{\fnMicrosoft YaHei}写报告时，怎么避免把话说死？
+Dialogue: 0,0:00:05.60,0:00:09.48,Main,,0,0,0,,{\fnMicrosoft YaHei}看来是这样：{\fnSegoe UI}It would seem that the data is wrong.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}看来数据有误。
+Dialogue: 0,0:00:09.68,0:00:14.26,Main,,0,0,0,,{\fnMicrosoft YaHei}不说{\fnSegoe UI}prove：{\fnSegoe UI}The results suggest that the drug works.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}结果表明，这种药可能有效。
+Dialogue: 0,0:00:14.71,0:00:18.18,Main,,0,0,0,,{\fnMicrosoft YaHei}往往：{\fnSegoe UI}Costs tend to rise in winter.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}成本往往在冬天上升。
+Dialogue: 0,0:00:18.38,0:00:22.34,Main,,0,0,0,,{\fnMicrosoft YaHei}可以说是：{\fnSegoe UI}This is arguably her best book.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这可以说是她最好的书。
+Dialogue: 0,0:00:22.79,0:00:26.95,Main,,0,0,0,,{\fnMicrosoft YaHei}似乎有：{\fnSegoe UI}There appears to be a problem with the invoice.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}发票似乎有点问题。
+Dialogue: 0,0:00:27.40,0:00:29.59,Main,,0,0,0,,{\fnMicrosoft YaHei}叠得太多，反而没说清。
+Dialogue: 0,0:00:29.74,0:00:32.68,Main,,0,0,0,,{\fnMicrosoft YaHei}一个就够：{\fnSegoe UI}It may be true.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这可能是真的。
+Dialogue: 0,0:00:33.13,0:00:34.90,Main,,0,0,0,,{\fnSegoe UI}It would ... that he was right.
+Dialogue: 0,0:00:35.05,0:00:36.25,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:38.55,0:00:42.14,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}would{\fnMicrosoft YaHei}后面用动词原形
+Dialogue: 0,0:00:42.29,0:00:44.76,Main,,0,0,0,,{\fnSegoe UI}It would seem that he was right.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}看来他是对的。
+Dialogue: 0,0:00:45.21,0:00:48.15,Main,,0,0,0,,{\fnMicrosoft YaHei}留点余地，但一句话用一次就够。

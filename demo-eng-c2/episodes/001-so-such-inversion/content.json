@@ -1,0 +1,22 @@
+{
+  "title": "So and Such Inversion",
+  "meaning": "如此……以至于，怎么倒装？",
+  "hero": ["**So great was** the demand…", "把程度提前，动词放到主语前", "so and such inversion"],
+  "chips": "so + 形容词|so + 副词|such was",
+  "say": "需求太大，票都卖光了，怎么说更有力？",
+  "slides": [
+    ["把 so 提前，语气更强",
+      ["p", "The demand was **so great** that tickets sold out.", "需求太大，票都卖光了。", "一般说法：[]"],
+      ["p", "**So great was** the demand that tickets sold out.", "需求如此之大，票都卖光了。", "书面、更有力：[]"]],
+    ["名词：用 such was",
+      ["p", "**Such was** the noise that we had to leave.", "噪音大到我们只好离开。", "[such was]加名词：[]"]],
+    ["副词：要加 do / does / did",
+      ["p", "**So badly did** he play that he was dropped.", "他打得太差，被踢出了阵容。", "一般动词，要加[did]：[]"]],
+    ["易错点：别忘了倒装",
+      ["w", "So tired **I was** that I fell asleep.", "[so]提前了，后面却没有倒装。"],
+      ["r", "So tired **was I** that I fell asleep.", "我累得睡着了。", "动词要放到主语前：[]"]]
+  ],
+  "quiz": ["（） was his anger that nobody dared to speak.", "他气得没人敢说话。", "So", "Such", "B", "后面是名词[his anger]，用[such was]"],
+  "ending": ["看后面是什么词",
+    {"show": "list", "items": ["so + 形容词 + be", "so + 副词 + did", "such was + 名词"], "say": "程度提前，后面就要倒装。"}]
+}

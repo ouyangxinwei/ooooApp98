@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.30,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}be to
+Dialogue: 0,0:00:02.45,0:00:05.94,Main,,0,0,0,,{\fnMicrosoft YaHei}新闻里常说{\fnSegoe UI}is to visit{\fnMicrosoft YaHei}，是什么意思？
+Dialogue: 0,0:00:06.34,0:00:10.60,Main,,0,0,0,,{\fnMicrosoft YaHei}正式安排：{\fnSegoe UI}The president is to visit Japan in May.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}总统将于五月访问日本。
+Dialogue: 0,0:00:10.80,0:00:14.64,Main,,0,0,0,,{\fnMicrosoft YaHei}命令：{\fnSegoe UI}You are to report to the manager at nine.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你九点要向经理报到。
+Dialogue: 0,0:00:15.09,0:00:20.44,Main,,0,0,0,,{\fnMicrosoft YaHei}后来的事：{\fnSegoe UI}They said goodbye. They were never to meet again.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们道了别，此后再也没见面。
+Dialogue: 0,0:00:20.89,0:00:25.25,Main,,0,0,0,,{\fnMicrosoft YaHei}要想做到：{\fnSegoe UI}If we are to succeed, we need more time.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}要想成功，我们需要更多时间。
+Dialogue: 0,0:00:25.70,0:00:29.40,Main,,0,0,0,,{\fnSegoe UI}be to{\fnMicrosoft YaHei}本身就说将来，不加{\fnSegoe UI}will。
+Dialogue: 0,0:00:29.55,0:00:33.89,Main,,0,0,0,,{\fnMicrosoft YaHei}直接用{\fnSegoe UI}are to：{\fnSegoe UI}The talks are to start on Monday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}会谈将于周一开始。
+Dialogue: 0,0:00:34.34,0:00:36.29,Main,,0,0,0,,{\fnSegoe UI}The meeting is ... on Friday.
+Dialogue: 0,0:00:36.44,0:00:37.65,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:39.95,0:00:43.94,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，会议是被举行的，用{\fnSegoe UI}to be held
+Dialogue: 0,0:00:44.09,0:00:46.92,Main,,0,0,0,,{\fnSegoe UI}The meeting is to be held on Friday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}会议将于周五举行。
+Dialogue: 0,0:00:47.37,0:00:51.23,Main,,0,0,0,,{\fnSegoe UI}be to{\fnMicrosoft YaHei}较正式，日常多用{\fnSegoe UI}going to。

@@ -1,0 +1,23 @@
+{
+  "title": "Whatever and However",
+  "meaning": "无论什么，无论多么",
+  "hero": ["**However hard** I try…", "however 不只是“然而”", "whatever and however"],
+  "chips": "无论什么|无论多么|no matter",
+  "say": "[However hard I try]，是说然而吗？",
+  "slides": [
+    ["无论什么，无论多么",
+      ["p", "**Whatever you do**, don't press that button.", "无论如何，别按那个按钮。", "无论做什么：[]"],
+      ["p", "**However hard** I try, I can't remember.", "无论我怎么努力，都想不起来。", "无论多努力：[]"]],
+    ["口语里，更常用 no matter",
+      ["p", "**No matter how hard** I try, I can't remember.", "无论我怎么努力，都想不起来。", "意思一样：[]"]],
+    ["易错点：形容词、副词要紧跟 however",
+      ["w", "However **I try hard**, I can't sleep.", "[hard]的位置不对。"],
+      ["r", "However **hard I try**, I can't sleep.", "无论怎么努力，我都睡不着。", "要紧跟在后面：[]"]],
+    ["有时可以省略动词",
+      ["p", "**Whatever the reason**, you should have called.", "不管什么原因，你都该打个电话。", "省略了[is]或[was]。"],
+      {"say": "[Whatever the reason, you should have called.]", "tr": "不管什么原因，你都该打个电话。"}]
+  ],
+  "quiz": ["（） rich he is, he isn't happy.", "无论他多有钱，都不快乐。", "However", "Whatever", "A", "后面是形容词[rich]，用[however]"],
+  "ending": ["看后面跟什么",
+    {"show": "list", "items": ["whatever + 句子或名词", "however + 形容词 / 副词", "口语：no matter what / how"], "say": "[however]后面，紧跟形容词或副词。"}]
+}

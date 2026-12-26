@@ -1,0 +1,22 @@
+{
+  "title": "I Find It Odd That",
+  "meaning": "用 it 占位，长内容放后面",
+  "hero": ["I find **it** odd **that**…", "it 先占位，真正的内容在后面", "I find it odd that"],
+  "chips": "find it|make it|appreciate it",
+  "say": "[I find it odd that]，这个[it]指什么？",
+  "slides": [
+    ["it 占位，that 从句在后",
+      ["p", "I **find it odd that** nobody complained.", "我觉得奇怪，竟然没人抱怨。", "觉得奇怪：[]"],
+      ["p", "She **made it clear that** she wasn't interested.", "她明确表示自己没兴趣。", "明确表示：[]"]],
+    ["后面也可以接 to do",
+      ["p", "The noise **made it hard to** concentrate.", "噪音让人很难集中精神。", "很难做到：[]"]],
+    ["易错点：别漏掉 it",
+      ["w", "The app **makes easy** to pay bills.", "[makes]后面，少了占位的[it]。"],
+      ["r", "The app **makes it easy** to pay bills.", "这个应用让付账单变得简单。", "要加上[it]：[]"]],
+    ["写邮件时很有用",
+      ["p", "I'd **appreciate it if** you could reply by Friday.", "如能在周五前回复，不胜感激。", "客气地请求：[]"]]
+  ],
+  "quiz": ["He found （） hard to say no.", "他觉得很难拒绝。", "it", "that", "A", "用[it]占位，后面再接[to do]"],
+  "ending": ["记住这三个搭配",
+    {"show": "list", "items": ["find it + 形容词 + that / to do", "make it + 形容词 + that / to do", "appreciate it if"], "say": "内容太长，就先用[it]占位。"}]
+}

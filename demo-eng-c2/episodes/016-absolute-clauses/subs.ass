@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.79,Main,,0,0,0,,{\fnMicrosoft YaHei}C2语法：{\fnSegoe UI}absolute clauses
+Dialogue: 0,0:00:02.94,0:00:05.71,Main,,0,0,0,,{\fnMicrosoft YaHei}天气允许的话，用两个词怎么说？
+Dialogue: 0,0:00:06.11,0:00:10.15,Main,,0,0,0,,{\fnMicrosoft YaHei}天气允许：{\fnSegoe UI}Weather permitting, we'll eat outside.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}天气允许的话，我们在外面吃。
+Dialogue: 0,0:00:10.35,0:00:14.61,Main,,0,0,0,,{\fnMicrosoft YaHei}总的来看：{\fnSegoe UI}All things considered, it was a good year.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}总的来看，这是不错的一年。
+Dialogue: 0,0:00:15.06,0:00:19.44,Main,,0,0,0,,{\fnMicrosoft YaHei}工作是被做完的：{\fnSegoe UI}His work finished, he went home.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}工作做完后，他就回家了。
+Dialogue: 0,0:00:19.89,0:00:22.62,Main,,0,0,0,,{\fnMicrosoft YaHei}标准书面语里，这样连接不对。
+Dialogue: 0,0:00:22.77,0:00:27.32,Main,,0,0,0,,{\fnMicrosoft YaHei}改成分词：{\fnSegoe UI}The weather being fine, we ate outside.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}天气不错，我们就在外面吃了。
+Dialogue: 0,0:00:27.78,0:00:31.99,Main,,0,0,0,,{\fnMicrosoft YaHei}更自然：{\fnSegoe UI}The weather was fine, so we ate outside.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}天气不错，所以我们在外面吃了。
+Dialogue: 0,0:00:32.44,0:00:35.17,Main,,0,0,0,,{\fnSegoe UI}The last bus ... left, we had to walk.
+Dialogue: 0,0:00:35.32,0:00:36.52,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:38.82,0:00:43.36,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，中间没有连词，所以用分词{\fnSegoe UI}having
+Dialogue: 0,0:00:43.51,0:00:47.08,Main,,0,0,0,,{\fnSegoe UI}The last bus having left, we had to walk.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}末班车已经开走，我们只好走路。
+Dialogue: 0,0:00:47.54,0:00:50.57,Main,,0,0,0,,{\fnMicrosoft YaHei}分词自带主语，中间就不用连词。

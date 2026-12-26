@@ -51,6 +51,7 @@
 python demo-eng-c1/build.py --check
 python demo-eng-c1/build.py 001-past-modals
 python demo-eng-c1/assemble.py 1
+python demo-eng-c1/assemble_all.py   # 把全部视频拼成合集 videos/c1-all/
 ```
 
 成片只留在本地。共用代码在 `common/lesson.py`。

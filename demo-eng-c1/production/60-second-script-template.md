@@ -1,6 +1,6 @@
 # 60-Second C1 Grammar Video Script Template
 
-**Purpose:** Convert an editorially approved content card into a short lesson without deleting meaning-critical conditions.
+**Purpose:** Convert a content card into a short lesson without deleting meaning-critical conditions.
 
 ## Required metadata
 - Topic ID / title:
@@ -33,7 +33,7 @@
 2. Do not turn tendencies into absolute rules.
 3. Do not assign probability percentages to modals without a defensible source.
 4. Do not claim “native speakers always…” or “C1 exams always…” without evidence.
-5. If the card is not editorially approved, do not produce a publish-ready script.
+5. Cover only the points listed under “视频必讲” in the card; the user decides when a card goes into production.
 6. Keep a source note in production metadata even if citations are not spoken.
 
 ## Final read-through

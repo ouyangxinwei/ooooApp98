@@ -38,7 +38,6 @@ Use this checklist for every content card and again before publishing its video.
 ## Status definitions
 - **Draft:** content exists but has not passed editorial review.
 - **Reviewed:** reviewed against the checklist; any unresolved caveats are explicitly recorded.
-- **Script-ready:** card is reviewed and can safely be converted to a video script.
 - **Published:** video asset and publication record are available.
 
 A checklist tick is an editorial record, not a claim of corpus validation or independent peer review.

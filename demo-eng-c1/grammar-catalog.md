@@ -36,7 +36,7 @@
 | C1-023 | Narrative Tenses and Shifts in Perspective | 叙事背景、事件推进与视角切换 |
 | C1-024 | Perfect Aspect: Result, Duration and Viewpoint | 完成体结果/持续/过程焦点 |
 | C1-025 | Future Time Perspectives: Continuous and Perfect Forms | 将来进行、将来完成及将来完成进行 |
-| C1-026 | Modal Verbs for Deduction and Probability | 推断强度与证据判断 |
+| C1-026 | Present-Time Deduction with Modals: Checkpoint | 现在推断；与 C1-001 重复较多，作为其附属模块，不单独发布 |
 | C1-027 | No Sooner / Hardly / Scarcely Temporal Inversion | 时间先后搭配与倒装 |
 | C1-028 | Causative Have and Get in Nuanced Use | 使役、安排服务与遭遇义 |
 | C1-029 | Perfect Gerunds and Perfect Infinitives | 完成式非谓语的时间关系与语态 |
@@ -47,7 +47,7 @@
 ## 目录使用说明
 
 - Core 先制作；Supplementary 根据学习需求和素材质量选做。
-- C1-032 是附属纠错模块，不计入独立主线视频数。
+- C1-026、C1-032 是附属模块，不计入独立主线视频数。
 - 先明确教学目标、语义边界和语域，再撰写 60 秒脚本。
 - 不以条目数量作为质量指标；后续仍允许合并、拆分或删除。
 - 详见 [第二轮逐项审核记录](./second-review.md) 与 [审核规则](./review-policy.md)。

@@ -1,8 +1,8 @@
 # C1 Core Editorial Review Plan
 
-**Project version:** 0.7.0  
+**Project version:** 0.8.0  
 **Branch:** main  
-**Status:** Batch 01 (C1-001–C1-005) and Batch 02 (C1-006–C1-010) AI editorial review completed; subsequent batches remain pending.
+**Status:** Batch 01 (C1-001–C1-005), Batch 02 (C1-006–C1-010) and Batch 03 (C1-011–C1-015) AI editorial review completed; subsequent batches remain pending.
 
 ## Purpose
 
@@ -25,7 +25,7 @@ Record status, exact corrections, usage/register restrictions, example decisions
 
 - Batch 1: C1-001–C1-005 — **Reviewed**
 - Batch 2: C1-006–C1-010 — **Reviewed**
-- Batch 3: C1-011–C1-015 — Pending
+- Batch 3: C1-011–C1-015 — **Reviewed**
 - Batch 4: C1-016–C1-020 — Pending
 - Batch 5: C1-021–C1-022 — Pending
 
@@ -49,8 +49,8 @@ Grammar references support form and usage descriptions; they do not automaticall
 
 ## Current baseline
 
-At v0.7.0, all 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist. C1-001–C1-010 have completed AI editorial review and are marked Reviewed. C1-011–C1-022 remain pending full review. No Core card is marked Script-ready: spoken-script timing, human review and production checks remain open.
+At v0.8.0, all 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist. C1-001–C1-015 have completed AI editorial review and are marked Reviewed. C1-016–C1-022 remain pending full review. No Core card is marked Script-ready: spoken-script timing, human review and production checks remain open.
 
 ## Immediate next action
 
-Start Batch 3 (C1-011–C1-015), applying the same full review standard to every card. Do not expand the topic inventory.
+Start Batch 4 (C1-016–C1-020), applying the same full review standard to every card. Do not expand the topic inventory.

@@ -1,8 +1,8 @@
 # C1 Core Editorial Review Plan
 
-**Project version:** 0.9.0  
+**Project version:** 1.0.0  
 **Branch:** main  
-**Status:** Batch 01 (C1-001–C1-005), Batch 02 (C1-006–C1-010), Batch 03 (C1-011–C1-015) and Batch 04 (C1-016–C1-020) AI editorial review completed; Batch 05 remains pending.
+**Status:** Batch 01 (C1-001–C1-005), Batch 02 (C1-006–C1-010), Batch 03 (C1-011–C1-015) and Batch 04 (C1-016–C1-020) and Batch 05 (C1-021–C1-022) AI editorial review completed.
 
 ## Purpose
 
@@ -27,7 +27,7 @@ Record status, exact corrections, usage/register restrictions, example decisions
 - Batch 2: C1-006–C1-010 — **Reviewed**
 - Batch 3: C1-011–C1-015 — **Reviewed**
 - Batch 4: C1-016–C1-020 — **Reviewed**
-- Batch 5: C1-021–C1-022 — Pending
+- Batch 5: C1-021–C1-022 — **Reviewed**
 
 After Core review, apply the same standard to Supplementary C1-023–C1-031 and attached C1-032. Core remains the first production priority.
 
@@ -49,8 +49,8 @@ Grammar references support form and usage descriptions; they do not automaticall
 
 ## Current baseline
 
-At v0.9.0, all 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist. C1-001–C1-020 have completed AI editorial review and are marked Reviewed. C1-021–C1-022 remain pending full review. No Core card is marked Script-ready: spoken-script timing, independent human review and production checks remain open.
+At v1.0.0, all 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist. C1-001–C1-022 have completed AI editorial review and are marked Reviewed. No Core card is marked Script-ready: independent human review, source/corpus validation where needed, spoken-script drafting and timing, and production checks remain open.
 
 ## Immediate next action
 
-Start Batch 5 (C1-021–C1-022), applying the same full review standard to both remaining Core cards. Do not expand the topic inventory.
+The Core editorial-review phase is complete. Next, assess cards individually for Script-ready status, beginning with independent human review, source-to-claim checks and 60-second spoken-script feasibility. Do not expand the topic inventory.

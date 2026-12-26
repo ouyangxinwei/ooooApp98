@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- 约 60 秒的日本介绍（日语学习者版）。画面只由 render(t) 决定。小图标来自 Lucide（icons/LICENSE），大图形为手绘 SVG，地图是示意图。 -->
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>japan60</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;background:#fdf6ec;color:#24324a;font-family:"Microsoft YaHei",sans-serif}
+  [lang=ja]{font-family:"Yu Gothic","Meiryo",sans-serif;font-weight:700}
+  .scene{position:absolute;inset:0}
+  .scene>svg{position:absolute;inset:0}
+  h2{position:absolute;left:110px;top:64px;margin:0;font:700 70px "Yu Mincho","SimSun",serif;letter-spacing:8px}
+  h2 small{margin-left:30px;font:400 34px "Microsoft YaHei";letter-spacing:4px;color:#b5473f}
+  .word{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;border-radius:30px;
+    background:rgba(255,255,255,.93);color:#24324a;box-shadow:0 22px 46px rgba(40,30,60,.22)}
+  .word .ja{font-size:74px;line-height:1.5} .word rt{font-size:28px;color:#b5473f;font-weight:500}
+  .word .zh{font-size:32px;color:#6b748c}
+  .word i{display:flex;align-items:center;justify-content:center;width:104px;height:104px;border-radius:50%;color:#fff;background:var(--c)}
+  #sub{position:absolute;left:94px;right:94px;top:914px;height:102px;border-radius:24px;background:rgba(24,28,46,.86);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:50px;font-weight:700;white-space:pre}
+  #sub [lang=ja]{color:#ffd36b}
+</style></head><body>
+<div id="stage"></div>
+<div id="sub"></div>
+<script>
+const ICONS = __ICONS__, CUES = __CUES__, TOTAL = __TOTAL__;
+const icon = (n, s) => ICONS[n].replace('width="24"', `width="${s}"`).replace('height="24"', `height="${s}"`).replace('stroke-width="2"', 'stroke-width="1.7"');
+const svg = inner => `<svg width="1920" height="1080">${inner}</svg>`;
+const bg = (a, b, id) => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="1920" height="1080" fill="url(#${id})"/>`;
+const word = (w, kana, zh, x, y, width, height, ic, color) =>
+  `<div class="word" style="left:${x}px;top:${y}px;width:${width}px;height:${height}px;--c:${color}">${ic ? `<i>${icon(ic, 62)}</i>` : ""}
+   <div class="ja" lang="ja">${kana ? `<ruby>${w}<rt>${kana}</rt></ruby>` : w}</div><div class="zh">${zh}</div></div>`;
+const fuji = bg("#fdf6ec", "#f6cfcd", "g0") +
+  `<circle cx="1330" cy="300" r="215" fill="#d2423b"/>
+   <path d="M690 1080 L690 860 C950 720 1100 500 1220 350 Q1250 322 1280 342 Q1330 318 1385 345 Q1410 326 1440 352 C1560 500 1720 720 1960 860 V1080 Z" fill="#4d6698"/>
+   <path d="M1220 350 Q1250 322 1280 342 Q1330 318 1385 345 Q1410 326 1440 352 L1530 468 L1470 445 L1435 500 L1385 440 L1335 505 L1290 438 L1240 490 L1200 448 L1135 462 Z" fill="#fff"/>
+   <path d="M0 800 Q420 720 860 805 T1920 790 V1080 H0 Z" fill="#ebb7bd"/><g class="petals"></g>`;
+// 列岛示意图：只表现四个大岛的大致位置
+const ISLANDS = [
+  "M1500 130 L1575 200 L1690 215 L1650 290 L1555 290 L1520 345 L1475 320 L1505 270 L1465 235 Z",
+  "M1500 370 L1545 385 L1555 470 L1520 560 L1530 620 L1470 640 L1420 610 L1330 665 L1290 640 L1215 660 L1120 690 L1000 700 L940 735 L905 710 L1000 650 L1120 625 L1200 590 L1280 575 L1345 545 L1420 520 L1440 440 Z",
+  "M1045 735 L1135 715 L1215 720 L1200 770 L1145 760 L1100 810 L1050 780 Z",
+  "M870 735 L945 765 L975 820 L945 900 L895 885 L880 830 L835 815 L845 765 Z"];
+const city = () => { let s = "", x = 0, k = 0;
+  while (x < 1920) { const w = 100 + (k * 53) % 90, h = 210 + (k * 137) % 360; s += `<rect x="${x}" y="${830 - h}" width="${w}" height="${h}" fill="#1b2750"/>`;
+    for (let yy = 850 - h; yy < 800; yy += 46) for (let xx = x + 18; xx < x + w - 24; xx += 34)
+      if ((xx * 7 + yy * 13 + k) % 5 < 2) s += `<rect x="${xx}" y="${yy}" width="14" height="22" fill="#ffd879"/>`;
+    x += w + 14; k++; }
+  return s; };
+const roof = (y, w) => `<path d="M${1520 - w} ${y + 40} Q1520 ${y - 6} ${1520 + w} ${y + 40} L${1520 + w - 40} ${y + 52} H${1520 - w + 40} Z"/><rect x="${1520 - w * .45}" y="${y + 52}" width="${w * .9}" height="62"/>`;
+const SCENES = [
+  svg(fuji) + `<h2 style="font-size:150px;top:110px;left:130px">日本<small>一分钟认识 · 学日语词</small></h2>` + word("日本", "にほん", "日本", 150, 420, 420, 260),
+  svg(bg("#dff1f7", "#a9d3e6", "g1") + ISLANDS.map(d => `<path class="isle" d="${d}" fill="#9db8a0" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>`).join("") +
+      `<text x="1700" y="870" font-size="28" fill="#4b6680">示意图</text>`) + `<h2>地理<small>ちり</small></h2>` +
+    word("島国", "しまぐに", "岛国", 110, 210, 420, 230) +
+    [["北海道","ほっかいどう"],["本州","ほんしゅう"],["四国","しこく"],["九州","きゅうしゅう"]].map(([w, k], i) =>
+      word(w, k, ["北海道","本州","四国","九州"][i], 110 + (i % 2) * 330, 480 + Math.floor(i / 2) * 200, 300, 180)).join(""),
+  svg(bg("#fdf6ec", "#f3e3d3", "g2")) + `<h2>四季<small>しき</small></h2>` +
+    [["花見","はなみ","春 · 赏樱","flower-2","#e27396"],["花火","はなび","夏 · 烟花","sparkles","#4a6aa5"],["紅葉","こうよう","秋 · 红叶","leaf","#d5602f"],["温泉","おんせん","冬 · 温泉","snowflake","#3f9fc4"]]
+      .map(([w, k, zh, ic, c], i) => word(w, k, zh, 110 + i * 436, 250, 390, 530, ic, c)).join(""),
+  svg(bg("#f7b267", "#f4845f", "g3") + `<circle cx="1180" cy="330" r="130" fill="#ffe3a3"/><g fill="#4a2333">${roof(230, 150)}${roof(344, 180)}${roof(458, 210)}${roof(572, 240)}<rect x="1515" y="140" width="10" height="100"/><rect x="1420" y="690" width="200" height="140"/></g>
+      <g fill="#b8322c"><path d="M790 430 Q1060 480 1330 430 L1320 485 Q1060 525 800 485 Z"/><rect x="850" y="540" width="420" height="36"/><rect x="895" y="480" width="44" height="350"/><rect x="1180" y="480" width="44" height="350"/></g>
+      <rect y="828" width="1920" height="252" fill="#4a2333"/>`) + `<h2>传统<small>でんとう</small></h2>` +
+    [["神社","じんじゃ","神社"],["お寺","おてら","寺院"],["着物","きもの","和服"],["茶道","さどう","茶道"]]
+      .map(([w, k, zh], i) => word(w, k, zh, 110 + (i % 2) * 320, 250 + Math.floor(i / 2) * 260, 290, 230)).join(""),
+  svg(bg("#0b1233", "#33386b", "g4") + `<circle cx="1640" cy="200" r="70" fill="#f4f0d8"/>${city()}<rect y="828" width="1920" height="252" fill="#0a0f26"/>
+      <g id="train"><path d="M0 760 H520 Q620 765 660 826 H0 Z" fill="#f4f7fc"/><rect y="796" width="630" height="10" fill="#2f6fd6"/>${[0,1,2,3,4,5,6].map(i => `<rect x="${40 + i * 66}" y="772" width="42" height="18" rx="6" fill="#31406b"/>`).join("")}</g>`) +
+    `<h2 style="color:#fff">现代<small style="color:#ffd879">げんだい</small></h2>` +
+    word("東京", "とうきょう", "东京", 420, 200, 440, 250) + word("新幹線", "しんかんせん", "新干线", 1000, 200, 440, 250),
+  svg(bg("#fff3e0", "#f8d9b8", "g5")) + `<h2>饮食<small>たべもの</small></h2>` +
+    word("寿司", "すし", "寿司", 140, 240, 480, 410, "fish", "#e8874a") + word("ラーメン", "", "拉面", 720, 240, 480, 410, "soup", "#c94b3f") +
+    word("いただきます", "", "我开动了", 1300, 240, 480, 410, "utensils", "#2f9c95"),
+  svg(fuji.replace('id="g0"', 'id="g6"').replace("url(#g0)", "url(#g6)")) + word("日本へようこそ", "", "欢迎来到日本", 130, 230, 720, 300)];
+const stage = document.getElementById("stage");
+stage.innerHTML = SCENES.map(s => `<section class="scene">${s}</section>`).join("");
+const scenes = [...document.querySelectorAll(".scene")], NS = "http://www.w3.org/2000/svg";
+document.querySelectorAll(".petals").forEach(g => { for (let i = 0; i < 24; i++) { const p = document.createElementNS(NS, "path");
+  p.setAttribute("d", "M0 -13 C10 -11 13 2 3 13 L0 8 L-3 13 C-13 2 -10 -11 0 -13 Z"); p.setAttribute("fill", i % 3 ? "#f29bb4" : "#f7bccb"); g.append(p); } });
+// 每个场景的起始时间，以及本场景里各日语词开口的时间
+const starts = scenes.map((_, s) => s ? CUES.find(c => c.scene === s).start - .4 : 0);
+const words = scenes.map((_, s) => CUES.filter(c => c.scene === s).flatMap(c => c.words));
+const clamp = x => Math.min(1, Math.max(0, x)), esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+function render(t) {
+  let cur = 0; starts.forEach((s, i) => { if (t >= s) cur = i; });
+  scenes.forEach((el, i) => {
+    el.style.display = i === cur || i === cur - 1 ? "block" : "none";
+    el.style.opacity = i === cur ? clamp((t - starts[i]) / .4 + (i ? 0 : .3)).toFixed(3) : 1;
+  });
+  const el = scenes[cur];
+  el.querySelectorAll(".word").forEach((w, i) => w.style.opacity = clamp((t - words[cur][i] + .1) / .3).toFixed(3));
+  el.querySelectorAll(".isle").forEach((p, i) => p.setAttribute("fill", t >= words[1][i + 1] ? "#2f8f6b" : "#9db8a0"));
+  el.querySelectorAll(".petals path").forEach((p, i) => {
+    const x = (i * 331 + t * (45 + i % 5 * 9)) % 2000 - 40, y = (i * 197 + t * (70 + i % 7 * 8)) % 940 - 30;
+    p.setAttribute("transform", `translate(${(x + 24 * Math.sin(t * 1.3 + i)).toFixed(1)} ${y.toFixed(1)}) rotate(${(i * 47 + t * 40).toFixed(1)}) scale(${.8 + i % 4 * .18})`);
+  });
+  const train = el.querySelector("#train");
+  if (train) { const k = clamp((t - words[4][1]) / 3.2); train.setAttribute("transform", `translate(${(-700 + k * 2700).toFixed(1)} 0)`); }
+  const cue = CUES.filter(c => c.scene === cur && t >= c.start).pop();
+  const sub = document.getElementById("sub");
+  sub.style.opacity = cue ? 1 : 0;
+  sub.innerHTML = cue ? cue.parts.map((p, i) => p.ja ? `<span lang="ja">${esc(p.ja)}</span>${cue.parts[i + 1] && cue.parts[i + 1].ja ? "、" : ""}` : esc(p.zh)).join("") : "";
+  return document.body.innerHTML;
+}
+render(0);
+</script></body></html>

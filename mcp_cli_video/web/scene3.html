@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- 第 3 场“MCP”的网页版样片。画面只由 render(t) 决定。图标来自 Lucide（icons/LICENSE）。 -->
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>scene3</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;width:1920px;height:1080px;overflow:hidden;position:relative;color:#f2f6ff;font-family:"Microsoft YaHei",sans-serif;
+    background:radial-gradient(900px 600px at 50% 45%,rgba(64,130,255,.22),transparent 70%),linear-gradient(160deg,#070d1f,#132a55)}
+  body::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(150,185,255,.16) 1.5px,transparent 2px);background-size:44px 44px;
+    -webkit-mask-image:radial-gradient(1200px 700px at 50% 45%,#000,transparent)}
+  h1{position:absolute;top:58px;width:100%;margin:0;text-align:center;font-size:68px;letter-spacing:2px}
+  h1 small{display:block;margin-top:6px;font:400 28px "Segoe UI";color:#8fb4f0;letter-spacing:6px}
+  svg.wires{position:absolute;inset:0}
+  .card{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:32px;
+    background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1.5px solid rgba(170,200,255,.28);
+    box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18)}
+  .big{flex-direction:column;gap:22px;font-size:44px;font-weight:700}
+  #ai{left:170px;top:345px;width:300px;height:320px}
+  #hub{left:760px;top:285px;width:300px;height:440px;border-color:#6fb1ff;
+    background:linear-gradient(165deg,#3a7be0,#1d478f);box-shadow:0 0 90px rgba(80,150,255,.45),0 30px 60px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+  .tool{left:1400px;width:390px;height:112px;justify-content:flex-start;gap:26px;padding-left:26px;font-size:42px;font-weight:700;border-radius:26px}
+  .tool span{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:20px;background:var(--c);box-shadow:0 0 30px var(--c)}
+  .icon{display:block}
+  #sub{position:absolute;left:94px;right:94px;top:914px;height:102px;border-radius:24px;background:rgba(3,7,18,.72);border:1px solid rgba(160,190,255,.16);
+    display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:700}
+</style></head><body>
+<h1 id="title">MCP：模型上下文协议<small>MODEL CONTEXT PROTOCOL</small></h1>
+<svg class="wires" width="1920" height="1080" fill="none" stroke-linecap="round"></svg>
+<div class="card big" id="ai"><i data-icon="bot" data-size="150" style="color:#bcd6ff"></i>AI</div>
+<div class="card big" id="hub"><i data-icon="plug" data-size="130"></i><div>统一接口</div></div>
+<div id="tools"></div>
+<div id="sub"></div>
+<script>
+const ICONS = __ICONS__, CUES = __CUES__;
+const TOOLS = [["git-branch","代码仓库","#3f8cff",245],["database","数据库","#22b573",390],["message-square","聊天工具","#e2a21c",535],["server","内部系统","#9a62e0",680]];
+document.getElementById("tools").innerHTML = TOOLS.map(([i,n,c,y]) =>
+  `<div class="card tool" style="top:${y}px;--c:${c}"><span><i data-icon="${i}" data-size="46"></i></span>${n}</div>`).join("");
+document.querySelectorAll("[data-icon]").forEach(e => {
+  e.className = "icon"; e.innerHTML = ICONS[e.dataset.icon];
+  const s = e.querySelector("svg"); s.setAttribute("width", e.dataset.size); s.setAttribute("height", e.dataset.size); s.setAttribute("stroke-width", 1.6);
+});
+const svg = document.querySelector(".wires"), NS = "http://www.w3.org/2000/svg";
+const wire = (d, color) => { const p = document.createElementNS(NS, "path"); p.setAttribute("d", d); p.setAttribute("stroke", color);
+  p.setAttribute("stroke-width", 6); p.setAttribute("pathLength", 1); p.style.strokeDasharray = "1 1"; svg.append(p); return p; };
+const main = wire("M485 505 H745", "#6fb1ff");
+const wires = TOOLS.map(([, , c, y], i) => wire(`M1060 ${400 + i * 70} C1230 ${400 + i * 70} 1220 ${y + 56} 1390 ${y + 56}`, c));
+const clamp = x => Math.min(1, Math.max(0, x));
+const show = (el, o) => el.style.opacity = o.toFixed(3);
+const draw = (p, k) => { p.style.strokeDashoffset = (1 - k).toFixed(3); p.style.opacity = k > 0 ? 1 : 0; };
+const $ = id => document.getElementById(id), tools = [...document.querySelectorAll(".tool")];
+// 只做淡入和连线生长，不做缩放和位移
+function render(t) {
+  const [, b, c] = CUES.map(x => x.start), state = [];
+  show($("title"), clamp(t / .5)); show($("ai"), clamp((t - .4) / .6));
+  draw(main, clamp((t - b) / .6)); show($("hub"), clamp((t - b - .3) / .6));
+  tools.forEach((el, i) => { const s = c + i * .45; draw(wires[i], clamp((t - s) / .5)); show(el, clamp((t - s - .25) / .5)); });
+  const cue = CUES.filter(x => t >= x.start).pop() || CUES[0];
+  $("sub").textContent = cue.text;
+  document.querySelectorAll("#title,.card,path").forEach(e => state.push(e.style.opacity, e.style.strokeDashoffset));
+  return state.join() + cue.text;
+}
+render(0);
+</script></body></html>

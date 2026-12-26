@@ -8,6 +8,7 @@
 python demo-eng-b2/build.py --check
 python demo-eng-b2/build.py 001-present-perfect-past-simple
 python demo-eng-b2/assemble.py 1
+python demo-eng-b2/assemble_all.py   # 把全部视频拼成合集 videos/b2-all/
 ```
 
 - 目录名是 `三位序号-英文短名`，每期视频是 `b2-两位期号.mp4`。

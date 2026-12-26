@@ -1,0 +1,29 @@
+{
+  "title": "MCP 和 CLI",
+  "slides": [
+    {"heading": "AI 怎样使用外部工具？", "lines": [
+      {"show": "hero", "ja": "MCP 和 CLI", "zh": "有什么区别？", "say": "MCP 和 CLI，有什么区别？"},
+      {"show": "chips", "items": ["查数据", "改文件", "发消息"], "say": "它们都能让 AI 动手做事，但方式不一样。"}
+    ]},
+    {"heading": "一句话解释", "lines": [
+      {"show": "example", "ja": "CLI：命令行", "zh": "AI 在终端里敲命令，再读返回的文字", "say": "CLI 是命令行。AI 在终端敲命令，读返回的文字。"},
+      {"show": "example", "ja": "MCP：模型上下文协议", "zh": "一套开放标准，把工具按统一格式接给 AI", "say": "MCP 是一套开放协议，把工具按统一格式接给 AI。"}
+    ]},
+    {"heading": "同一件事：查 GitHub 的问题单（示意）", "lines": [
+      {"show": "example", "ja": "gh issue list --state open", "zh": "CLI：执行一条命令，得到一段文字", "say": "比如查问题单。用 CLI，就是执行一条 gh 命令。"},
+      {"show": "example", "ja": "list_issues（state: \"open\"）", "zh": "MCP：调用一个工具，参数有固定格式", "say": "用 MCP，是调用一个工具，参数格式事先定好。"},
+      {"say": "结果相近，区别在于 AI 怎么知道该怎么用。"}
+    ]},
+    {"heading": "主要区别", "lines": [
+      {"show": "list", "items": ["发现用法：CLI 靠经验或 --help；MCP 自带工具清单"], "say": "第一，MCP 会告诉 AI 有哪些工具、要什么参数。"},
+      {"show": "list", "items": ["运行条件：CLI 要有终端；MCP 要有支持它的客户端"], "say": "第二，CLI 需要终端；聊天类应用常常只能用 MCP。"},
+      {"show": "list", "items": ["登录权限：CLI 常沿用本机登录；MCP 可单独配置"], "say": "第三，MCP 可以单独配置权限，更方便管控。"},
+      {"show": "list", "items": ["上下文：MCP 工具一多，说明文字会占用更多"], "say": "第四，MCP 工具装得太多，会占掉不少上下文。"}
+    ]},
+    {"heading": "怎么选？", "lines": [
+      {"show": "example", "ja": "优先 CLI", "zh": "有现成的命令行工具，AI 也能用终端", "say": "有现成命令、AI 又能用终端，优先用 CLI。", "pause": 0.5},
+      {"show": "example", "ja": "考虑 MCP", "zh": "没有终端、接内部系统、需要控制权限", "say": "没有终端，或要接内部系统、控制权限，用 MCP。", "pause": 0.5},
+      {"say": "两者不冲突，可以搭配着用。", "pause": 1.5}
+    ]}
+  ]
+}

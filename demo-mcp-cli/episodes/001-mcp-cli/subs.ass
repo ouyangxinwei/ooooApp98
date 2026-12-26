@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.13,Main,,0,0,0,,{\fnMicrosoft YaHei}MCP 和 CLI，有什么区别？
+Dialogue: 0,0:00:03.28,0:00:07.07,Main,,0,0,0,,{\fnMicrosoft YaHei}它们都能让 AI 动手做事，但方式不一样。
+Dialogue: 0,0:00:07.47,0:00:13.34,Main,,0,0,0,,{\fnMicrosoft YaHei}CLI 是命令行。AI 在终端敲命令，读返回的文字。
+Dialogue: 0,0:00:13.49,0:00:18.66,Main,,0,0,0,,{\fnMicrosoft YaHei}MCP 是一套开放协议，把工具按统一格式接给 AI。
+Dialogue: 0,0:00:19.06,0:00:24.26,Main,,0,0,0,,{\fnMicrosoft YaHei}比如查问题单。用 CLI，就是执行一条 gh 命令。
+Dialogue: 0,0:00:24.41,0:00:29.15,Main,,0,0,0,,{\fnMicrosoft YaHei}用 MCP，是调用一个工具，参数格式事先定好。
+Dialogue: 0,0:00:29.30,0:00:33.29,Main,,0,0,0,,{\fnMicrosoft YaHei}结果相近，区别在于 AI 怎么知道该怎么用。
+Dialogue: 0,0:00:33.69,0:00:38.62,Main,,0,0,0,,{\fnMicrosoft YaHei}第一，MCP 会告诉 AI 有哪些工具、要什么参数。
+Dialogue: 0,0:00:38.77,0:00:44.18,Main,,0,0,0,,{\fnMicrosoft YaHei}第二，CLI 需要终端；聊天类应用常常只能用 MCP。
+Dialogue: 0,0:00:44.33,0:00:49.10,Main,,0,0,0,,{\fnMicrosoft YaHei}第三，MCP 可以单独配置权限，更方便管控。
+Dialogue: 0,0:00:49.25,0:00:53.92,Main,,0,0,0,,{\fnMicrosoft YaHei}第四，MCP 工具装得太多，会占掉不少上下文。
+Dialogue: 0,0:00:54.32,0:00:58.87,Main,,0,0,0,,{\fnMicrosoft YaHei}有现成命令、AI 又能用终端，优先用 CLI。
+Dialogue: 0,0:00:59.17,0:01:04.18,Main,,0,0,0,,{\fnMicrosoft YaHei}没有终端，或要接内部系统、控制权限，用 MCP。
+Dialogue: 0,0:01:04.48,0:01:06.98,Main,,0,0,0,,{\fnMicrosoft YaHei}两者不冲突，可以搭配着用。

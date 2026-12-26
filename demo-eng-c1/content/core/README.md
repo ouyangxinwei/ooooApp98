@@ -1,6 +1,6 @@
 # Core 01–22 内容卡索引
 
-**状态：** 22 张内容卡均已建立；C1-001–C1-015 已完成 AI 编辑终校（Reviewed），C1-016–C1-022 仍待完整终校。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
+**状态：** 22 张内容卡均已建立；C1-001–C1-020 已完成 AI 编辑终校（Reviewed），C1-021–C1-022 仍待完整终校。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
 
 | ID | 主题 | 文件 | 当前状态 |
 |---|---|---|---|
@@ -19,11 +19,11 @@
 | C1-013 | Reporting Verb Patterns | [C1-013.md](./C1-013.md) | Reviewed |
 | C1-014 | Participle Clauses | [C1-014.md](./C1-014.md) | Reviewed |
 | C1-015 | Reduced Relative Clauses | [C1-015.md](./C1-015.md) | Reviewed |
-| C1-016 | Advanced Relative Clauses | [C1-016.md](./C1-016.md) | Pending |
-| C1-017 | Nominal Relative Clauses | [C1-017.md](./C1-017.md) | Pending |
-| C1-018 | Embedded Questions | [C1-018.md](./C1-018.md) | Pending |
-| C1-019 | Concession and Contrast | [C1-019.md](./C1-019.md) | Pending |
-| C1-020 | Ellipsis and Substitution | [C1-020.md](./C1-020.md) | Pending |
+| C1-016 | Advanced Relative Clauses | [C1-016.md](./C1-016.md) | Reviewed |
+| C1-017 | Nominal Relative Clauses | [C1-017.md](./C1-017.md) | Reviewed |
+| C1-018 | Embedded Questions | [C1-018.md](./C1-018.md) | Reviewed |
+| C1-019 | Concession and Contrast | [C1-019.md](./C1-019.md) | Reviewed |
+| C1-020 | Ellipsis and Substitution | [C1-020.md](./C1-020.md) | Reviewed |
 | C1-021 | Unreal Past | [C1-021.md](./C1-021.md) | Pending |
 | C1-022 | Mandative Subjunctive | [C1-022.md](./C1-022.md) | Pending |
 

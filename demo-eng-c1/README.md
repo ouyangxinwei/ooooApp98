@@ -4,16 +4,16 @@
 
 本项目建立英语 C1 高阶语法短视频内容库，覆盖复杂句法、正式写作、论证表达和高阶口语中的重要结构。Core/Supplementary 是项目制作优先级，不是官方 CEFR 语法清单或语料频率排名。
 
-## 当前状态（v0.9.0）
+## 当前状态（v1.0.0）
 
-**选题范围继续冻结：C1-001–C1-020 已完成 AI 编辑终校（Reviewed）；仅 C1-021–C1-022 待完整终校。**
+**Core 22 条全部完成 AI 编辑终校（Reviewed）。选题范围保持冻结，下一阶段转入独立复核与 Script-ready 判断。**
 
 - 22 个 Core 内容卡：C1-001–C1-022，位于 content/core/。
 - 9 个 Supplementary 内容卡：C1-023–C1-031，位于 content/supplementary/。
 - C1-032：悬垂分词纠错附属模块，不作为独立主线视频。
-- C1-001–C1-020：已按终校清单完成 AI 编辑审校，状态为 Reviewed；独立人工审校和脚本时长检查仍未完成。
+- C1-001–C1-022：已按终校清单完成 AI 编辑审校，状态为 Reviewed；独立人工审校、语料验证（如需）和脚本时长检查仍未完成。
 - 本阶段重点：语法准确性、意义与使用边界、自然例句、视频讲解质量。
-- **当前 20 张 Core 卡达到 Reviewed；剩余 2 张 Core 卡尚未完成完整终校。Reviewed 不等于 Script-ready。**
+- **22 张 Core 卡全部达到 Reviewed；目前仍没有任何卡片标记为 Script-ready。Reviewed 不等于 Script-ready。**
 - 全库独立母语者终校、全部视频脚本、配音/视频制作或发布均尚未宣称完成。
 
 ## 项目导航
@@ -29,6 +29,7 @@
 - [第二批终校记录 C1-006–C1-010](./production/editorial-review-batch-03.md)
 - [第三批终校记录 C1-011–C1-015](./production/editorial-review-batch-04.md)
 - [第四批终校记录 C1-016–C1-020](./production/editorial-review-batch-05.md)
+- [第五批终校记录 C1-021–C1-022](./production/editorial-review-batch-06.md)
 - [60 秒视频脚本模板](./production/60-second-script-template.md)
 - [编辑质量检查清单](./production/editorial-quality-checklist.md)
 - [来源与事实声明规范](./production/source-and-claims-policy.md)
@@ -84,3 +85,4 @@ python demo-eng-c1/assemble.py 1
 - **0.7.0**：完成第二批 C1-006–C1-010 的 AI 编辑终校。
 - **0.8.0**：完成第三批 C1-011–C1-015 的 AI 编辑终校；更新索引、审校记录与状态目录。
 - **0.9.0**：完成第四批 C1-016–C1-020 的 AI 编辑终校；更新索引、审校记录与状态目录。
+- **1.0.0**：完成第五批 C1-021–C1-022 的 AI 编辑终校，Core 22 条全部 Reviewed；进入 Script-ready 评估阶段。

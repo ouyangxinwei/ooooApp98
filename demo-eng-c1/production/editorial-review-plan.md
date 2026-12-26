@@ -1,8 +1,8 @@
 # C1 Core Editorial Review Plan
 
-**Project version:** 0.5.0  
+**Project version:** 0.6.0  
 **Branch:** main  
-**Status:** Review plan established; card-by-card review has not yet been completed.
+**Status:** Batch 01 (C1-001–C1-005) AI editorial review completed; subsequent batches remain pending.
 
 ## Purpose
 
@@ -84,8 +84,8 @@ Only Script-ready cards may enter formal video-script production. A script must 
 
 ## Current baseline
 
-At v0.5.0, the 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist as editable drafts. C1-002, C1-008 and C1-010 have targeted corrections recorded in Review Batch 01; this does not replace a complete review of those cards under this plan. The remaining Core cards are not yet declared Reviewed.
+At v0.6.0, all 22 Core cards and 9 Supplementary cards plus the attached checkpoint exist. C1-001–C1-005 have completed an AI editorial review against the checklist and are marked Reviewed. C1-008 and C1-010 retain earlier targeted corrections but still require their complete review. C1-006–C1-022 are not yet fully reviewed. No card in Batch 01 is marked Script-ready: voice-over timing, human review and subsequent production checks remain open.
 
 ## Immediate next action
 
-Start Batch 1 (C1-001–C1-005): inspect each full card, correct substantive issues directly, record evidence and caveats, then update each card's status only when its review gate is met.
+Start Batch 2 (C1-006–C1-010): complete the same card-by-card review. C1-008 and C1-010 must receive a full review despite their earlier targeted edits.

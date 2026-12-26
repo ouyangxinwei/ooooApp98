@@ -1,6 +1,6 @@
 # Core 01–22 内容卡索引
 
-**状态：** 22 张内容卡均已建立；C1-001–C1-020 已完成 AI 编辑终校（Reviewed），C1-021–C1-022 仍待完整终校。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
+**状态：** 22 张内容卡均已建立；C1-001–C1-022 全部完成 AI 编辑终校（Reviewed）。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
 
 | ID | 主题 | 文件 | 当前状态 |
 |---|---|---|---|
@@ -24,7 +24,7 @@
 | C1-018 | Embedded Questions | [C1-018.md](./C1-018.md) | Reviewed |
 | C1-019 | Concession and Contrast | [C1-019.md](./C1-019.md) | Reviewed |
 | C1-020 | Ellipsis and Substitution | [C1-020.md](./C1-020.md) | Reviewed |
-| C1-021 | Unreal Past | [C1-021.md](./C1-021.md) | Pending |
-| C1-022 | Mandative Subjunctive | [C1-022.md](./C1-022.md) | Pending |
+| C1-021 | Unreal Past | [C1-021.md](./C1-021.md) | Reviewed |
+| C1-022 | Mandative Subjunctive | [C1-022.md](./C1-022.md) | Reviewed |
 
 **质量说明：** Reviewed 表示已按项目清单完成 AI 编辑审校并记录参考来源；不代表独立母语者审校、语料验证、录音时长测试或视频发布已经完成。正式脚本只能基于达到 Script-ready 门槛的卡片制作。

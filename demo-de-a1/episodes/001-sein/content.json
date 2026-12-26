@@ -1,0 +1,24 @@
+{
+  "title": "Das Verb sein",
+  "meaning": "德语的“是”，要跟着主语变",
+  "hero": ["Ich **bin** Anna.", "我是安娜。", "Das Verb sein"],
+  "chips": "ich bin|du bist|er ist",
+  "say": "[sein]就是“是”，但要跟着主语变。",
+  "slides": [
+    ["我和你：bin、bist",
+      ["p", "Ich **bin** Anna.", "我是安娜。", "我是，用[bin]：[]"],
+      ["p", "Du **bist** nett.", "你人很好。", "你是，用[bist]：[]"]],
+    ["他、她用 ist，我们用 sind",
+      ["p", "Er **ist** aus Berlin.", "他来自柏林。", "他和她，都用[ist]：[]"],
+      ["p", "Wir **sind** aus China.", "我们来自中国。", "我们，用[sind]：[]"]],
+    ["你们用 seid，您用 sind",
+      ["p", "Ihr **seid** jung.", "你们很年轻。", "你们，用[seid]：[]"],
+      ["p", "Sie **sind** sehr nett.", "您人很好。", "“您”要大写，也用[sind]：[]"]],
+    ["易错点：不能直接用原形",
+      ["w", "Er **sein** müde.", "[sein]是原形，不能直接用。"],
+      ["r", "Er **ist** müde.", "他累了。", "主语是他，要用[ist]：[]"]]
+  ],
+  "quiz": ["Wir （） müde.", "我们累了。", "seid", "sind", "B", "主语是[wir]，用[sind]"],
+  "ending": ["主语和动词一起记",
+    {"show": "list", "items": ["ich bin · du bist", "er / sie / es ist", "wir / sie / Sie sind · ihr seid"], "say": "主语变了，动词也要跟着变。"}]
+}

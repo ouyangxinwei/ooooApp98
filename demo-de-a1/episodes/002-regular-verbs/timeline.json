@@ -1,0 +1,81 @@
+{
+  "key": "94ec4b03beb9",
+  "total": 56.991,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.711,
+      "text": "A1语法：Regelmäßige Verben"
+    },
+    {
+      "start": 3.061,
+      "end": 6.978,
+      "text": "大多数动词，只要换词尾。以“居住”为例。"
+    },
+    {
+      "start": 7.578,
+      "end": 10.553,
+      "text": "我，用wohne：Ich wohne in Berlin."
+    },
+    {
+      "start": 11.753,
+      "end": 14.901,
+      "text": "你，用wohnst：Du wohnst in Köln."
+    },
+    {
+      "start": 16.351,
+      "end": 19.025,
+      "text": "他，用wohnt：Er wohnt hier."
+    },
+    {
+      "start": 20.225,
+      "end": 23.489,
+      "text": "你们，也用wohnt：Ihr wohnt in Wien."
+    },
+    {
+      "start": 24.939,
+      "end": 27.989,
+      "text": "我们，和原形一样：Wir lernen Deutsch."
+    },
+    {
+      "start": 29.189,
+      "end": 33.193,
+      "text": "词干以 T 结尾，中间多加 E：Sie arbeitet heute."
+    },
+    {
+      "start": 34.643,
+      "end": 37.269,
+      "text": "kommen是原形，词尾没有变。"
+    },
+    {
+      "start": 37.619,
+      "end": 41.377,
+      "text": "安娜就是她，用kommt：Anna kommt aus China."
+    },
+    {
+      "start": 42.827,
+      "end": 43.978,
+      "text": "Du ... in Wien."
+    },
+    {
+      "start": 44.328,
+      "end": 45.337,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 47.837,
+      "end": 51.221,
+      "text": "答案是A，主语是du，用wohnst"
+    },
+    {
+      "start": 51.571,
+      "end": 52.818,
+      "text": "Du wohnst in Wien."
+    },
+    {
+      "start": 54.268,
+      "end": 56.391,
+      "text": "先看主语，再选词尾。"
+    }
+  ]
+}

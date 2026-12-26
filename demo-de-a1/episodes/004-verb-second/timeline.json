@@ -1,0 +1,71 @@
+{
+  "key": "0aef6381641c",
+  "total": 51.386,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.24,
+      "text": "A1语法：Das Verb auf Position 2"
+    },
+    {
+      "start": 3.59,
+      "end": 6.591,
+      "text": "句子开头可以换，动词的位置不能动。"
+    },
+    {
+      "start": 7.191,
+      "end": 10.714,
+      "text": "主语开头，动词第二：Ich lerne heute Deutsch."
+    },
+    {
+      "start": 11.914,
+      "end": 16.054,
+      "text": "时间开头，主语放到动词后：Heute lerne ich Deutsch."
+    },
+    {
+      "start": 17.504,
+      "end": 21.282,
+      "text": "Am Abend合起来算一位：Am Abend lerne ich."
+    },
+    {
+      "start": 22.482,
+      "end": 25.884,
+      "text": "地点开头，也一样：In Berlin wohnt Anna."
+    },
+    {
+      "start": 27.334,
+      "end": 29.208,
+      "text": "动词被挤到了第三位。"
+    },
+    {
+      "start": 29.558,
+      "end": 33.174,
+      "text": "动词要紧跟在时间后面：Morgen arbeite ich."
+    },
+    {
+      "start": 34.624,
+      "end": 36.571,
+      "text": "Jetzt ... Zeit."
+    },
+    {
+      "start": 36.921,
+      "end": 37.931,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 40.431,
+      "end": 44.654,
+      "text": "答案是B，jetzt占了第一位，后面先放动词"
+    },
+    {
+      "start": 45.004,
+      "end": 46.597,
+      "text": "Jetzt habe ich Zeit."
+    },
+    {
+      "start": 48.047,
+      "end": 50.786,
+      "text": "开头随你选，动词守住第二位。"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "key": "58a11842b617",
+  "total": 53.702,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.307,
+      "text": "A1语法：Das Verb haben"
+    },
+    {
+      "start": 2.657,
+      "end": 5.722,
+      "text": "haben是“有”，你和他的形式不规则。"
+    },
+    {
+      "start": 6.322,
+      "end": 9.402,
+      "text": "我有，用habe：Ich habe ein Auto."
+    },
+    {
+      "start": 10.602,
+      "end": 13.531,
+      "text": "你有，用hast：Du hast Zeit."
+    },
+    {
+      "start": 14.981,
+      "end": 18.134,
+      "text": "他和她，都用hat：Er hat ein Kind."
+    },
+    {
+      "start": 19.334,
+      "end": 22.197,
+      "text": "我们，和原形一样：Wir haben Zeit."
+    },
+    {
+      "start": 23.647,
+      "end": 26.478,
+      "text": "饿了，要说“有饥饿”：Ich habe Hunger."
+    },
+    {
+      "start": 27.678,
+      "end": 30.692,
+      "text": "渴了，要说“有口渴”：Wir haben Durst."
+    },
+    {
+      "start": 32.142,
+      "end": 33.779,
+      "text": "habt是“你们”用的。"
+    },
+    {
+      "start": 34.129,
+      "end": 37.279,
+      "text": "主语是他，要用hat：Er hat Hunger."
+    },
+    {
+      "start": 38.729,
+      "end": 40.578,
+      "text": "Anna ... Durst."
+    },
+    {
+      "start": 40.928,
+      "end": 41.928,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.428,
+      "end": 47.559,
+      "text": "答案是A，安娜就是她，用hat"
+    },
+    {
+      "start": 47.909,
+      "end": 49.141,
+      "text": "Anna hat Durst."
+    },
+    {
+      "start": 50.591,
+      "end": 53.102,
+      "text": "饿和渴，也别忘了用haben。"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+[
+  {"no": 1, "theme": "第一句德语", "items": [
+    {"name": "001-sein", "title": "Das Verb sein"},
+    {"name": "002-regular-verbs", "title": "Regelmäßige Verben"},
+    {"name": "003-haben", "title": "Das Verb haben"},
+    {"name": "004-verb-second", "title": "Das Verb auf Position 2"},
+    {"name": "005-questions", "title": "Fragen"}
+  ]}
+]

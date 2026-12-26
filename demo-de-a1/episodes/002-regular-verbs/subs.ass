@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.91,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Regelmäßige Verben
+Dialogue: 0,0:00:03.06,0:00:07.18,Main,,0,0,0,,{\fnMicrosoft YaHei}大多数动词，只要换词尾。以“居住”为例。
+Dialogue: 0,0:00:07.58,0:00:11.55,Main,,0,0,0,,{\fnMicrosoft YaHei}我，用{\fnSegoe UI}wohne：{\fnSegoe UI}Ich wohne in Berlin.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我住在柏林。
+Dialogue: 0,0:00:11.75,0:00:15.90,Main,,0,0,0,,{\fnMicrosoft YaHei}你，用{\fnSegoe UI}wohnst：{\fnSegoe UI}Du wohnst in Köln.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你住在科隆。
+Dialogue: 0,0:00:16.35,0:00:20.02,Main,,0,0,0,,{\fnMicrosoft YaHei}他，用{\fnSegoe UI}wohnt：{\fnSegoe UI}Er wohnt hier.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他住在这里。
+Dialogue: 0,0:00:20.23,0:00:24.49,Main,,0,0,0,,{\fnMicrosoft YaHei}你们，也用{\fnSegoe UI}wohnt：{\fnSegoe UI}Ihr wohnt in Wien.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你们住在维也纳。
+Dialogue: 0,0:00:24.94,0:00:28.99,Main,,0,0,0,,{\fnMicrosoft YaHei}我们，和原形一样：{\fnSegoe UI}Wir lernen Deutsch.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们学德语 · das Deutsch
+Dialogue: 0,0:00:29.19,0:00:34.19,Main,,0,0,0,,{\fnMicrosoft YaHei}词干以 T 结尾，中间多加 E：{\fnSegoe UI}Sie arbeitet heute.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她今天上班。
+Dialogue: 0,0:00:34.64,0:00:37.47,Main,,0,0,0,,{\fnSegoe UI}kommen{\fnMicrosoft YaHei}是原形，词尾没有变。
+Dialogue: 0,0:00:37.62,0:00:42.38,Main,,0,0,0,,{\fnMicrosoft YaHei}安娜就是她，用{\fnSegoe UI}kommt：{\fnSegoe UI}Anna kommt aus China.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜来自中国。
+Dialogue: 0,0:00:42.83,0:00:44.18,Main,,0,0,0,,{\fnSegoe UI}Du ... in Wien.
+Dialogue: 0,0:00:44.33,0:00:45.54,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.84,0:00:51.42,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，主语是{\fnSegoe UI}du{\fnMicrosoft YaHei}，用{\fnSegoe UI}wohnst
+Dialogue: 0,0:00:51.57,0:00:53.82,Main,,0,0,0,,{\fnSegoe UI}Du wohnst in Wien.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你住在维也纳。
+Dialogue: 0,0:00:54.27,0:00:56.59,Main,,0,0,0,,{\fnMicrosoft YaHei}先看主语，再选词尾。

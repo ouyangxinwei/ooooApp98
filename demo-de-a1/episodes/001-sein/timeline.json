@@ -1,0 +1,81 @@
+{
+  "key": "dce118b77cc1",
+  "total": 53.759,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.233,
+      "text": "A1语法：Das Verb sein"
+    },
+    {
+      "start": 2.583,
+      "end": 5.51,
+      "text": "sein就是“是”，但要跟着主语变。"
+    },
+    {
+      "start": 6.11,
+      "end": 8.737,
+      "text": "我是，用bin：Ich bin Anna."
+    },
+    {
+      "start": 9.937,
+      "end": 12.623,
+      "text": "你是，用bist：Du bist nett."
+    },
+    {
+      "start": 14.073,
+      "end": 17.335,
+      "text": "他和她，都用ist：Er ist aus Berlin."
+    },
+    {
+      "start": 18.535,
+      "end": 21.518,
+      "text": "我们，用sind：Wir sind aus China."
+    },
+    {
+      "start": 22.968,
+      "end": 25.668,
+      "text": "你们，用seid：Ihr seid jung."
+    },
+    {
+      "start": 26.868,
+      "end": 30.367,
+      "text": "“您”要大写，也用sind：Sie sind sehr nett."
+    },
+    {
+      "start": 31.817,
+      "end": 34.401,
+      "text": "sein是原形，不能直接用。"
+    },
+    {
+      "start": 34.751,
+      "end": 37.808,
+      "text": "主语是他，要用ist：Er ist müde."
+    },
+    {
+      "start": 39.258,
+      "end": 40.441,
+      "text": "Wir ... müde."
+    },
+    {
+      "start": 40.791,
+      "end": 41.791,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.291,
+      "end": 47.82,
+      "text": "答案是B，主语是wir，用sind"
+    },
+    {
+      "start": 48.17,
+      "end": 49.171,
+      "text": "Wir sind müde."
+    },
+    {
+      "start": 50.621,
+      "end": 53.159,
+      "text": "主语变了，动词也要跟着变。"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Das Verb haben",
+  "meaning": "“有”怎么说？饿了也用它",
+  "hero": ["Du **hast** Zeit.", "你有时间 · die Zeit", "Das Verb haben"],
+  "chips": "ich habe|du hast|er hat",
+  "say": "[haben]是“有”，你和他的形式不规则。",
+  "slides": [
+    ["我和你：habe、hast",
+      ["p", "Ich **habe** ein Auto.", "我有一辆车 · das Auto", "我有，用[habe]：[]"],
+      ["p", "Du **hast** Zeit.", "你有时间。", "你有，用[hast]：[]"]],
+    ["他、她用 hat，我们用 haben",
+      ["p", "Er **hat** ein Kind.", "他有一个孩子 · das Kind", "他和她，都用[hat]：[]"],
+      ["p", "Wir **haben** Zeit.", "我们有时间。", "我们，和原形一样：[]"]],
+    ["饿了、渴了，也用 haben",
+      ["p", "Ich **habe** Hunger.", "我饿了 · der Hunger", "饿了，要说“有饥饿”：[]"],
+      ["p", "Wir **haben** Durst.", "我们渴了 · der Durst", "渴了，要说“有口渴”：[]"]],
+    ["易错点：hat 和 habt",
+      ["w", "Er **habt** Hunger.", "[habt]是“你们”用的。"],
+      ["r", "Er **hat** Hunger.", "他饿了。", "主语是他，要用[hat]：[]"]]
+  ],
+  "quiz": ["Anna （） Durst.", "安娜渴了。", "hat", "hast", "A", "安娜就是她，用[hat]"],
+  "ending": ["主语和动词一起记",
+    {"show": "list", "items": ["ich habe · du hast", "er / sie / es hat", "wir / sie / Sie haben · ihr habt"], "say": "饿和渴，也别忘了用[haben]。"}]
+}

@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.51,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Das Verb haben
+Dialogue: 0,0:00:02.66,0:00:05.92,Main,,0,0,0,,{\fnSegoe UI}haben{\fnMicrosoft YaHei}是“有”，你和他的形式不规则。
+Dialogue: 0,0:00:06.32,0:00:10.40,Main,,0,0,0,,{\fnMicrosoft YaHei}我有，用{\fnSegoe UI}habe：{\fnSegoe UI}Ich habe ein Auto.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我有一辆车 · das Auto
+Dialogue: 0,0:00:10.60,0:00:14.53,Main,,0,0,0,,{\fnMicrosoft YaHei}你有，用{\fnSegoe UI}hast：{\fnSegoe UI}Du hast Zeit.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你有时间。
+Dialogue: 0,0:00:14.98,0:00:19.13,Main,,0,0,0,,{\fnMicrosoft YaHei}他和她，都用{\fnSegoe UI}hat：{\fnSegoe UI}Er hat ein Kind.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他有一个孩子 · das Kind
+Dialogue: 0,0:00:19.33,0:00:23.20,Main,,0,0,0,,{\fnMicrosoft YaHei}我们，和原形一样：{\fnSegoe UI}Wir haben Zeit.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们有时间。
+Dialogue: 0,0:00:23.65,0:00:27.48,Main,,0,0,0,,{\fnMicrosoft YaHei}饿了，要说“有饥饿”：{\fnSegoe UI}Ich habe Hunger.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我饿了 · der Hunger
+Dialogue: 0,0:00:27.68,0:00:31.69,Main,,0,0,0,,{\fnMicrosoft YaHei}渴了，要说“有口渴”：{\fnSegoe UI}Wir haben Durst.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们渴了 · der Durst
+Dialogue: 0,0:00:32.14,0:00:33.98,Main,,0,0,0,,{\fnSegoe UI}habt{\fnMicrosoft YaHei}是“你们”用的。
+Dialogue: 0,0:00:34.13,0:00:38.28,Main,,0,0,0,,{\fnMicrosoft YaHei}主语是他，要用{\fnSegoe UI}hat：{\fnSegoe UI}Er hat Hunger.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他饿了。
+Dialogue: 0,0:00:38.73,0:00:40.78,Main,,0,0,0,,{\fnSegoe UI}Anna ... Durst.
+Dialogue: 0,0:00:40.93,0:00:42.13,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.43,0:00:47.76,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，安娜就是她，用{\fnSegoe UI}hat
+Dialogue: 0,0:00:47.91,0:00:50.14,Main,,0,0,0,,{\fnSegoe UI}Anna hat Durst.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜渴了。
+Dialogue: 0,0:00:50.59,0:00:53.30,Main,,0,0,0,,{\fnMicrosoft YaHei}饿和渴，也别忘了用{\fnSegoe UI}haben。

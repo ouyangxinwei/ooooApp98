@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.06,Main,,0,0,0,,{\fnMicrosoft YaHei}A1语法：{\fnSegoe UI}Fragen
+Dialogue: 0,0:00:02.21,0:00:05.28,Main,,0,0,0,,{\fnMicrosoft YaHei}德语问句有两种，先看开头是什么。
+Dialogue: 0,0:00:05.68,0:00:09.64,Main,,0,0,0,,{\fnMicrosoft YaHei}动词放到最前面：{\fnSegoe UI}Kommst du aus China?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你来自中国吗？
+Dialogue: 0,0:00:09.84,0:00:13.21,Main,,0,0,0,,{\fnMicrosoft YaHei}问“您”，也一样：{\fnSegoe UI}Sind Sie müde?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您累了吗？
+Dialogue: 0,0:00:13.66,0:00:17.48,Main,,0,0,0,,{\fnMicrosoft YaHei}问在哪里，用{\fnSegoe UI}wo：{\fnSegoe UI}Wo wohnst du?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你住在哪里？
+Dialogue: 0,0:00:17.68,0:00:21.50,Main,,0,0,0,,{\fnMicrosoft YaHei}问名字，用{\fnSegoe UI}wie：{\fnSegoe UI}Wie heißen Sie?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您叫什么名字？
+Dialogue: 0,0:00:21.96,0:00:26.53,Main,,0,0,0,,{\fnMicrosoft YaHei}问从哪里来，用{\fnSegoe UI}woher：{\fnSegoe UI}Woher kommt Anna?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜来自哪里？
+Dialogue: 0,0:00:26.73,0:00:30.68,Main,,0,0,0,,{\fnMicrosoft YaHei}问是什么，用{\fnSegoe UI}was：{\fnSegoe UI}Was ist das?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是什么？
+Dialogue: 0,0:00:31.13,0:00:34.05,Main,,0,0,0,,{\fnMicrosoft YaHei}直接提问时，动词不能放最后。
+Dialogue: 0,0:00:34.20,0:00:38.68,Main,,0,0,0,,{\fnMicrosoft YaHei}疑问词后面，先放动词：{\fnSegoe UI}Wo arbeitest du?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你在哪里上班？
+Dialogue: 0,0:00:39.13,0:00:41.59,Main,,0,0,0,,{\fnSegoe UI}... kommst du? – Aus Wien.
+Dialogue: 0,0:00:41.74,0:00:42.94,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.24,0:00:49.05,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，回答是从哪里来，用{\fnSegoe UI}woher
+Dialogue: 0,0:00:49.20,0:00:52.88,Main,,0,0,0,,{\fnSegoe UI}Woher kommst du? – Aus Wien.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你来自哪里？来自维也纳。
+Dialogue: 0,0:00:53.33,0:00:55.97,Main,,0,0,0,,{\fnMicrosoft YaHei}没有疑问词，就让动词开头。

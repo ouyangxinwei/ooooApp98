@@ -1,0 +1,81 @@
+{
+  "key": "003d4802ed6f",
+  "total": 56.373,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 1.86,
+      "text": "A1语法：Fragen"
+    },
+    {
+      "start": 2.21,
+      "end": 5.075,
+      "text": "德语问句有两种，先看开头是什么。"
+    },
+    {
+      "start": 5.675,
+      "end": 8.639,
+      "text": "动词放到最前面：Kommst du aus China?"
+    },
+    {
+      "start": 9.839,
+      "end": 12.208,
+      "text": "问“您”，也一样：Sind Sie müde?"
+    },
+    {
+      "start": 13.658,
+      "end": 16.479,
+      "text": "问在哪里，用wo：Wo wohnst du?"
+    },
+    {
+      "start": 17.679,
+      "end": 20.505,
+      "text": "问名字，用wie：Wie heißen Sie?"
+    },
+    {
+      "start": 21.955,
+      "end": 25.531,
+      "text": "问从哪里来，用woher：Woher kommt Anna?"
+    },
+    {
+      "start": 26.731,
+      "end": 29.677,
+      "text": "问是什么，用was：Was ist das?"
+    },
+    {
+      "start": 31.127,
+      "end": 33.851,
+      "text": "直接提问时，动词不能放最后。"
+    },
+    {
+      "start": 34.201,
+      "end": 37.68,
+      "text": "疑问词后面，先放动词：Wo arbeitest du?"
+    },
+    {
+      "start": 39.13,
+      "end": 41.39,
+      "text": "... kommst du? – Aus Wien."
+    },
+    {
+      "start": 41.74,
+      "end": 42.744,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.244,
+      "end": 48.848,
+      "text": "答案是B，回答是从哪里来，用woher"
+    },
+    {
+      "start": 49.198,
+      "end": 51.879,
+      "text": "Woher kommst du? – Aus Wien."
+    },
+    {
+      "start": 53.329,
+      "end": 55.773,
+      "text": "没有疑问词，就让动词开头。"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Das Verb auf Position 2",
+  "meaning": "陈述句里，动词永远在第二位",
+  "hero": ["Heute **lerne** ich Deutsch.", "今天我学德语 · das Deutsch", "Das Verb auf Position 2"],
+  "chips": "第一位可以换|动词不动",
+  "say": "句子开头可以换，动词的位置不能动。",
+  "slides": [
+    ["开头换了，动词不动",
+      ["p", "Ich **lerne** heute Deutsch.", "我今天学德语。", "主语开头，动词第二：[]"],
+      ["p", "Heute **lerne** ich Deutsch.", "今天我学德语。", "时间开头，主语放到动词后：[]"]],
+    ["第二位，不是第二个词",
+      ["p", "Am Abend **lerne** ich.", "晚上我学习 · der Abend", "[Am Abend]合起来算一位：[]"],
+      ["p", "In Berlin **wohnt** Anna.", "安娜住在柏林。", "地点开头，也一样：[]"]],
+    ["易错点：主语抢了位置",
+      ["w", "Morgen **ich arbeite**.", "动词被挤到了第三位。"],
+      ["r", "Morgen **arbeite ich**.", "明天我上班。", "动词要紧跟在时间后面：[]"]]
+  ],
+  "quiz": ["Jetzt （） Zeit.", "现在我有时间 · die Zeit", "ich habe", "habe ich", "B", "[jetzt]占了第一位，后面先放动词"],
+  "ending": ["陈述句的语序",
+    {"show": "list", "items": ["第一位：主语、时间或地点", "第二位：动词", "主语不在开头，就紧跟动词"], "say": "开头随你选，动词守住第二位。"}]
+}

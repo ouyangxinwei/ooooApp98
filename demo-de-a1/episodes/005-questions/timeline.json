@@ -1,6 +1,6 @@
 {
-  "key": "003d4802ed6f",
-  "total": 56.373,
+  "key": "448ba0df9e62",
+  "total": 56.856,
   "cues": [
     {
       "start": 0.3,
@@ -44,37 +44,37 @@
     },
     {
       "start": 31.127,
-      "end": 33.851,
-      "text": "直接提问时，动词不能放最后。"
+      "end": 34.237,
+      "text": "照搬了中文语序，疑问词没放开头。"
     },
     {
-      "start": 34.201,
-      "end": 37.68,
-      "text": "疑问词后面，先放动词：Wo arbeitest du?"
+      "start": 34.587,
+      "end": 38.163,
+      "text": "疑问词开头，动词紧跟着：Wo arbeitest du?"
     },
     {
-      "start": 39.13,
-      "end": 41.39,
+      "start": 39.613,
+      "end": 41.873,
       "text": "... kommst du? – Aus Wien."
     },
     {
-      "start": 41.74,
-      "end": 42.744,
+      "start": 42.223,
+      "end": 43.227,
       "text": "该选哪一个？"
     },
     {
-      "start": 45.244,
-      "end": 48.848,
+      "start": 45.727,
+      "end": 49.331,
       "text": "答案是B，回答是从哪里来，用woher"
     },
     {
-      "start": 49.198,
-      "end": 51.879,
+      "start": 49.681,
+      "end": 52.363,
       "text": "Woher kommst du? – Aus Wien."
     },
     {
-      "start": 53.329,
-      "end": 55.773,
+      "start": 53.813,
+      "end": 56.256,
       "text": "没有疑问词，就让动词开头。"
     }
   ]

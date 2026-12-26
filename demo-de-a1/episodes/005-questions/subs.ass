@@ -18,10 +18,10 @@ Dialogue: 0,0:00:13.66,0:00:17.48,Main,,0,0,0,,{\fnMicrosoft YaHei}问在哪里�
 Dialogue: 0,0:00:17.68,0:00:21.50,Main,,0,0,0,,{\fnMicrosoft YaHei}问名字，用{\fnSegoe UI}wie：{\fnSegoe UI}Wie heißen Sie?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}您叫什么名字？
 Dialogue: 0,0:00:21.96,0:00:26.53,Main,,0,0,0,,{\fnMicrosoft YaHei}问从哪里来，用{\fnSegoe UI}woher：{\fnSegoe UI}Woher kommt Anna?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}安娜来自哪里？
 Dialogue: 0,0:00:26.73,0:00:30.68,Main,,0,0,0,,{\fnMicrosoft YaHei}问是什么，用{\fnSegoe UI}was：{\fnSegoe UI}Was ist das?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这是什么？
-Dialogue: 0,0:00:31.13,0:00:34.05,Main,,0,0,0,,{\fnMicrosoft YaHei}直接提问时，动词不能放最后。
-Dialogue: 0,0:00:34.20,0:00:38.68,Main,,0,0,0,,{\fnMicrosoft YaHei}疑问词后面，先放动词：{\fnSegoe UI}Wo arbeitest du?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你在哪里上班？
-Dialogue: 0,0:00:39.13,0:00:41.59,Main,,0,0,0,,{\fnSegoe UI}... kommst du? – Aus Wien.
-Dialogue: 0,0:00:41.74,0:00:42.94,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
-Dialogue: 0,0:00:45.24,0:00:49.05,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，回答是从哪里来，用{\fnSegoe UI}woher
-Dialogue: 0,0:00:49.20,0:00:52.88,Main,,0,0,0,,{\fnSegoe UI}Woher kommst du? – Aus Wien.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你来自哪里？来自维也纳。
-Dialogue: 0,0:00:53.33,0:00:55.97,Main,,0,0,0,,{\fnMicrosoft YaHei}没有疑问词，就让动词开头。
+Dialogue: 0,0:00:31.13,0:00:34.44,Main,,0,0,0,,{\fnMicrosoft YaHei}照搬了中文语序，疑问词没放开头。
+Dialogue: 0,0:00:34.59,0:00:39.16,Main,,0,0,0,,{\fnMicrosoft YaHei}疑问词开头，动词紧跟着：{\fnSegoe UI}Wo arbeitest du?\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你在哪里上班？
+Dialogue: 0,0:00:39.61,0:00:42.07,Main,,0,0,0,,{\fnSegoe UI}... kommst du? – Aus Wien.
+Dialogue: 0,0:00:42.22,0:00:43.43,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:45.73,0:00:49.53,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，回答是从哪里来，用{\fnSegoe UI}woher
+Dialogue: 0,0:00:49.68,0:00:53.36,Main,,0,0,0,,{\fnSegoe UI}Woher kommst du? – Aus Wien.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你来自哪里？来自维也纳。
+Dialogue: 0,0:00:53.81,0:00:56.46,Main,,0,0,0,,{\fnMicrosoft YaHei}没有疑问词，就让动词开头。

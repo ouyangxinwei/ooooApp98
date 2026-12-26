@@ -43,7 +43,7 @@ This batch completes AI editorial review of the frozen 22-card Core scope. No to
 - Cambridge University Press — [Hypothetical meaning and conditionals](https://www.cambridge.org/core/books/abs/about-language/hypothetical-meaning-and-conditionals/BB20E02D7D4F8B6B614DEFAB4F43B1EC)
 - Cambridge Dictionary Grammar — [The subjunctive](https://dictionary.cambridge.org/grammar/british-grammar/subjunctive)
 - British Council LearnEnglish — [Unreal time and subjunctives (C1)](https://learnenglish.britishcouncil.org/free-resources/grammar/c1/unreal-time)
-- Oxford Guide to English Grammar — [The subjunctive](https://can-ada.net/wp-content/uploads/2020/05/oxford_guide_to_english_grammar.pdf)
+- John Eastwood, *Oxford Guide to English Grammar* (Oxford University Press), section on the subjunctive (print reference)
 
 ## Status decision
 

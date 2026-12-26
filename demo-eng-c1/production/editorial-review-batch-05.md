@@ -48,7 +48,7 @@ The fifth recorded editorial batch (the fourth five-card content batch) complete
 - **Whereas/while** are framed as contrastive rather than automatically concessive.
 - The concessive degree pattern **however + adjective/adverb + clause** is separated from conjunctive-adverb **however** and its punctuation.
 - **Even though** is distinguished from hypothetical **even if**.
-- **Try as she might** is labelled as a marked/formal inversion pattern, not a general rule.
+- **Try as she might** is labelled as a marked/formal fronting pattern, not a general rule.
 
 ### C1-020
 - Ellipsis is defined as leaving recoverable material unspoken; substitution uses an overt pro-form.

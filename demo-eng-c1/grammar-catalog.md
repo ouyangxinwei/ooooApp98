@@ -21,9 +21,9 @@
 | C1-013 | Reporting Verbs and Complement Patterns | 报告动词的补语形式与立场 |
 | C1-014 | Participle Clauses: Meaning, Voice and Logical Subjects | 分词从句、逻辑关系、语态与逻辑主语 |
 | C1-015 | Reduced Relative Clauses | 关系从句压缩及其限制 |
-| C1-016 | Advanced Relative Clauses: Prepositions, Restriction and Punctuation | 介词关系结构、限定信息与标点 |
-| C1-017 | Nominal Relative Clauses | what/whatever/whoever 等名词性关系结构 |
-| C1-018 | Embedded Questions and Complex Clause Word Order | 嵌入疑问句语序与复杂从句 |
+| C1-016 | Advanced Relative Clauses: Restriction, Reference and Prepositions | 介词关系结构、限定信息与标点 |
+| C1-017 | Nominal (Fused) Relative Clauses | what/whatever/whoever 等名词性关系结构 |
+| C1-018 | Embedded Questions and Clause Word Order | 嵌入疑问句语序与复杂从句 |
 | C1-019 | Concession and Contrast in Complex Clauses | 复杂让步与对比关系 |
 | C1-020 | Discourse Ellipsis and Substitution | 语篇省略、替代与衔接 |
 | C1-021 | Unreal Past and Hypothetical Meaning | 非现实过去形式、时间参照与语用距离 |

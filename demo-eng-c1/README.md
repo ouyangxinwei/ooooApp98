@@ -4,17 +4,16 @@
 
 本项目建立英语 C1 高阶语法短视频内容库，覆盖复杂句法、正式写作、论证表达和高阶口语中的重要结构。Core/Supplementary 是项目制作优先级，不是官方 CEFR 语法清单或语料频率排名。
 
-## 当前状态（v0.6.0）
+## 当前状态（v0.7.0）
 
-**选题范围继续冻结：第一批 C1-001–C1-005 已完成 AI 编辑终校（Reviewed）；第二批待审。**
+**选题范围继续冻结：C1-001–C1-010 已完成 AI 编辑终校（Reviewed）；第三批待审。**
 
 - 22 个 Core 内容卡：C1-001–C1-022，位于 content/core/。
 - 9 个 Supplementary 内容卡：C1-023–C1-031，位于 content/supplementary/。
 - C1-032：悬垂分词纠错附属模块，不作为独立主线视频。
-- C1-001–C1-005：已按终校清单完成 AI 编辑审校，状态为 Reviewed；独立人工审校和脚本时长检查仍未完成。
-- C1-008、C1-010：此前仅有专项编辑修订，仍须完成完整终校。
+- C1-001–C1-010：已按终校清单完成 AI 编辑审校，状态为 Reviewed；独立人工审校和脚本时长检查仍未完成。
 - 本阶段优先检查语法准确性、意义与使用边界、自然例句、视频讲解质量。
-- **当前仅第一批 5 张卡达到 Reviewed；其余 Core 卡尚未完成完整终校。Reviewed 不等于 Script-ready。**
+- **当前仅 10 张 Core 卡达到 Reviewed；其余 Core 卡尚未完成完整终校。Reviewed 不等于 Script-ready。**
 - 全库母语级终校、全部视频脚本、配音/视频制作或发布均尚未宣称完成。
 
 ## 项目导航
@@ -26,10 +25,11 @@
 - [Supplementary 23–32 内容卡](./content/supplementary/README.md)
 - [选题审核规则与后续工作](./review-policy.md)
 - [C1 内容质量终校计划](./production/editorial-review-plan.md)
+- [第一批终校记录 C1-001–C1-005](./production/editorial-review-batch-02.md)
+- [第二批终校记录 C1-006–C1-010](./production/editorial-review-batch-03.md)
 - [60 秒视频脚本模板](./production/60-second-script-template.md)
 - [编辑质量检查清单](./production/editorial-quality-checklist.md)
 - [来源与事实声明规范](./production/source-and-claims-policy.md)
-- [本轮内容卡审校记录](./production/editorial-review-batch-01.md)
 
 ## 生成短片
 
@@ -44,9 +44,9 @@
 - 目录名是 `三位序号-英文短名`，序号对应内容卡编号。
 
 ```powershell
-python demo-eng-c1/build.py --check            # 只检查文案和排版
-python demo-eng-c1/build.py 001-past-modals    # 生成一条
-python demo-eng-c1/assemble.py 1               # 拼成视频 01，没做好的条目会先生成
+python demo-eng-c1/build.py --check
+python demo-eng-c1/build.py 001-past-modals
+python demo-eng-c1/assemble.py 1
 ```
 
 成片只留在本地。共用代码在 `common/lesson.py`。
@@ -77,5 +77,6 @@ python demo-eng-c1/assemble.py 1               # 拼成视频 01，没做好的�
 - **0.2.0**：完成 48 条逐项二审，整合为 32 个制作条目。
 - **0.3.0**：建立 Core 01–10 内容卡初稿。
 - **0.4.0**：补齐 Core 11–22、Supplementary 23–31 和附属纠错模块；建立视频制作规范；修订 C1-002、C1-008、C1-010。
-- **0.5.0**：冻结 Core 22 条选题范围，建立逐条质量终校计划和批次顺序；正式脚本须通过 Script-ready 质量门槛。
-- **0.6.0**：完成第一批 C1-001–C1-005 的 AI 编辑终校；修订语法边界、例句、练习和教学逻辑；其余条目继续待审。
+- **0.5.0**：冻结 Core 22 条选题范围，建立逐条质量终校计划和批次顺序。
+- **0.6.0**：完成第一批 C1-001–C1-005 的 AI 编辑终校。
+- **0.7.0**：完成第二批 C1-006–C1-010 的 AI 编辑终校；更新索引、审校记录与状态目录。

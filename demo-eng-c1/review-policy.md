@@ -18,14 +18,14 @@
 - 没有可复核数据时，不编造百分比、考试排名或“母语者最常用”结论。
 - 考试常见度、教材覆盖度、真实语料使用度是不同维度。
 
-## 当前内容状态（v0.9.0）
+## 当前内容状态（v1.0.0）
 
 - Core 范围冻结为 C1-001–C1-022，共 22 个主线主题。
 - Supplementary 为 C1-023–C1-031，共 9 个补充主题；C1-032 是附属纠错检查点。
-- C1-001–C1-020 已完成 AI 编辑终校（Reviewed）；C1-021–C1-022 尚待完整终校。
+- C1-001–C1-022 全部完成 AI 编辑终校（Reviewed）。
 - Reviewed 不等于 Script-ready；独立人工复核、脚本计时和视频制作检查仍未完成。
 - 终校批次、状态定义和准入标准见 [C1 内容质量终校计划](./production/editorial-review-plan.md)。
-- 第三批具体修订见 [Batch 04 审校记录](./production/editorial-review-batch-04.md)；第四批具体修订见 [Batch 05 审校记录](./production/editorial-review-batch-05.md)。
+- 第三批具体修订见 [Batch 04 审校记录](./production/editorial-review-batch-04.md)；第四批见 [Batch 05](./production/editorial-review-batch-05.md)；第五批见 [Batch 06](./production/editorial-review-batch-06.md)。
 - 只有通过完整审核并标记 Script-ready 的内容卡，才可进入正式视频脚本制作。
 
 ## 执行流程
@@ -58,3 +58,4 @@
 - **0.7.0**：第二批 C1-006–C1-010 完成 AI 编辑终校。
 - **0.8.0**：第三批 C1-011–C1-015 完成 AI 编辑终校。
 - **0.9.0**：第四批 C1-016–C1-020 完成 AI 编辑终校。
+- **1.0.0**：第五批 C1-021–C1-022 完成 AI 编辑终校，Core 22 条全部 Reviewed。

@@ -1,8 +1,8 @@
 {
   "project": "demo-eng-c1",
   "title": "English C1 Grammar — 60s Learning Series",
-  "version": "0.5.0",
-  "status": "editorial-review-plan-established-card-by-card-review-pending",
+  "version": "0.6.0",
+  "status": "batch-01-core-001-005-editorially-reviewed-script-readiness-pending",
   "language": "en",
   "target_level": "C1",
   "priority_legend": {
@@ -13,7 +13,8 @@
     "Priority labels are project production priorities, not official CEFR labels or corpus frequency rankings.",
     "C1-032 is an attached editing checkpoint, not an independent mainline video topic.",
     "Core scope is frozen at 22 topics for the current editorial-review phase.",
-    "The review plan is established; no additional cards are marked Reviewed or Script-ready by this version update."
+    "Batch 01 (C1-001–C1-005) has completed AI editorial review against the project checklist; independent human review and script timing checks remain outstanding.",
+    "Reviewed does not mean Script-ready or Published. Only Script-ready cards may enter formal video-script production."
   ],
   "groups": [
     {
@@ -302,10 +303,6 @@
       "C1-010"
     ],
     "pending_full_editorial_review": [
-      "C1-001",
-      "C1-003",
-      "C1-004",
-      "C1-005",
       "C1-006",
       "C1-007",
       "C1-009",
@@ -331,6 +328,13 @@
       "C1-030",
       "C1-031",
       "C1-032"
+    ],
+    "full_editorial_review_completed": [
+      "C1-001",
+      "C1-002",
+      "C1-003",
+      "C1-004",
+      "C1-005"
     ]
   },
   "editorial_review": {
@@ -376,6 +380,22 @@
       "natural-examples",
       "video-explanation-quality"
     ],
-    "script_gate": "Only Script-ready cards may enter formal video-script production."
+    "script_gate": "Only Script-ready cards may enter formal video-script production.",
+    "completed_batches": [
+      [
+        "C1-001",
+        "C1-002",
+        "C1-003",
+        "C1-004",
+        "C1-005"
+      ]
+    ],
+    "current_next_batch": [
+      "C1-006",
+      "C1-007",
+      "C1-008",
+      "C1-009",
+      "C1-010"
+    ]
   }
 }

@@ -1,6 +1,6 @@
 # Core 01–22 内容卡索引
 
-**状态：** 22 张内容卡均已建立；C1-001–C1-010 已完成 AI 编辑终校（Reviewed），C1-011–C1-022 仍待完整终校。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
+**状态：** 22 张内容卡均已建立；C1-001–C1-015 已完成 AI 编辑终校（Reviewed），C1-016–C1-022 仍待完整终校。Reviewed 不等于 Script-ready；独立人工复核和视频脚本时长检查仍需另行完成。
 
 | ID | 主题 | 文件 | 当前状态 |
 |---|---|---|---|
@@ -14,11 +14,11 @@
 | C1-008 | Wh-Cleft and Pseudo-Cleft | [C1-008.md](./C1-008.md) | Reviewed |
 | C1-009 | Emphatic Auxiliaries | [C1-009.md](./C1-009.md) | Reviewed |
 | C1-010 | Reporting Passives | [C1-010.md](./C1-010.md) | Reviewed |
-| C1-011 | Gerund/Infinitive Meaning Contrasts | [C1-011.md](./C1-011.md) | Pending |
-| C1-012 | Complex Complementation | [C1-012.md](./C1-012.md) | Pending |
-| C1-013 | Reporting Verb Patterns | [C1-013.md](./C1-013.md) | Pending |
-| C1-014 | Participle Clauses | [C1-014.md](./C1-014.md) | Pending |
-| C1-015 | Reduced Relative Clauses | [C1-015.md](./C1-015.md) | Pending |
+| C1-011 | Gerund/Infinitive Meaning Contrasts | [C1-011.md](./C1-011.md) | Reviewed |
+| C1-012 | Complex Complementation | [C1-012.md](./C1-012.md) | Reviewed |
+| C1-013 | Reporting Verb Patterns | [C1-013.md](./C1-013.md) | Reviewed |
+| C1-014 | Participle Clauses | [C1-014.md](./C1-014.md) | Reviewed |
+| C1-015 | Reduced Relative Clauses | [C1-015.md](./C1-015.md) | Reviewed |
 | C1-016 | Advanced Relative Clauses | [C1-016.md](./C1-016.md) | Pending |
 | C1-017 | Nominal Relative Clauses | [C1-017.md](./C1-017.md) | Pending |
 | C1-018 | Embedded Questions | [C1-018.md](./C1-018.md) | Pending |

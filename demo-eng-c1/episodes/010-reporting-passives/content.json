@@ -1,0 +1,23 @@
+{
+  "title": "Reporting Passives",
+  "meaning": "“据说”“据信”的两种结构",
+  "hero": ["is said **to have done**", "不说明是谁说的，只转述内容", "reporting passives"],
+  "chips": "say|believe|report|expect",
+  "say": "新闻里的据说、据信，英语怎么表达？",
+  "slides": [
+    ["同一件事，两种结构",
+      ["p", "**It is believed that** the bridge was built in 1850.", "人们认为，这座桥建于1850年。", "突出整件事：[]"],
+      ["p", "The bridge **is believed to have been built** in 1850.", "这座桥据信建于1850年。", "以桥为话题：[]"]],
+    ["事情更早发生：to have done",
+      ["p", "She is said **to have resigned**.", "据说她已经辞职了。", "主动：[]"],
+      ["p", "Several roads are reported **to have been closed**.", "据报道，数条道路已被封闭。", "被动：[]"]],
+    ["易错点：两种结构不能混用",
+      ["w", "He **is said that** he is rich.", "人作主语时，后面不能接[that]从句。"],
+      ["r", "He **is said to be** rich.", "据说他很有钱。", "要接[to]：[]"]],
+    ["注意：不是每个动词都有两种结构",
+      ["p", "**It is suggested that** the policy should change.", "有人建议修改这项政策。", "[suggest]一般只用：[]"]]
+  ],
+  "quiz": ["The tower is said （） in 1900.", "据说，这座塔建于1900年。", "to build", "to have been built", "B", "过去已经发生，而且是被动"],
+  "ending": ["先选话题，再看时间",
+    {"show": "list", "items": ["It is said that + 句子", "人或物 + is said to + 动词", "更早发生：to have done"], "say": "先选话题，再看事情是不是更早发生。"}]
+}

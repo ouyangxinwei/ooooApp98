@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:02,627
+C1语法：reporting verbs
+
+2
+00:00:02,777 --> 00:00:06,662
+转述别人的话，除了say还能用什么？
+
+3
+00:00:07,062 --> 00:00:12,459
+否认，admit也一样：She denied sharing the file with anyone.
+她否认把文件给过任何人。
+
+4
+00:00:12,659 --> 00:00:17,117
+指责：They accused the contractor of altering the figures.
+他们指责承包商篡改数据。
+
+5
+00:00:17,567 --> 00:00:21,582
+警告：The police warned us not to use the bridge.
+警方警告我们不要走那座桥。
+
+6
+00:00:21,782 --> 00:00:25,766
+建议：The panel recommended extending the trial.
+专家组建议延长试验。
+
+7
+00:00:26,216 --> 00:00:29,664
+suggest后面，不能说me to wait。
+
+8
+00:00:29,814 --> 00:00:33,862
+可以直接接doing：He suggested waiting.
+他建议等一等。
+
+9
+00:00:34,312 --> 00:00:38,782
+坚称属实：She insisted that the report was accurate.
+她坚称报告准确无误。
+
+10
+00:00:38,982 --> 00:00:43,250
+要求去做：She insisted that the report be checked again.
+她坚持要求再检查一遍报告。
+
+11
+00:00:43,700 --> 00:00:45,841
+They accused him ... about the cost.
+
+12
+00:00:45,991 --> 00:00:47,195
+该选哪一个？
+
+13
+00:00:49,495 --> 00:00:53,255
+答案是A，accuse后面要用of doing
+
+14
+00:00:53,405 --> 00:00:56,555
+They accused him of lying about the cost.
+他们指责他在费用上撒谎。
+
+15
+00:00:57,005 --> 00:01:00,147
+学转述动词，也要连搭配一起记。

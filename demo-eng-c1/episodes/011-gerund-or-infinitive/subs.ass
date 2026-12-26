@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.94,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}gerund or infinitive
+Dialogue: 0,0:00:03.09,0:00:05.72,Main,,0,0,0,,{\fnSegoe UI}He stopped to smoke{\fnMicrosoft YaHei}，是他戒烟了吗？
+Dialogue: 0,0:00:06.12,0:00:10.21,Main,,0,0,0,,{\fnMicrosoft YaHei}记得做过：{\fnSegoe UI}I remember locking the office last night.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我记得昨晚锁了办公室。
+Dialogue: 0,0:00:10.41,0:00:14.93,Main,,0,0,0,,{\fnMicrosoft YaHei}记得去做：{\fnSegoe UI}Please remember to lock the office before you leave.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}离开前请记得锁办公室。
+Dialogue: 0,0:00:15.38,0:00:19.16,Main,,0,0,0,,{\fnMicrosoft YaHei}停止做：{\fnSegoe UI}He stopped smoking two years ago.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他两年前戒烟了。
+Dialogue: 0,0:00:19.36,0:00:23.27,Main,,0,0,0,,{\fnMicrosoft YaHei}停下来去做：{\fnSegoe UI}He stopped to smoke on the way home.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他回家路上停下来抽了支烟。
+Dialogue: 0,0:00:23.72,0:00:28.52,Main,,0,0,0,,{\fnMicrosoft YaHei}试试这个办法：{\fnSegoe UI}Try restarting the router and see if that helps.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}试试重启路由器，看有没有用。
+Dialogue: 0,0:00:28.72,0:00:33.12,Main,,0,0,0,,{\fnMicrosoft YaHei}努力去做：{\fnSegoe UI}She tried to open the door, but it was locked.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她想打开门，但门锁着。
+Dialogue: 0,0:00:33.32,0:00:37.17,Main,,0,0,0,,{\fnMicrosoft YaHei}区别由动词决定，别简单记成过去和将来。
+Dialogue: 0,0:00:37.57,0:00:41.12,Main,,0,0,0,,{\fnSegoe UI}I'm thirsty. Let's stop ... some water.
+Dialogue: 0,0:00:41.26,0:00:42.47,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.77,0:00:48.44,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，停下来去买水，用{\fnSegoe UI}to buy
+Dialogue: 0,0:00:48.59,0:00:52.94,Main,,0,0,0,,{\fnSegoe UI}I'm thirsty. Let's stop to buy some water.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我渴了，我们停下来买点水吧。
+Dialogue: 0,0:00:53.39,0:00:56.62,Main,,0,0,0,,{\fnMicrosoft YaHei}先看是哪个动词，再选后面的形式。

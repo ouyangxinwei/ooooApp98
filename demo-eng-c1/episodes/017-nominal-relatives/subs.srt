@@ -1,0 +1,66 @@
+1
+00:00:00,300 --> 00:00:03,158
+C1语法：nominal relative clauses
+
+2
+00:00:03,308 --> 00:00:05,621
+the thing what I need，错在哪里？
+
+3
+00:00:06,021 --> 00:00:08,655
+what已经包含了the thing。
+
+4
+00:00:08,805 --> 00:00:12,898
+前面不用再加名词：This is what I need.
+这正是我需要的东西。
+
+5
+00:00:13,348 --> 00:00:17,537
+任何人：Whoever arrives first can open the office.
+谁先到，谁就开办公室的门。
+
+6
+00:00:17,736 --> 00:00:22,015
+whatever是任何东西，whichever有选择范围。
+
+7
+00:00:22,165 --> 00:00:25,962
+Take whatever you need and choose whichever seat you like.
+需要什么就拿，座位随便挑一个。
+
+8
+00:00:26,412 --> 00:00:30,083
+指东西：What she proposed was practical.
+她提出的方案很实用。
+
+9
+00:00:30,283 --> 00:00:33,897
+间接疑问：I don't know what she proposed.
+我不知道她提了什么。
+
+10
+00:00:34,347 --> 00:00:39,443
+用is：What we need is a reliable estimate of the total cost.
+我们需要的是可靠的总成本估算。
+
+11
+00:00:39,893 --> 00:00:42,148
+... has a valid ticket may enter the hall.
+
+12
+00:00:42,298 --> 00:00:43,502
+该选哪一个？
+
+13
+00:00:45,802 --> 00:00:50,284
+答案是B，意思是任何有票的人，用whoever
+
+14
+00:00:50,434 --> 00:00:53,921
+Whoever has a valid ticket may enter the hall.
+任何持有效票的人都可以进入大厅。
+
+15
+00:00:54,371 --> 00:00:57,990
+what自己就包含名词，前面不用再加。

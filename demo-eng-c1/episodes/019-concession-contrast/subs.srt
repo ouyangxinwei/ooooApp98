@@ -1,0 +1,70 @@
+1
+00:00:00,300 --> 00:00:03,131
+C1语法：concession and contrast
+
+2
+00:00:03,281 --> 00:00:06,278
+despite后面，能直接接句子吗？
+
+3
+00:00:06,678 --> 00:00:10,842
+接句子：Although it was raining, the match went ahead.
+虽然下着雨，比赛还是照常进行。
+
+4
+00:00:11,042 --> 00:00:16,344
+接名词或doing：Despite the heavy rain, the match went ahead.
+尽管下大雨，比赛还是照常进行。
+
+5
+00:00:16,794 --> 00:00:19,800
+despite后面，不能加of。
+
+6
+00:00:19,950 --> 00:00:25,840
+in spite of才有of：In spite of the delay, we finished on time.
+尽管有延误，我们还是按时完成了。
+
+7
+00:00:26,040 --> 00:00:29,449
+还有，although不和but连用。
+
+8
+00:00:29,849 --> 00:00:34,769
+对比：The first model is cheaper, whereas the second is faster.
+第一款更便宜，第二款则更快。
+
+9
+00:00:35,219 --> 00:00:40,068
+无论多么：However carefully we plan, some risks remain.
+计划得再仔细，也还是有风险。
+
+10
+00:00:40,268 --> 00:00:45,069
+表示然而：The data is limited; however, the trend is clear.
+数据有限，然而趋势很清楚。
+
+11
+00:00:45,269 --> 00:00:48,220
+表示然而时，前面用分号或句号。
+
+12
+00:00:48,620 --> 00:00:51,127
+... the high cost, the city built the bridge.
+
+13
+00:00:51,277 --> 00:00:52,481
+该选哪一个？
+
+14
+00:00:54,781 --> 00:00:58,449
+答案是A，后面是名词，用despite
+
+15
+00:00:58,599 --> 00:01:02,357
+Despite the high cost, the city built the bridge.
+尽管费用很高，市里还是建了这座桥。
+
+16
+00:01:02,807 --> 00:01:06,212
+先看后面是句子还是名词，再选词。

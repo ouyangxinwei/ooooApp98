@@ -1,0 +1,76 @@
+{
+  "key": "dc51306c392d",
+  "total": 51.062,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.598,
+      "text": "C1语法：embedded questions"
+    },
+    {
+      "start": 2.948,
+      "end": 5.485,
+      "text": "礼貌地问路，语序很容易出错。"
+    },
+    {
+      "start": 6.085,
+      "end": 8.391,
+      "text": "从句里，不能用疑问语序。"
+    },
+    {
+      "start": 8.741,
+      "end": 11.722,
+      "text": "主语放前面：Could you tell me where the station is?"
+    },
+    {
+      "start": 13.172,
+      "end": 15.504,
+      "text": "直接问：What did the report conclude?"
+    },
+    {
+      "start": 16.704,
+      "end": 19.282,
+      "text": "间接问：I wonder what the report concluded."
+    },
+    {
+      "start": 20.732,
+      "end": 23.808,
+      "text": "语序不变：I don't know who called while I was in the meeting."
+    },
+    {
+      "start": 25.258,
+      "end": 29.026,
+      "text": "to do前面：I can't decide whether to accept the offer."
+    },
+    {
+      "start": 30.226,
+      "end": 33.668,
+      "text": "介词后面：We talked about whether the figures were accurate."
+    },
+    {
+      "start": 35.118,
+      "end": 36.871,
+      "text": "Excuse me, do you know when ...?"
+    },
+    {
+      "start": 37.221,
+      "end": 38.225,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 40.725,
+      "end": 43.215,
+      "text": "答案是A，从句用陈述语序"
+    },
+    {
+      "start": 43.565,
+      "end": 45.925,
+      "text": "Excuse me, do you know when the train leaves?"
+    },
+    {
+      "start": 47.375,
+      "end": 50.462,
+      "text": "外面是问句，里面还是陈述语序。"
+    }
+  ]
+}

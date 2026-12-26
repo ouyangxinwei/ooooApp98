@@ -1,0 +1,76 @@
+{
+  "key": "5c954ba78974",
+  "total": 57.351,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.553,
+      "text": "C1语法：narrative tenses"
+    },
+    {
+      "start": 2.903,
+      "end": 6.323,
+      "text": "she left和she had left，差别在哪里？"
+    },
+    {
+      "start": 6.923,
+      "end": 10.461,
+      "text": "背景用进行时：It was raining when she left the station."
+    },
+    {
+      "start": 11.661,
+      "end": 15.234,
+      "text": "情节用简单时：She opened the door and stepped inside."
+    },
+    {
+      "start": 16.684,
+      "end": 20.377,
+      "text": "更早：When we reached the platform, the train had already left."
+    },
+    {
+      "start": 21.827,
+      "end": 24.251,
+      "text": "我先到：When I arrived, she left."
+    },
+    {
+      "start": 25.451,
+      "end": 28.085,
+      "text": "她先走：When I arrived, she had left."
+    },
+    {
+      "start": 29.535,
+      "end": 32.392,
+      "text": "时间交代清楚后，用简单时就行。"
+    },
+    {
+      "start": 32.742,
+      "end": 37.026,
+      "text": "They had met in Paris. They worked together and became friends."
+    },
+    {
+      "start": 38.476,
+      "end": 40.477,
+      "text": "The film ... by the time I got there."
+    },
+    {
+      "start": 40.827,
+      "end": 41.831,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 44.331,
+      "end": 48.906,
+      "text": "答案是A，比过去的got更早，用had begun"
+    },
+    {
+      "start": 49.256,
+      "end": 51.518,
+      "text": "The film had begun by the time I got there."
+    },
+    {
+      "start": 52.968,
+      "end": 56.751,
+      "text": "背景、情节、更早的事，各用一种时态。"
+    }
+  ]
+}

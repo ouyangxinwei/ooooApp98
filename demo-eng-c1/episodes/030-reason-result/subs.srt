@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:02,684
+C1语法：reason and result
+
+2
+00:00:02,834 --> 00:00:06,370
+写报告时，因果关系怎么说才准确？
+
+3
+00:00:06,770 --> 00:00:11,418
+接句子：The launch was delayed because testing was incomplete.
+因为测试没做完，发布推迟了。
+
+4
+00:00:11,618 --> 00:00:16,170
+接名词：The launch was delayed due to incomplete testing.
+由于测试不完整，发布推迟了。
+
+5
+00:00:16,620 --> 00:00:19,751
+due to后面，不能直接接句子。
+
+6
+00:00:19,901 --> 00:00:24,995
+要用because：Because the system failed, we lost the data.
+因为系统故障，我们丢失了数据。
+
+7
+00:00:25,445 --> 00:00:30,221
+连接两个句子：The tests failed, so we delayed the launch.
+测试没通过，所以我们推迟了发布。
+
+8
+00:00:30,421 --> 00:00:35,636
+前面用分号：The tests failed; therefore, we delayed the launch.
+测试没通过，因此我们推迟了发布。
+
+9
+00:00:36,086 --> 00:00:41,021
+接形容词：The issue was so complex that we needed more time.
+问题太复杂，我们需要更多时间。
+
+10
+00:00:41,221 --> 00:00:45,976
+接名词：It was such a complex issue that we needed more time.
+这个问题太复杂，我们需要更多时间。
+
+11
+00:00:46,426 --> 00:00:48,987
+The test failed; ..., we changed the design.
+
+12
+00:00:49,137 --> 00:00:50,337
+该选哪一个？
+
+13
+00:00:52,637 --> 00:00:56,048
+答案是A，前面有分号，后面有逗号
+
+14
+00:00:56,198 --> 00:01:00,279
+The test failed; therefore, we changed the design.
+测试没通过，因此我们改了设计。
+
+15
+00:01:00,729 --> 00:01:04,082
+先看接句子还是名词，再检查标点。

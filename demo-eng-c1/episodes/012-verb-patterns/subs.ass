@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.58,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}verb patterns
+Dialogue: 0,0:00:02.73,0:00:05.26,Main,,0,0,0,,{\fnSegoe UI}suggest us to leave{\fnMicrosoft YaHei}，为什么不对？
+Dialogue: 0,0:00:05.66,0:00:10.50,Main,,0,0,0,,{\fnSegoe UI}avoid{\fnMicrosoft YaHei}接{\fnSegoe UI}doing：{\fnSegoe UI}They avoided discussing the figures.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们避而不谈那些数字。
+Dialogue: 0,0:00:10.70,0:00:16.01,Main,,0,0,0,,{\fnSegoe UI}agree{\fnMicrosoft YaHei}接{\fnSegoe UI}to do：{\fnSegoe UI}She agreed to revise the draft by Friday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她同意周五前修改草稿。
+Dialogue: 0,0:00:16.46,0:00:21.59,Main,,0,0,0,,{\fnMicrosoft YaHei}要加{\fnSegoe UI}to：{\fnSegoe UI}The board encouraged staff to apply for the new role.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}董事会鼓励员工申请新职位。
+Dialogue: 0,0:00:21.79,0:00:27.16,Main,,0,0,0,,{\fnSegoe UI}make{\fnMicrosoft YaHei}不加{\fnSegoe UI}to：{\fnSegoe UI}The delay made us reconsider the whole plan.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这次延误让我们重新考虑整个计划。
+Dialogue: 0,0:00:27.61,0:00:32.82,Main,,0,0,0,,{\fnMicrosoft YaHei}被动要加{\fnSegoe UI}to：{\fnSegoe UI}The team was made to revise the report twice.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}团队被迫把报告改了两遍。
+Dialogue: 0,0:00:33.27,0:00:36.59,Main,,0,0,0,,{\fnMicrosoft YaHei}回到开头，{\fnSegoe UI}suggest{\fnMicrosoft YaHei}没有这种搭配。
+Dialogue: 0,0:00:36.74,0:00:40.39,Main,,0,0,0,,{\fnMicrosoft YaHei}可以接从句：{\fnSegoe UI}They suggested that we leave.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们建议我们离开。
+Dialogue: 0,0:00:40.84,0:00:43.94,Main,,0,0,0,,{\fnSegoe UI}explain{\fnMicrosoft YaHei}后面，也不能直接接人。
+Dialogue: 0,0:00:44.09,0:00:48.92,Main,,0,0,0,,{\fnMicrosoft YaHei}人放在{\fnSegoe UI}to{\fnMicrosoft YaHei}后面：{\fnSegoe UI}She explained the problem to me.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她向我解释了这个问题。
+Dialogue: 0,0:00:49.37,0:00:51.57,Main,,0,0,0,,{\fnSegoe UI}He was made ... the whole report again.
+Dialogue: 0,0:00:51.72,0:00:52.92,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:55.22,0:00:59.35,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}make{\fnMicrosoft YaHei}变成被动，要加{\fnSegoe UI}to
+Dialogue: 0,0:00:59.50,0:01:02.60,Main,,0,0,0,,{\fnSegoe UI}He was made to write the whole report again.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他被要求把整份报告重写一遍。
+Dialogue: 0,0:01:03.04,0:01:06.33,Main,,0,0,0,,{\fnMicrosoft YaHei}学动词时，把后面的搭配一起记住。

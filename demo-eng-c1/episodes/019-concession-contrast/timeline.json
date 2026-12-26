@@ -1,0 +1,86 @@
+{
+  "key": "e47896422ceb",
+  "total": 66.612,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.931,
+      "text": "C1语法：concession and contrast"
+    },
+    {
+      "start": 3.281,
+      "end": 6.078,
+      "text": "despite后面，能直接接句子吗？"
+    },
+    {
+      "start": 6.678,
+      "end": 9.842,
+      "text": "接句子：Although it was raining, the match went ahead."
+    },
+    {
+      "start": 11.042,
+      "end": 15.344,
+      "text": "接名词或doing：Despite the heavy rain, the match went ahead."
+    },
+    {
+      "start": 16.794,
+      "end": 19.6,
+      "text": "despite后面，不能加of。"
+    },
+    {
+      "start": 19.95,
+      "end": 24.84,
+      "text": "in spite of才有of：In spite of the delay, we finished on time."
+    },
+    {
+      "start": 26.04,
+      "end": 29.249,
+      "text": "还有，although不和but连用。"
+    },
+    {
+      "start": 29.849,
+      "end": 33.769,
+      "text": "对比：The first model is cheaper, whereas the second is faster."
+    },
+    {
+      "start": 35.219,
+      "end": 39.068,
+      "text": "无论多么：However carefully we plan, some risks remain."
+    },
+    {
+      "start": 40.268,
+      "end": 44.069,
+      "text": "表示然而：The data is limited; however, the trend is clear."
+    },
+    {
+      "start": 45.269,
+      "end": 48.02,
+      "text": "表示然而时，前面用分号或句号。"
+    },
+    {
+      "start": 48.62,
+      "end": 50.927,
+      "text": "... the high cost, the city built the bridge."
+    },
+    {
+      "start": 51.277,
+      "end": 52.281,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 54.781,
+      "end": 58.249,
+      "text": "答案是A，后面是名词，用despite"
+    },
+    {
+      "start": 58.599,
+      "end": 61.357,
+      "text": "Despite the high cost, the city built the bridge."
+    },
+    {
+      "start": 62.807,
+      "end": 66.012,
+      "text": "先看后面是句子还是名词，再选词。"
+    }
+  ]
+}

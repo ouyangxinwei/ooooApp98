@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.79,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}negative inversion
+Dialogue: 0,0:00:02.94,0:00:05.75,Main,,0,0,0,,{\fnSegoe UI}Rarely we receive{\fnMicrosoft YaHei}，这样说错在哪里？
+Dialogue: 0,0:00:06.15,0:00:11.37,Main,,0,0,0,,{\fnSegoe UI}have{\fnMicrosoft YaHei}提到主语前：{\fnSegoe UI}Never have I seen such a consistent result.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我从没见过这么稳定的结果。
+Dialogue: 0,0:00:11.57,0:00:16.44,Main,,0,0,0,,{\fnSegoe UI}should{\fnMicrosoft YaHei}也一样：{\fnSegoe UI}Under no circumstances should data be shared.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}任何情况下都不得共享数据。
+Dialogue: 0,0:00:16.89,0:00:20.14,Main,,0,0,0,,{\fnMicrosoft YaHei}回到开头，不能直接说{\fnSegoe UI}we receive。
+Dialogue: 0,0:00:20.29,0:00:25.32,Main,,0,0,0,,{\fnMicrosoft YaHei}要加上{\fnSegoe UI}do：{\fnSegoe UI}Rarely do we receive feedback this detailed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们很少收到这么详细的反馈。
+Dialogue: 0,0:00:25.77,0:00:29.25,Main,,0,0,0,,{\fnMicrosoft YaHei}倒装在主句，不在{\fnSegoe UI}until{\fnMicrosoft YaHei}从句。
+Dialogue: 0,0:00:29.40,0:00:33.41,Main,,0,0,0,,{\fnSegoe UI}Not until the tests ended did the team approve the release.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}直到测试结束，团队才批准发布。
+Dialogue: 0,0:00:33.61,0:00:37.71,Main,,0,0,0,,{\fnMicrosoft YaHei}同样：{\fnSegoe UI}Only after several checks did we publish it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}核对了好几遍，我们才发表。
+Dialogue: 0,0:00:38.16,0:00:43.33,Main,,0,0,0,,{\fnMicrosoft YaHei}修饰主语时不倒装：{\fnSegoe UI}Only the director can approve this request.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}只有主任能批准这项申请。
+Dialogue: 0,0:00:43.78,0:00:45.92,Main,,0,0,0,,{\fnSegoe UI}Only after lunch ... the news.
+Dialogue: 0,0:00:46.07,0:00:47.27,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:49.57,0:00:53.73,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}only after{\fnMicrosoft YaHei}放句首，主句要倒装
+Dialogue: 0,0:00:53.88,0:00:57.03,Main,,0,0,0,,{\fnSegoe UI}Only after lunch did we hear the news.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}午饭之后，我们才听到消息。
+Dialogue: 0,0:00:57.48,0:01:02.63,Main,,0,0,0,,{\fnMicrosoft YaHei}否定词放句首，主句要倒装。{\fnSegoe UI}only{\fnMicrosoft YaHei}修饰主语时除外。

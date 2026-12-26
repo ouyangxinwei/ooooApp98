@@ -1,0 +1,24 @@
+{
+  "title": "Reporting Verbs",
+  "meaning": "转述别人的话，动词决定搭配",
+  "hero": ["accuse him **of doing**", "承认、指责、警告、建议", "reporting verbs"],
+  "chips": "deny|accuse|warn|suggest|insist",
+  "say": "转述别人的话，除了[say]还能用什么？",
+  "slides": [
+    ["否认和指责",
+      ["p", "She **denied sharing** the file with anyone.", "她否认把文件给过任何人。", "否认，[admit]也一样：[]"],
+      ["p", "They **accused** the contractor **of altering** the figures.", "他们指责承包商篡改数据。", "指责：[]"]],
+    ["警告和建议",
+      ["p", "The police **warned** us **not to use** the bridge.", "警方警告我们不要走那座桥。", "警告：[]"],
+      ["p", "The panel **recommended extending** the trial.", "专家组建议延长试验。", "建议：[]"]],
+    ["易错点：suggest 的搭配",
+      ["w", "He **suggested me to wait**.", "[suggest]后面，不能说[me to wait]。"],
+      ["r", "He **suggested waiting**.", "他建议等一等。", "可以直接接[doing]：[]"]],
+    ["insist：坚称，还是要求？",
+      ["p", "She insisted that the report **was** accurate.", "她坚称报告准确无误。", "坚称属实：[]"],
+      ["p", "She insisted that the report **be checked** again.", "她坚持要求再检查一遍报告。", "要求去做：[]"]]
+  ],
+  "quiz": ["They accused him （） about the cost.", "他们指责他在费用上撒谎。", "of lying", "to lie", "A", "[accuse]后面要用[of doing]"],
+  "ending": ["连搭配一起记",
+    {"show": "list", "items": ["admit / deny doing", "accuse 人 of doing", "suggest / recommend doing"], "say": "学转述动词，也要连搭配一起记。"}]
+}

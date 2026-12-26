@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.22,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}ellipsis and substitution
+Dialogue: 0,0:00:03.36,0:00:06.68,Main,,0,0,0,,{\fnMicrosoft YaHei}希望如此，能说{\fnSegoe UI}I hope yes{\fnMicrosoft YaHei}吗？
+Dialogue: 0,0:00:07.08,0:00:11.82,Main,,0,0,0,,{\fnMicrosoft YaHei}省略动作：{\fnSegoe UI}She can revise the introduction, and I can too.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她能修改引言，我也能。
+Dialogue: 0,0:00:12.02,0:00:18.15,Main,,0,0,0,,{\fnMicrosoft YaHei}代替可数名词：{\fnSegoe UI}This screen is too small. I need a larger one.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这块屏幕太小，我要大一点的。
+Dialogue: 0,0:00:18.60,0:00:22.54,Main,,0,0,0,,{\fnSegoe UI}advice{\fnMicrosoft YaHei}不可数，不能用{\fnSegoe UI}one{\fnMicrosoft YaHei}代替。
+Dialogue: 0,0:00:22.70,0:00:27.60,Main,,0,0,0,,{\fnMicrosoft YaHei}可以用{\fnSegoe UI}some：{\fnSegoe UI}I asked for advice, and she gave me some.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我请教她，她给了我一些建议。
+Dialogue: 0,0:00:28.05,0:00:31.37,Main,,0,0,0,,{\fnSegoe UI}do so{\fnMicrosoft YaHei}代替整个动作，比较正式。
+Dialogue: 0,0:00:31.52,0:00:35.70,Main,,0,0,0,,{\fnSegoe UI}They promised to investigate the complaint, and they did so.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们承诺调查投诉，也确实查了。
+Dialogue: 0,0:00:36.15,0:00:39.11,Main,,0,0,0,,{\fnMicrosoft YaHei}回到开头，不能说{\fnSegoe UI}I hope yes。
+Dialogue: 0,0:00:39.26,0:00:41.81,Main,,0,0,0,,{\fnMicrosoft YaHei}要说：{\fnSegoe UI}I hope so.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}希望如此。
+Dialogue: 0,0:00:42.01,0:00:44.91,Main,,0,0,0,,{\fnMicrosoft YaHei}否定时说：{\fnSegoe UI}I hope not.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}希望不会。
+Dialogue: 0,0:00:45.36,0:00:49.88,Main,,0,0,0,,{\fnSegoe UI}Will it rain? I hope .... We need a dry day.
+Dialogue: 0,0:00:50.03,0:00:51.24,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:53.54,0:00:57.24,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，需要晴天，所以希望不下雨
+Dialogue: 0,0:00:57.39,0:01:02.95,Main,,0,0,0,,{\fnSegoe UI}Will it rain? I hope not. We need a dry day.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}会下雨吗？希望不会，我们需要晴天。
+Dialogue: 0,0:01:03.40,0:01:06.58,Main,,0,0,0,,{\fnMicrosoft YaHei}先想清楚要代替什么，再选词。

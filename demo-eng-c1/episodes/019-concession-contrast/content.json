@@ -1,0 +1,25 @@
+{
+  "title": "Concession and Contrast",
+  "meaning": "虽然、尽管、然而，后面怎么接",
+  "hero": ["although / **despite**", "先看后面是句子，还是名词", "concession and contrast"],
+  "chips": "although|despite|whereas|however",
+  "say": "[despite]后面，能直接接句子吗？",
+  "slides": [
+    ["接句子，还是接名词？",
+      ["p", "**Although** it was raining, the match went ahead.", "虽然下着雨，比赛还是照常进行。", "接句子：[]"],
+      ["p", "**Despite** the heavy rain, the match went ahead.", "尽管下大雨，比赛还是照常进行。", "接名词或[doing]：[]"]],
+    ["易错点：despite 不加 of",
+      ["w", "**Despite of** the delay, we finished on time.", "[despite]后面，不能加[of]。"],
+      ["r", "**In spite of** the delay, we finished on time.", "尽管有延误，我们还是按时完成了。", "[in spite of]才有[of]：[]"],
+      {"say": "还有，[although]不和[but]连用。"}],
+    ["whereas：只是对比，不一定意外",
+      ["p", "The first model is cheaper, **whereas** the second is faster.", "第一款更便宜，第二款则更快。", "对比：[]"]],
+    ["however 有两种用法",
+      ["p", "**However carefully** we plan, some risks remain.", "计划得再仔细，也还是有风险。", "无论多么：[]"],
+      ["p", "The data is limited**; however,** the trend is clear.", "数据有限，然而趋势很清楚。", "表示然而：[]"],
+      {"say": "表示然而时，前面用分号或句号。"}]
+  ],
+  "quiz": ["（） the high cost, the city built the bridge.", "尽管费用很高，市里还是建了这座桥。", "Despite", "Although", "A", "后面是名词，用[despite]"],
+  "ending": ["先看后面接什么",
+    {"show": "list", "items": ["although + 句子", "despite / in spite of + 名词、-ing", "whereas：两边对比"], "say": "先看后面是句子还是名词，再选词。"}]
+}

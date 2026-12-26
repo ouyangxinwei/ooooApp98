@@ -1,0 +1,22 @@
+{
+  "title": "Gerund or Infinitive",
+  "meaning": "doing 和 to do，意思不一样",
+  "hero": ["stop **doing** / **to do**", "动词相同，后面不同，意思就不同", "gerund or infinitive"],
+  "chips": "remember|stop|try",
+  "say": "[He stopped to smoke]，是他戒烟了吗？",
+  "slides": [
+    ["remember：做过，还是要去做？",
+      ["p", "I **remember locking** the office last night.", "我记得昨晚锁了办公室。", "记得做过：[]"],
+      ["p", "Please **remember to lock** the office before you leave.", "离开前请记得锁办公室。", "记得去做：[]"]],
+    ["stop：停止，还是停下来去做？",
+      ["p", "He **stopped smoking** two years ago.", "他两年前戒烟了。", "停止做：[]"],
+      ["p", "He **stopped to smoke** on the way home.", "他回家路上停下来抽了支烟。", "停下来去做：[]"]],
+    ["try：试试看，还是努力去做？",
+      ["p", "**Try restarting** the router and see if that helps.", "试试重启路由器，看有没有用。", "试试这个办法：[]"],
+      ["p", "She **tried to open** the door, but it was locked.", "她想打开门，但门锁着。", "努力去做：[]"],
+      {"say": "区别由动词决定，别简单记成过去和将来。"}]
+  ],
+  "quiz": ["I'm thirsty. Let's stop （） some water.", "我渴了，我们停下来买点水吧。", "to buy", "buying", "A", "停下来去买水，用[to buy]"],
+  "ending": ["记住这三组",
+    {"show": "list", "items": ["remember：做过 / 要去做", "stop：停止 / 停下来去做", "try：试试看 / 努力去做"], "say": "先看是哪个动词，再选后面的形式。"}]
+}

@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.63,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}reporting verbs
+Dialogue: 0,0:00:02.78,0:00:06.66,Main,,0,0,0,,{\fnMicrosoft YaHei}转述别人的话，除了{\fnSegoe UI}say{\fnMicrosoft YaHei}还能用什么？
+Dialogue: 0,0:00:07.06,0:00:12.46,Main,,0,0,0,,{\fnMicrosoft YaHei}否认，{\fnSegoe UI}admit{\fnMicrosoft YaHei}也一样：{\fnSegoe UI}She denied sharing the file with anyone.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她否认把文件给过任何人。
+Dialogue: 0,0:00:12.66,0:00:17.12,Main,,0,0,0,,{\fnMicrosoft YaHei}指责：{\fnSegoe UI}They accused the contractor of altering the figures.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们指责承包商篡改数据。
+Dialogue: 0,0:00:17.57,0:00:21.58,Main,,0,0,0,,{\fnMicrosoft YaHei}警告：{\fnSegoe UI}The police warned us not to use the bridge.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}警方警告我们不要走那座桥。
+Dialogue: 0,0:00:21.78,0:00:25.77,Main,,0,0,0,,{\fnMicrosoft YaHei}建议：{\fnSegoe UI}The panel recommended extending the trial.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}专家组建议延长试验。
+Dialogue: 0,0:00:26.22,0:00:29.66,Main,,0,0,0,,{\fnSegoe UI}suggest{\fnMicrosoft YaHei}后面，不能说{\fnSegoe UI}me to wait。
+Dialogue: 0,0:00:29.81,0:00:33.86,Main,,0,0,0,,{\fnMicrosoft YaHei}可以直接接{\fnSegoe UI}doing：{\fnSegoe UI}He suggested waiting.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他建议等一等。
+Dialogue: 0,0:00:34.31,0:00:38.78,Main,,0,0,0,,{\fnMicrosoft YaHei}坚称属实：{\fnSegoe UI}She insisted that the report was accurate.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她坚称报告准确无误。
+Dialogue: 0,0:00:38.98,0:00:43.25,Main,,0,0,0,,{\fnMicrosoft YaHei}要求去做：{\fnSegoe UI}She insisted that the report be checked again.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她坚持要求再检查一遍报告。
+Dialogue: 0,0:00:43.70,0:00:45.84,Main,,0,0,0,,{\fnSegoe UI}They accused him ... about the cost.
+Dialogue: 0,0:00:45.99,0:00:47.20,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:49.50,0:00:53.26,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}accuse{\fnMicrosoft YaHei}后面要用{\fnSegoe UI}of doing
+Dialogue: 0,0:00:53.40,0:00:56.56,Main,,0,0,0,,{\fnSegoe UI}They accused him of lying about the cost.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们指责他在费用上撒谎。
+Dialogue: 0,0:00:57.00,0:01:00.15,Main,,0,0,0,,{\fnMicrosoft YaHei}学转述动词，也要连搭配一起记。

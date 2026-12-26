@@ -1,0 +1,23 @@
+{
+  "title": "Causative Have and Get",
+  "meaning": "不是自己做，是请人做",
+  "hero": ["have it **done**", "请人做、让人做，也能表示遭遇", "causative have and get"],
+  "chips": "have|get",
+  "say": "请人修了电脑，能说[I repaired it]吗？",
+  "slides": [
+    ["请人做：have / get + 东西 + 过去分词",
+      ["p", "I **had** my laptop **repaired** last week.", "我上周请人修了电脑。", "请人修：[]"],
+      ["p", "We finally **got** the system **repaired** before the launch.", "发布前，我们总算把系统修好了。", "更口语：[]"]],
+    ["让某人做：注意 to 的有无",
+      ["p", "I **had** the technician **inspect** the device.", "我让技术员检查了设备。", "[have]不加[to]：[]"],
+      ["p", "I **got** the technician **to inspect** the device.", "我请技术员检查了设备。", "[get]要加[to]：[]"]],
+    ["同样的结构，也能表示遭遇",
+      ["p", "She **had** her phone **stolen** on the train this morning.", "她今早在火车上被偷了手机。", "遭遇：[]"]],
+    ["易错点：要用过去分词",
+      ["w", "I **got** my car **repair**.", "车是被修的，不能用[repair]。"],
+      ["r", "I **got** my car **repaired**.", "我把车送去修好了。", "要用过去分词：[]"]]
+  ],
+  "quiz": ["I got my brother （） me with the move.", "搬家时，我请哥哥来帮忙。", "help", "to help", "B", "[get]接人，后面要加[to]"],
+  "ending": ["记住这三种搭配",
+    {"show": "list", "items": ["have / get 东西 done", "have 人 do", "get 人 to do"], "say": "先看后面是人还是东西，再看要不要加[to]。"}]
+}

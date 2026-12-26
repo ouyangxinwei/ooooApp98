@@ -1,0 +1,24 @@
+{
+  "title": "Negative Inversion",
+  "meaning": "否定词放句首，主句要倒装",
+  "hero": ["Never **have I seen**…", "否定词提前，助动词跟着提前", "negative inversion"],
+  "chips": "never|rarely|not until|only after",
+  "say": "[Rarely we receive]，这样说错在哪里？",
+  "slides": [
+    ["有助动词：提到主语前面",
+      ["p", "Never **have I seen** such a consistent result.", "我从没见过这么稳定的结果。", "[have]提到主语前：[]"],
+      ["p", "Under no circumstances **should data be shared**.", "任何情况下都不得共享数据。", "[should]也一样：[]"]],
+    ["没有助动词：加 do / does / did",
+      ["w", "Rarely **we receive** feedback this detailed.", "回到开头，不能直接说[we receive]。"],
+      ["r", "Rarely **do we receive** feedback this detailed.", "我们很少收到这么详细的反馈。", "要加上[do]：[]"]],
+    ["Not until / Only after：倒装在主句",
+      ["p", "Not until the tests ended **did the team approve** the release.", "直到测试结束，团队才批准发布。", "倒装在主句，不在[until]从句。"],
+      {"say": "[Not until the tests ended did the team approve the release.]", "tr": "直到测试结束，团队才批准发布。"},
+      ["p", "Only after several checks **did we publish** it.", "核对了好几遍，我们才发表。", "同样：[]"]],
+    ["注意：only 修饰主语，不倒装",
+      ["p", "**Only the director** can approve this request.", "只有主任能批准这项申请。", "修饰主语时不倒装：[]"]]
+  ],
+  "quiz": ["Only after lunch （） the news.", "午饭之后，我们才听到消息。", "we heard", "did we hear", "B", "[only after]放句首，主句要倒装"],
+  "ending": ["记住这两点",
+    {"show": "list", "items": ["否定、限制状语放句首：主句倒装", "only 修饰主语：不倒装"], "say": "否定词放句首，主句要倒装。[only]修饰主语时除外。"}]
+}

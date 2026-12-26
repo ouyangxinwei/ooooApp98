@@ -1,0 +1,24 @@
+{
+  "title": "Wh-Cleft Sentences",
+  "meaning": "先提出话题，再给答案",
+  "hero": ["**What we need** is…", "话题在前，重点在后", "wh-cleft sentences"],
+  "chips": "强调事物|强调动作|陈述语序",
+  "say": "开会时，怎样一句话点出重点？",
+  "slides": [
+    ["先提话题，再给答案",
+      ["p", "**What we need** is a clear decision.", "我们需要的是一个明确的决定。", "话题在前，答案在后：[]"],
+      ["p", "**What surprised me** was the lack of evidence.", "让我惊讶的是缺乏证据。", "重点在最后：[]"]],
+    ["强调要做的动作",
+      ["p", "What we need to do is **reduce** the risk.", "我们要做的是降低风险。", "[is]后可用动词原形：[]"],
+      ["p", "What the team decided to do was **postpone** the launch.", "团队决定做的是推迟发布。", "过去时：[]"]],
+    ["易错点：what 从句不用疑问语序",
+      ["w", "**What do we need** is more time.", "[what]从句里，不能用疑问语序。"],
+      ["r", "**What we need** is more time.", "我们需要的是更多时间。", "要用陈述语序：[]"]],
+    ["和 It was 强调句对比",
+      ["p", "It was **the timing** that caused the problem.", "是时机造成了问题。", "先说重点：[]"],
+      ["p", "What caused the problem was **the timing**.", "造成问题的是时机。", "后说重点：[]"]]
+  ],
+  "quiz": ["The test failed. What （） to do is run it again.", "测试没通过，我们要做的是再测一次。", "do we need", "we need", "B", "[what]从句用陈述语序"],
+  "ending": ["记住这两点",
+    {"show": "list", "items": ["What … is + 重点", "what 从句用陈述语序"], "say": "先提话题，再给答案，重点就清楚了。"}]
+}

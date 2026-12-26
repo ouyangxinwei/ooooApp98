@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:02,930
+C1语法：mandative subjunctive
+
+2
+00:00:03,080 --> 00:00:06,518
+recommend that he attend，为什么不加s？
+
+3
+00:00:06,918 --> 00:00:10,989
+用原形：They recommended that he attend the meeting.
+他们建议他参加会议。
+
+4
+00:00:11,189 --> 00:00:15,945
+也用原形：It is essential that the record remain confidential.
+记录必须保密，这一点很重要。
+
+5
+00:00:16,395 --> 00:00:21,074
+be不变：The board insisted that the building be inspected.
+董事会坚持要求检查这栋楼。
+
+6
+00:00:21,274 --> 00:00:26,336
+否定加not：We request that the information not be shared.
+我们请求不要公开这些信息。
+
+7
+00:00:26,786 --> 00:00:31,193
+英式常见：They recommended that he should attend the meeting.
+他们建议他参加会议。
+
+8
+00:00:31,393 --> 00:00:34,820
+英式英语里，有时也会说he attends。
+
+9
+00:00:35,220 --> 00:00:39,260
+坚称属实：He insisted that the door was locked.
+他坚称门是锁着的。
+
+10
+00:00:39,460 --> 00:00:43,271
+要求去做：He insisted that the door be locked.
+他坚持要求把门锁上。
+
+11
+00:00:43,721 --> 00:00:46,398
+They asked that the photos ... posted online.
+
+12
+00:00:46,548 --> 00:00:47,748
+该选哪一个？
+
+13
+00:00:50,048 --> 00:00:55,047
+答案是A，否定时，直接在be前面加not
+
+14
+00:00:55,197 --> 00:00:58,822
+They asked that the photos not be posted online.
+他们要求不要把照片发到网上。
+
+15
+00:00:59,272 --> 00:01:02,950
+表示要求和建议时，从句里用动词原形。

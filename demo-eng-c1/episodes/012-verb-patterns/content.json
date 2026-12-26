@@ -1,0 +1,26 @@
+{
+  "title": "Verb Patterns",
+  "meaning": "后面接什么，由动词决定",
+  "hero": ["avoid **doing**, agree **to do**", "每个动词有自己的搭配", "verb patterns"],
+  "chips": "avoid|agree|encourage|make",
+  "say": "[suggest us to leave]，为什么不对？",
+  "slides": [
+    ["直接接动作",
+      ["p", "They **avoided discussing** the figures.", "他们避而不谈那些数字。", "[avoid]接[doing]：[]"],
+      ["p", "She **agreed to revise** the draft by Friday.", "她同意周五前修改草稿。", "[agree]接[to do]：[]"]],
+    ["先接人，再接动作",
+      ["p", "The board **encouraged staff to apply** for the new role.", "董事会鼓励员工申请新职位。", "要加[to]：[]"],
+      ["p", "The delay **made us reconsider** the whole plan.", "这次延误让我们重新考虑整个计划。", "[make]不加[to]：[]"]],
+    ["make 变成被动，就要加 to",
+      ["p", "The team **was made to revise** the report twice.", "团队被迫把报告改了两遍。", "被动要加[to]：[]"]],
+    ["易错点：suggest 不接“人 + to do”",
+      ["w", "They **suggested us to leave**.", "回到开头，[suggest]没有这种搭配。"],
+      ["r", "They **suggested that we leave**.", "他们建议我们离开。", "可以接从句：[]"]],
+    ["易错点：explain 不直接接人",
+      ["w", "She **explained me** the problem.", "[explain]后面，也不能直接接人。"],
+      ["r", "She **explained** the problem **to me**.", "她向我解释了这个问题。", "人放在[to]后面：[]"]]
+  ],
+  "quiz": ["He was made （） the whole report again.", "他被要求把整份报告重写一遍。", "write", "to write", "B", "[make]变成被动，要加[to]"],
+  "ending": ["连搭配一起记",
+    {"show": "list", "items": ["avoid doing，agree to do", "encourage 人 to do，make 人 do", "被动：be made to do"], "say": "学动词时，把后面的搭配一起记住。"}]
+}

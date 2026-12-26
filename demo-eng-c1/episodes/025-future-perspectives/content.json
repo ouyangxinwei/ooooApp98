@@ -1,0 +1,22 @@
+{
+  "title": "Future Continuous and Perfect",
+  "meaning": "站在将来的某一刻看",
+  "hero": ["will **have done**", "到那时：正在做、已完成、已持续", "future continuous and perfect"],
+  "chips": "正在做|已完成|已持续",
+  "say": "周五前会做完，用[will do]就够了吗？",
+  "slides": [
+    ["那时正在做，还是已经完成？",
+      ["p", "This time tomorrow, we **will be flying** to Singapore.", "明天这个时候，我们正飞往新加坡。", "那时正在做：[]"],
+      ["p", "By Friday, we **will have finished** the review.", "到周五，我们就审核完了。", "那时已完成：[]"]],
+    ["到那时，已经持续多久？",
+      ["p", "In June, she **will have been working** here for ten years.", "到六月，她就在这里工作满十年了。", "已持续：[]"]],
+    ["看到 by，先想 will have done",
+      ["p", "I **will be writing** the report on Friday.", "周五那天，我会在写报告。", "那天正在写：[]"],
+      ["p", "I **will have written** the report by Friday.", "到周五，我已经写好报告了。", "那天已写完：[]"]],
+    ["放到工作里看",
+      ["p", "By the time you land, we **will have sent** the contract.", "等你落地时，合同已经发出去了。", "已完成：[]"]]
+  ],
+  "quiz": ["The shop （） by the time you arrive.", "等你到的时候，店已经关门了。", "will have closed", "has closed", "A", "到将来那时，已经完成"],
+  "ending": ["先找将来的时间点",
+    {"show": "list", "items": ["正在做：will be doing", "已完成：will have done", "已持续：will have been doing"], "say": "先找到时间点，再看那时是什么状态。"}]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Advanced Relative Clauses",
+  "meaning": "一个逗号，意思就变了",
+  "hero": ["that… / **, which**…", "限定是哪一个，还是补充说明？", "advanced relative clauses"],
+  "chips": "限定|补充|指整句|介词位置",
+  "say": "定语从句加不加逗号，有什么区别？",
+  "slides": [
+    ["限定，还是补充？",
+      ["p", "The files **that are out of date** will be deleted.", "过期的那些文件会被删除。", "只删过期的：[]"],
+      ["p", "The files**, which are out of date,** will be deleted.", "这些文件都会被删除，它们已经过期。", "补充，全都删：[]"]],
+    ["which 可以指前面整句",
+      ["p", "The system failed twice**, which** delayed the launch.", "系统出了两次故障，导致发布推迟。", "指整句：[]"]],
+    ["易错点：有逗号，不能用 that",
+      ["w", "My report**, that** I sent yesterday, is attached.", "加逗号时不能用[that]，也不能省略。"],
+      ["r", "My report**, which** I sent yesterday, is attached.", "附上我的报告，昨天已经发过。", "要用[which]：[]"]],
+    ["介词放前面，还是后面？",
+      ["p", "The colleague **to whom I spoke** was very helpful.", "和我谈话的那位同事很热心。", "较正式：[]"],
+      ["p", "The colleague **who I spoke to** was very helpful.", "和我谈话的那位同事很热心。", "较日常：[]"],
+      {"say": "介词提前时，后面不能用[that]。"}]
+  ],
+  "quiz": ["Our office, （） opened in May, is full.", "我们的办公室五月启用，已经坐满了。", "which", "that", "A", "有逗号，是补充说明，用[which]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["没有逗号：限定是哪一个", "有逗号：补充，不用 that", "which 也能指整句"], "say": "先看是限定还是补充，再选关系词。"}]
+}

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.75,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}narrative tenses
+Dialogue: 0,0:00:02.90,0:00:06.52,Main,,0,0,0,,{\fnSegoe UI}she left{\fnMicrosoft YaHei}和{\fnSegoe UI}she had left{\fnMicrosoft YaHei}，差别在哪里？
+Dialogue: 0,0:00:06.92,0:00:11.46,Main,,0,0,0,,{\fnMicrosoft YaHei}背景用进行时：{\fnSegoe UI}It was raining when she left the station.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她离开车站时正下着雨。
+Dialogue: 0,0:00:11.66,0:00:16.23,Main,,0,0,0,,{\fnMicrosoft YaHei}情节用简单时：{\fnSegoe UI}She opened the door and stepped inside.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她打开门，走了进去。
+Dialogue: 0,0:00:16.68,0:00:21.38,Main,,0,0,0,,{\fnMicrosoft YaHei}更早：{\fnSegoe UI}When we reached the platform, the train had already left.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们到站台时，火车已经开走了。
+Dialogue: 0,0:00:21.83,0:00:25.25,Main,,0,0,0,,{\fnMicrosoft YaHei}我先到：{\fnSegoe UI}When I arrived, she left.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我到了，她就走了。
+Dialogue: 0,0:00:25.45,0:00:29.08,Main,,0,0,0,,{\fnMicrosoft YaHei}她先走：{\fnSegoe UI}When I arrived, she had left.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我到的时候，她已经走了。
+Dialogue: 0,0:00:29.54,0:00:32.59,Main,,0,0,0,,{\fnMicrosoft YaHei}时间交代清楚后，用简单时就行。
+Dialogue: 0,0:00:32.74,0:00:38.03,Main,,0,0,0,,{\fnSegoe UI}They had met in Paris. They worked together and became friends.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们早年在巴黎认识，一起工作，成了朋友。
+Dialogue: 0,0:00:38.48,0:00:40.68,Main,,0,0,0,,{\fnSegoe UI}The film ... by the time I got there.
+Dialogue: 0,0:00:40.83,0:00:42.03,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:44.33,0:00:49.11,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，比过去的{\fnSegoe UI}got{\fnMicrosoft YaHei}更早，用{\fnSegoe UI}had begun
+Dialogue: 0,0:00:49.26,0:00:52.52,Main,,0,0,0,,{\fnSegoe UI}The film had begun by the time I got there.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我到的时候，电影已经开始了。
+Dialogue: 0,0:00:52.97,0:00:56.95,Main,,0,0,0,,{\fnMicrosoft YaHei}背景、情节、更早的事，各用一种时态。

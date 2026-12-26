@@ -1,0 +1,62 @@
+1
+00:00:00,300 --> 00:00:02,753
+C1语法：narrative tenses
+
+2
+00:00:02,903 --> 00:00:06,523
+she left和she had left，差别在哪里？
+
+3
+00:00:06,923 --> 00:00:11,461
+背景用进行时：It was raining when she left the station.
+她离开车站时正下着雨。
+
+4
+00:00:11,661 --> 00:00:16,234
+情节用简单时：She opened the door and stepped inside.
+她打开门，走了进去。
+
+5
+00:00:16,684 --> 00:00:21,377
+更早：When we reached the platform, the train had already left.
+我们到站台时，火车已经开走了。
+
+6
+00:00:21,827 --> 00:00:25,251
+我先到：When I arrived, she left.
+我到了，她就走了。
+
+7
+00:00:25,451 --> 00:00:29,085
+她先走：When I arrived, she had left.
+我到的时候，她已经走了。
+
+8
+00:00:29,535 --> 00:00:32,592
+时间交代清楚后，用简单时就行。
+
+9
+00:00:32,742 --> 00:00:38,026
+They had met in Paris. They worked together and became friends.
+他们早年在巴黎认识，一起工作，成了朋友。
+
+10
+00:00:38,476 --> 00:00:40,677
+The film ... by the time I got there.
+
+11
+00:00:40,827 --> 00:00:42,031
+该选哪一个？
+
+12
+00:00:44,331 --> 00:00:49,106
+答案是A，比过去的got更早，用had begun
+
+13
+00:00:49,256 --> 00:00:52,518
+The film had begun by the time I got there.
+我到的时候，电影已经开始了。
+
+14
+00:00:52,968 --> 00:00:56,951
+背景、情节、更早的事，各用一种时态。

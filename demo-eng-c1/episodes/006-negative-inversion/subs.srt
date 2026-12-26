@@ -1,0 +1,66 @@
+1
+00:00:00,300 --> 00:00:02,790
+C1语法：negative inversion
+
+2
+00:00:02,940 --> 00:00:05,748
+Rarely we receive，这样说错在哪里？
+
+3
+00:00:06,148 --> 00:00:11,370
+have提到主语前：Never have I seen such a consistent result.
+我从没见过这么稳定的结果。
+
+4
+00:00:11,570 --> 00:00:16,442
+should也一样：Under no circumstances should data be shared.
+任何情况下都不得共享数据。
+
+5
+00:00:16,892 --> 00:00:20,142
+回到开头，不能直接说we receive。
+
+6
+00:00:20,292 --> 00:00:25,321
+要加上do：Rarely do we receive feedback this detailed.
+我们很少收到这么详细的反馈。
+
+7
+00:00:25,771 --> 00:00:29,253
+倒装在主句，不在until从句。
+
+8
+00:00:29,403 --> 00:00:33,412
+Not until the tests ended did the team approve the release.
+直到测试结束，团队才批准发布。
+
+9
+00:00:33,612 --> 00:00:37,710
+同样：Only after several checks did we publish it.
+核对了好几遍，我们才发表。
+
+10
+00:00:38,160 --> 00:00:43,330
+修饰主语时不倒装：Only the director can approve this request.
+只有主任能批准这项申请。
+
+11
+00:00:43,780 --> 00:00:45,922
+Only after lunch ... the news.
+
+12
+00:00:46,072 --> 00:00:47,272
+该选哪一个？
+
+13
+00:00:49,572 --> 00:00:53,728
+答案是B，only after放句首，主句要倒装
+
+14
+00:00:53,878 --> 00:00:57,030
+Only after lunch did we hear the news.
+午饭之后，我们才听到消息。
+
+15
+00:00:57,480 --> 00:01:02,634
+否定词放句首，主句要倒装。only修饰主语时除外。

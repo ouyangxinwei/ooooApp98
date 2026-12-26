@@ -1,0 +1,76 @@
+{
+  "key": "ad88b85c1682",
+  "total": 58.64,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.23,
+      "text": "C1语法：perfect simple or continuous"
+    },
+    {
+      "start": 3.58,
+      "end": 7.077,
+      "text": "写了五份报告，和写了一上午，时态一样吗？"
+    },
+    {
+      "start": 7.677,
+      "end": 11.067,
+      "text": "看结果和数量：I have written five reports this week."
+    },
+    {
+      "start": 12.267,
+      "end": 15.663,
+      "text": "看过程和时长：I have been writing reports all morning."
+    },
+    {
+      "start": 17.113,
+      "end": 20.801,
+      "text": "一直在做：The team has been working on this issue since March."
+    },
+    {
+      "start": 22.001,
+      "end": 25.619,
+      "text": "目前的结果：So far, they have fixed most of the errors."
+    },
+    {
+      "start": 27.069,
+      "end": 30.15,
+      "text": "know表示状态，一般不用进行式。"
+    },
+    {
+      "start": 30.5,
+      "end": 33.171,
+      "text": "要用简单式：I have known her for years."
+    },
+    {
+      "start": 34.621,
+      "end": 37.794,
+      "text": "现在可能还住着：I've lived here for ten years."
+    },
+    {
+      "start": 39.244,
+      "end": 42.702,
+      "text": "I'm finished. I ... all three emails."
+    },
+    {
+      "start": 43.052,
+      "end": 44.056,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.556,
+      "end": 49.559,
+      "text": "答案是B，已经写完，看的是结果"
+    },
+    {
+      "start": 49.909,
+      "end": 53.464,
+      "text": "I'm finished. I have written all three emails."
+    },
+    {
+      "start": 54.914,
+      "end": 58.04,
+      "text": "先想清楚，要突出结果还是过程。"
+    }
+  ]
+}

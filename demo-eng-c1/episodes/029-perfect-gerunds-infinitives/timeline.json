@@ -1,0 +1,81 @@
+{
+  "key": "fc94c34bf030",
+  "total": 60.607,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 3.337,
+      "text": "C1语法：perfect gerunds and infinitives"
+    },
+    {
+      "start": 3.687,
+      "end": 7.422,
+      "text": "他之前好像病过，用seems to be ill对吗？"
+    },
+    {
+      "start": 8.022,
+      "end": 10.05,
+      "text": "说现在：He seems to be ill."
+    },
+    {
+      "start": 11.25,
+      "end": 13.469,
+      "text": "说更早：He seems to have been ill."
+    },
+    {
+      "start": 14.919,
+      "end": 18.921,
+      "text": "deny接having：She denied having seen the document."
+    },
+    {
+      "start": 20.121,
+      "end": 24.483,
+      "text": "seem接to：He seems to have misunderstood the instructions."
+    },
+    {
+      "start": 25.933,
+      "end": 28.792,
+      "text": "deny后面，不能接to have。"
+    },
+    {
+      "start": 29.142,
+      "end": 32.653,
+      "text": "要接having：They denied having copied the design."
+    },
+    {
+      "start": 34.103,
+      "end": 37.478,
+      "text": "被排除：He resented having been excluded from the meeting."
+    },
+    {
+      "start": 38.678,
+      "end": 42.099,
+      "text": "被删除：The files seem to have been deleted by mistake."
+    },
+    {
+      "start": 43.549,
+      "end": 45.233,
+      "text": "They seem ... a key detail."
+    },
+    {
+      "start": 45.583,
+      "end": 46.583,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.083,
+      "end": 52.591,
+      "text": "答案是B，seem后面接to have done"
+    },
+    {
+      "start": 52.941,
+      "end": 54.865,
+      "text": "They seem to have missed a key detail."
+    },
+    {
+      "start": 56.315,
+      "end": 60.007,
+      "text": "完成式表示更早，形式由前面的动词决定。"
+    }
+  ]
+}

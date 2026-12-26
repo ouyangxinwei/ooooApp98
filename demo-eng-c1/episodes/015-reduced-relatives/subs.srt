@@ -1,0 +1,66 @@
+1
+00:00:00,300 --> 00:00:03,136
+C1语法：reduced relative clauses
+
+2
+00:00:03,286 --> 00:00:05,842
+定语从句太长，怎样缩短？
+
+3
+00:00:06,242 --> 00:00:10,711
+主动：Employees working remotely need a secure network.
+远程办公的员工需要安全的网络。
+
+4
+00:00:10,911 --> 00:00:15,198
+被动：Documents submitted yesterday are being reviewed.
+昨天提交的文件正在审核。
+
+5
+00:00:15,648 --> 00:00:19,918
+first后面：She was the first person to arrive.
+她是第一个到的人。
+
+6
+00:00:20,118 --> 00:00:24,761
+only后面：He was the only student to finish the course.
+他是唯一完成课程的学生。
+
+7
+00:00:25,211 --> 00:00:28,441
+报告是被准备的，不能用preparing。
+
+8
+00:00:28,591 --> 00:00:33,303
+要用过去分词：The reports prepared for the audit are ready.
+为审计准备的报告已经好了。
+
+9
+00:00:33,753 --> 00:00:36,289
+这样缩短，看不出是谁见的。
+
+10
+00:00:36,439 --> 00:00:40,262
+说清楚：That's the person I met yesterday.
+那就是我昨天见到的人。
+
+11
+00:00:40,712 --> 00:00:43,628
+Anyone ... to apply should email us by Friday.
+
+12
+00:00:43,778 --> 00:00:44,978
+该选哪一个？
+
+13
+00:00:47,278 --> 00:00:51,500
+答案是A，是申请人自己想，主动用wishing
+
+14
+00:00:51,650 --> 00:00:55,379
+Anyone wishing to apply should email us by Friday.
+想申请的人，请在周五前发邮件给我们。
+
+15
+00:00:55,829 --> 00:00:59,160
+分清主动和被动，不清楚就别缩短。

@@ -1,0 +1,76 @@
+{
+  "key": "5784a6bea46c",
+  "total": 58.753,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.455,
+      "text": "C1语法：purpose clauses"
+    },
+    {
+      "start": 2.805,
+      "end": 6.073,
+      "text": "表示为了，除了to还能怎么说？"
+    },
+    {
+      "start": 6.673,
+      "end": 10.437,
+      "text": "主语相同：We revised the form in order to reduce errors."
+    },
+    {
+      "start": 11.637,
+      "end": 15.637,
+      "text": "主语不同：We revised the form so that users could finish faster."
+    },
+    {
+      "start": 17.087,
+      "end": 20.388,
+      "text": "以免：She spoke quietly so as not to wake the baby."
+    },
+    {
+      "start": 21.588,
+      "end": 24.95,
+      "text": "也可以说：We checked twice in order not to miss anything."
+    },
+    {
+      "start": 26.4,
+      "end": 30.097,
+      "text": "这里的to是介词，不接动词原形。"
+    },
+    {
+      "start": 30.447,
+      "end": 34.197,
+      "text": "要接improving：They met with a view to improving safety."
+    },
+    {
+      "start": 35.647,
+      "end": 39.311,
+      "text": "较正式：The city closed the bridge with a view to repairing it."
+    },
+    {
+      "start": 40.761,
+      "end": 43.079,
+      "text": "I labelled the boxes ... you could find them."
+    },
+    {
+      "start": 43.429,
+      "end": 44.433,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 46.933,
+      "end": 51.165,
+      "text": "答案是B，后面是完整的句子，用so that"
+    },
+    {
+      "start": 51.515,
+      "end": 53.883,
+      "text": "I labelled the boxes so that you could find them."
+    },
+    {
+      "start": 55.333,
+      "end": 58.153,
+      "text": "先看主语是否相同，再选说法。"
+    }
+  ]
+}

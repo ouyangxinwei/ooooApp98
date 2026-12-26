@@ -1,0 +1,71 @@
+1
+00:00:00,300 --> 00:00:02,579
+C1语法：verb patterns
+
+2
+00:00:02,729 --> 00:00:05,262
+suggest us to leave，为什么不对？
+
+3
+00:00:05,662 --> 00:00:10,505
+avoid接doing：They avoided discussing the figures.
+他们避而不谈那些数字。
+
+4
+00:00:10,705 --> 00:00:16,009
+agree接to do：She agreed to revise the draft by Friday.
+她同意周五前修改草稿。
+
+5
+00:00:16,459 --> 00:00:21,590
+要加to：The board encouraged staff to apply for the new role.
+董事会鼓励员工申请新职位。
+
+6
+00:00:21,790 --> 00:00:27,157
+make不加to：The delay made us reconsider the whole plan.
+这次延误让我们重新考虑整个计划。
+
+7
+00:00:27,607 --> 00:00:32,819
+被动要加to：The team was made to revise the report twice.
+团队被迫把报告改了两遍。
+
+8
+00:00:33,269 --> 00:00:36,592
+回到开头，suggest没有这种搭配。
+
+9
+00:00:36,742 --> 00:00:40,389
+可以接从句：They suggested that we leave.
+他们建议我们离开。
+
+10
+00:00:40,839 --> 00:00:43,937
+explain后面，也不能直接接人。
+
+11
+00:00:44,087 --> 00:00:48,922
+人放在to后面：She explained the problem to me.
+她向我解释了这个问题。
+
+12
+00:00:49,372 --> 00:00:51,573
+He was made ... the whole report again.
+
+13
+00:00:51,723 --> 00:00:52,922
+该选哪一个？
+
+14
+00:00:55,222 --> 00:00:59,350
+答案是B，make变成被动，要加to
+
+15
+00:00:59,500 --> 00:01:02,595
+He was made to write the whole report again.
+他被要求把整份报告重写一遍。
+
+16
+00:01:03,045 --> 00:01:06,326
+学动词时，把后面的搭配一起记住。

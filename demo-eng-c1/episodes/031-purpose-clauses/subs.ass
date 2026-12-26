@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.66,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}purpose clauses
+Dialogue: 0,0:00:02.80,0:00:06.27,Main,,0,0,0,,{\fnMicrosoft YaHei}表示为了，除了{\fnSegoe UI}to{\fnMicrosoft YaHei}还能怎么说？
+Dialogue: 0,0:00:06.67,0:00:11.44,Main,,0,0,0,,{\fnMicrosoft YaHei}主语相同：{\fnSegoe UI}We revised the form in order to reduce errors.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}为了减少错误，我们改了表格。
+Dialogue: 0,0:00:11.64,0:00:16.64,Main,,0,0,0,,{\fnMicrosoft YaHei}主语不同：{\fnSegoe UI}We revised the form so that users could finish faster.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们改了表格，好让用户填得更快。
+Dialogue: 0,0:00:17.09,0:00:21.39,Main,,0,0,0,,{\fnMicrosoft YaHei}以免：{\fnSegoe UI}She spoke quietly so as not to wake the baby.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她小声说话，以免吵醒宝宝。
+Dialogue: 0,0:00:21.59,0:00:25.95,Main,,0,0,0,,{\fnMicrosoft YaHei}也可以说：{\fnSegoe UI}We checked twice in order not to miss anything.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们检查了两遍，以免遗漏。
+Dialogue: 0,0:00:26.40,0:00:30.30,Main,,0,0,0,,{\fnMicrosoft YaHei}这里的{\fnSegoe UI}to{\fnMicrosoft YaHei}是介词，不接动词原形。
+Dialogue: 0,0:00:30.45,0:00:35.20,Main,,0,0,0,,{\fnMicrosoft YaHei}要接{\fnSegoe UI}improving：{\fnSegoe UI}They met with a view to improving safety.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们开会，目的是改善安全。
+Dialogue: 0,0:00:35.65,0:00:40.31,Main,,0,0,0,,{\fnMicrosoft YaHei}较正式：{\fnSegoe UI}The city closed the bridge with a view to repairing it.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}市里封闭了那座桥，准备维修。
+Dialogue: 0,0:00:40.76,0:00:43.28,Main,,0,0,0,,{\fnSegoe UI}I labelled the boxes ... you could find them.
+Dialogue: 0,0:00:43.43,0:00:44.63,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:46.93,0:00:51.36,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，后面是完整的句子，用{\fnSegoe UI}so that
+Dialogue: 0,0:00:51.52,0:00:54.88,Main,,0,0,0,,{\fnSegoe UI}I labelled the boxes so that you could find them.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我给箱子贴了标签，好让你找得到。
+Dialogue: 0,0:00:55.33,0:00:58.35,Main,,0,0,0,,{\fnMicrosoft YaHei}先看主语是否相同，再选说法。

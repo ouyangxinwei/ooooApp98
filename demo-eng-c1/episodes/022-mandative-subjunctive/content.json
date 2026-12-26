@@ -1,0 +1,24 @@
+{
+  "title": "Mandative Subjunctive",
+  "meaning": "表示要求、建议，从句用动词原形",
+  "hero": ["suggest that he **go**", "主语是 he，动词也不加 s", "mandative subjunctive"],
+  "chips": "recommend|insist|request|essential",
+  "say": "[recommend that he attend]，为什么不加[s]？",
+  "slides": [
+    ["要求和建议：用动词原形",
+      ["p", "They recommended that he **attend** the meeting.", "他们建议他参加会议。", "用原形：[]"],
+      ["p", "It is essential that the record **remain** confidential.", "记录必须保密，这一点很重要。", "也用原形：[]"]],
+    ["be 不变形，否定直接加 not",
+      ["p", "The board insisted that the building **be inspected**.", "董事会坚持要求检查这栋楼。", "[be]不变：[]"],
+      ["p", "We request that the information **not be shared**.", "我们请求不要公开这些信息。", "否定加[not]：[]"]],
+    ["也可以用 should + 原形",
+      ["p", "They recommended that he **should attend** the meeting.", "他们建议他参加会议。", "英式常见：[]"],
+      {"say": "英式英语里，有时也会说[he attends]。"}],
+    ["insist：坚称，还是要求？",
+      ["p", "He insisted that the door **was locked**.", "他坚称门是锁着的。", "坚称属实：[]"],
+      ["p", "He insisted that the door **be locked**.", "他坚持要求把门锁上。", "要求去做：[]"]]
+  ],
+  "quiz": ["They asked that the photos （） posted online.", "他们要求不要把照片发到网上。", "not be", "don't be", "A", "否定时，直接在[be]前面加[not]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["要求、建议：that + 动词原形", "否定：not + 原形", "也可以用 should + 原形"], "say": "表示要求和建议时，从句里用动词原形。"}]
+}

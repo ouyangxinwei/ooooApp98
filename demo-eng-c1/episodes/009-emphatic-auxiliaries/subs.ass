@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.07,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}emphatic auxiliaries
+Dialogue: 0,0:00:03.22,0:00:06.26,Main,,0,0,0,,{\fnMicrosoft YaHei}对方说你没检查，怎样有力地反驳？
+Dialogue: 0,0:00:06.66,0:00:12.30,Main,,0,0,0,,{\fnMicrosoft YaHei}重读{\fnSegoe UI}am：{\fnSegoe UI}I'm coming to the meeting. I really AM.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我会来开会的，真的会来。
+Dialogue: 0,0:00:12.50,0:00:18.16,Main,,0,0,0,,{\fnMicrosoft YaHei}重读{\fnSegoe UI}can：{\fnSegoe UI}We can meet the deadline. We really CAN.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们能赶上截止日期，真的能。
+Dialogue: 0,0:00:18.61,0:00:23.31,Main,,0,0,0,,{\fnMicrosoft YaHei}加{\fnSegoe UI}did：{\fnSegoe UI}We DID check the figures before the report was sent.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}报告发出前，我们确实核对过数据。
+Dialogue: 0,0:00:23.51,0:00:27.50,Main,,0,0,0,,{\fnMicrosoft YaHei}强调属实：{\fnSegoe UI}I DO understand your concern.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我确实理解你的担心。
+Dialogue: 0,0:00:27.95,0:00:31.50,Main,,0,0,0,,{\fnSegoe UI}does{\fnMicrosoft YaHei}后面，不能再说{\fnSegoe UI}understands。
+Dialogue: 0,0:00:31.65,0:00:35.74,Main,,0,0,0,,{\fnMicrosoft YaHei}要用动词原形：{\fnSegoe UI}She DOES understand the risk.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她确实明白这个风险。
+Dialogue: 0,0:00:36.18,0:00:39.58,Main,,0,0,0,,{\fnMicrosoft YaHei}已经有{\fnSegoe UI}can{\fnMicrosoft YaHei}，就不能再加{\fnSegoe UI}do。
+Dialogue: 0,0:00:39.73,0:00:45.58,Main,,0,0,0,,{\fnMicrosoft YaHei}重读{\fnSegoe UI}can{\fnMicrosoft YaHei}就行：{\fnSegoe UI}I can help. I really CAN.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我能帮忙，真的能。
+Dialogue: 0,0:00:46.02,0:00:49.61,Main,,0,0,0,,{\fnSegoe UI}You're wrong. It did ... a warning last night.
+Dialogue: 0,0:00:49.76,0:00:50.96,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:53.26,0:00:56.85,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}did{\fnMicrosoft YaHei}后面用动词原形
+Dialogue: 0,0:00:57.00,0:01:01.44,Main,,0,0,0,,{\fnSegoe UI}You're wrong. It did send a warning last night.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}你错了，它昨晚确实发过警告。
+Dialogue: 0,0:01:01.89,0:01:06.99,Main,,0,0,0,,{\fnMicrosoft YaHei}有助动词就重读，没有就加{\fnSegoe UI}do、{\fnSegoe UI}does{\fnMicrosoft YaHei}或{\fnSegoe UI}did。

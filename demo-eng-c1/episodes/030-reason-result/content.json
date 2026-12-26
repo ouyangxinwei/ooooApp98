@@ -1,0 +1,24 @@
+{
+  "title": "Reason and Result",
+  "meaning": "因为、所以，后面怎么接",
+  "hero": ["because / **due to**", "先看后面是句子，还是名词", "reason and result"],
+  "chips": "because|due to|so|therefore",
+  "say": "写报告时，因果关系怎么说才准确？",
+  "slides": [
+    ["原因：接句子，还是接名词？",
+      ["p", "The launch was delayed **because** testing was incomplete.", "因为测试没做完，发布推迟了。", "接句子：[]"],
+      ["p", "The launch was delayed **due to** incomplete testing.", "由于测试不完整，发布推迟了。", "接名词：[]"]],
+    ["易错点：due to 后面不接句子",
+      ["w", "**Due to the system failed**, we lost the data.", "[due to]后面，不能直接接句子。"],
+      ["r", "**Because the system failed**, we lost the data.", "因为系统故障，我们丢失了数据。", "要用[because]：[]"]],
+    ["结果：注意标点",
+      ["p", "The tests failed, **so** we delayed the launch.", "测试没通过，所以我们推迟了发布。", "连接两个句子：[]"],
+      ["p", "The tests failed; **therefore**, we delayed the launch.", "测试没通过，因此我们推迟了发布。", "前面用分号：[]"]],
+    ["程度带来结果：so / such … that",
+      ["p", "The issue was **so complex that** we needed more time.", "问题太复杂，我们需要更多时间。", "接形容词：[]"],
+      ["p", "It was **such a complex issue that** we needed more time.", "这个问题太复杂，我们需要更多时间。", "接名词：[]"]]
+  ],
+  "quiz": ["The test failed; （）, we changed the design.", "测试没通过，因此我们改了设计。", "therefore", "so", "A", "前面有分号，后面有逗号"],
+  "ending": ["先看后面接什么",
+    {"show": "list", "items": ["because + 句子，due to + 名词", "A, so B；A; therefore, B", "so + 形容词，such + 名词"], "say": "先看接句子还是名词，再检查标点。"}]
+}

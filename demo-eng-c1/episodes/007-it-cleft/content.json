@@ -1,0 +1,22 @@
+{
+  "title": "It-Cleft Sentences",
+  "meaning": "用 It was … that 突出重点",
+  "hero": ["It was **Maya** who…", "把想强调的部分放到 It was 后面", "it-cleft sentences"],
+  "chips": "强调人|强调事物|强调时间",
+  "say": "同一句话，怎样突出不同的重点？",
+  "slides": [
+    ["同一件事：强调人，还是事物？",
+      ["p", "It was **Maya** who found the error.", "发现错误的是 Maya。", "强调人：[]"],
+      ["p", "It was **the error** that Maya found.", "Maya 发现的是那个错误。", "强调事物：[]"]],
+    ["强调时间，或者纠正对方",
+      ["p", "It was **on Monday** that Maya found the error.", "Maya 是在星期一发现错误的。", "强调时间：[]"],
+      ["p", "They blamed the software, but it was **the data** that was wrong.", "他们怪软件，但其实错在数据。", "常用来纠正或对比，不只是加重语气。"],
+      {"say": "[They blamed the software, but it was the data that was wrong.]", "tr": "他们怪软件，但其实错在数据。"}],
+    ["易错点：作主语时不能省",
+      ["w", "It was **the supplier caused** the delay.", "[that]在从句里作主语，不能省。"],
+      ["r", "It was **the supplier that caused** the delay.", "造成延误的是供应商。", "要保留[that]：[]"]]
+  ],
+  "quiz": ["Not Tom! It was （） the report.", "不是 Tom！写报告的是 Sara。", "Sara who wrote", "Sara wrote", "A", "[who]在从句里作主语，不能省"],
+  "ending": ["记住这两点",
+    {"show": "list", "items": ["It was + 重点 + that / who", "作主语的 that / who 不能省"], "say": "想纠正或对比，就把重点放到[it was]后面。"}]
+}

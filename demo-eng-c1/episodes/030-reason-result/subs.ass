@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.68,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}reason and result
+Dialogue: 0,0:00:02.83,0:00:06.37,Main,,0,0,0,,{\fnMicrosoft YaHei}写报告时，因果关系怎么说才准确？
+Dialogue: 0,0:00:06.77,0:00:11.42,Main,,0,0,0,,{\fnMicrosoft YaHei}接句子：{\fnSegoe UI}The launch was delayed because testing was incomplete.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为测试没做完，发布推迟了。
+Dialogue: 0,0:00:11.62,0:00:16.17,Main,,0,0,0,,{\fnMicrosoft YaHei}接名词：{\fnSegoe UI}The launch was delayed due to incomplete testing.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}由于测试不完整，发布推迟了。
+Dialogue: 0,0:00:16.62,0:00:19.75,Main,,0,0,0,,{\fnSegoe UI}due to{\fnMicrosoft YaHei}后面，不能直接接句子。
+Dialogue: 0,0:00:19.90,0:00:25.00,Main,,0,0,0,,{\fnMicrosoft YaHei}要用{\fnSegoe UI}because：{\fnSegoe UI}Because the system failed, we lost the data.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}因为系统故障，我们丢失了数据。
+Dialogue: 0,0:00:25.44,0:00:30.22,Main,,0,0,0,,{\fnMicrosoft YaHei}连接两个句子：{\fnSegoe UI}The tests failed, so we delayed the launch.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}测试没通过，所以我们推迟了发布。
+Dialogue: 0,0:00:30.42,0:00:35.64,Main,,0,0,0,,{\fnMicrosoft YaHei}前面用分号：{\fnSegoe UI}The tests failed; therefore, we delayed the launch.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}测试没通过，因此我们推迟了发布。
+Dialogue: 0,0:00:36.09,0:00:41.02,Main,,0,0,0,,{\fnMicrosoft YaHei}接形容词：{\fnSegoe UI}The issue was so complex that we needed more time.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}问题太复杂，我们需要更多时间。
+Dialogue: 0,0:00:41.22,0:00:45.98,Main,,0,0,0,,{\fnMicrosoft YaHei}接名词：{\fnSegoe UI}It was such a complex issue that we needed more time.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}这个问题太复杂，我们需要更多时间。
+Dialogue: 0,0:00:46.43,0:00:48.99,Main,,0,0,0,,{\fnSegoe UI}The test failed; ..., we changed the design.
+Dialogue: 0,0:00:49.14,0:00:50.34,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:52.64,0:00:56.05,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，前面有分号，后面有逗号
+Dialogue: 0,0:00:56.20,0:01:00.28,Main,,0,0,0,,{\fnSegoe UI}The test failed; therefore, we changed the design.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}测试没通过，因此我们改了设计。
+Dialogue: 0,0:01:00.73,0:01:04.08,Main,,0,0,0,,{\fnMicrosoft YaHei}先看接句子还是名词，再检查标点。

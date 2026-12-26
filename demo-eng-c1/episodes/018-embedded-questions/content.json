@@ -1,0 +1,23 @@
+{
+  "title": "Embedded Questions",
+  "meaning": "间接疑问句，用陈述语序",
+  "hero": ["where **the station is**", "从句里主语在前，动词在后", "embedded questions"],
+  "chips": "where|what|who|whether",
+  "say": "礼貌地问路，语序很容易出错。",
+  "slides": [
+    ["易错点：从句里不倒装",
+      ["w", "Could you tell me where **is the station**?", "从句里，不能用疑问语序。"],
+      ["r", "Could you tell me where **the station is**?", "请问车站在哪里？", "主语放前面：[]"]],
+    ["去掉 do / does / did",
+      ["p", "What **did** the report **conclude**?", "报告的结论是什么？", "直接问：[]"],
+      ["p", "I wonder what the report **concluded**.", "不知道报告得出了什么结论。", "间接问：[]"]],
+    ["疑问词作主语，语序不变",
+      ["p", "I don't know **who called** while I was in the meeting.", "我不知道开会时谁打来了电话。", "语序不变：[]"]],
+    ["这两处用 whether，不用 if",
+      ["p", "I can't decide **whether to accept** the offer.", "我决定不了要不要接受这个提议。", "[to do]前面：[]"],
+      ["p", "We talked **about whether** the figures were accurate.", "我们讨论了这些数字是否准确。", "介词后面：[]"]]
+  ],
+  "quiz": ["Excuse me, do you know when （）?", "打扰一下，你知道火车几点开吗？", "the train leaves", "does the train leave", "A", "从句用陈述语序"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["从句用陈述语序", "去掉 do / does / did", "to do 前、介词后：whether"], "say": "外面是问句，里面还是陈述语序。"}]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Emphatic Auxiliaries",
+  "meaning": "重读助动词，强调事实",
+  "hero": ["We **DID** check.", "纠正对方，或者强调属实", "emphatic auxiliaries"],
+  "chips": "am|can|do|does|did",
+  "say": "对方说你没检查，怎样有力地反驳？",
+  "slides": [
+    ["已有助动词：直接重读",
+      ["p", "I'm coming to the meeting. I really **AM**.", "我会来开会的，真的会来。", "重读[am]：[]"],
+      ["p", "We can meet the deadline. We really **CAN**.", "我们能赶上截止日期，真的能。", "重读[can]：[]"]],
+    ["没有助动词：加 do / does / did",
+      ["p", "We **DID check** the figures before the report was sent.", "报告发出前，我们确实核对过数据。", "加[did]：[]"],
+      ["p", "I **DO understand** your concern.", "我确实理解你的担心。", "强调属实：[]"]],
+    ["易错点：后面用动词原形",
+      ["w", "She **does understands** the risk.", "[does]后面，不能再说[understands]。"],
+      ["r", "She **DOES understand** the risk.", "她确实明白这个风险。", "要用动词原形：[]"]],
+    ["易错点：不和情态动词连用",
+      ["w", "I **do can** help.", "已经有[can]，就不能再加[do]。"],
+      ["r", "I can help. I really **CAN**.", "我能帮忙，真的能。", "重读[can]就行：[]"]]
+  ],
+  "quiz": ["You're wrong. It did （） a warning last night.", "你错了，它昨晚确实发过警告。", "sent", "send", "B", "[did]后面用动词原形"],
+  "ending": ["有没有助动词？",
+    {"show": "list", "items": ["有助动词：直接重读", "没有：do / does / did + 原形"], "say": "有助动词就重读，没有就加[do]、[does]或[did]。"}]
+}

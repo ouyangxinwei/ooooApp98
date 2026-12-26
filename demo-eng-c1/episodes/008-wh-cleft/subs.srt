@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:03,426
+C1语法：wh-cleft sentences
+
+2
+00:00:03,576 --> 00:00:06,374
+开会时，怎样一句话点出重点？
+
+3
+00:00:06,774 --> 00:00:11,541
+话题在前，答案在后：What we need is a clear decision.
+我们需要的是一个明确的决定。
+
+4
+00:00:11,741 --> 00:00:16,153
+重点在最后：What surprised me was the lack of evidence.
+让我惊讶的是缺乏证据。
+
+5
+00:00:16,603 --> 00:00:21,987
+is后可用动词原形：What we need to do is reduce the risk.
+我们要做的是降低风险。
+
+6
+00:00:22,187 --> 00:00:26,766
+过去时：What the team decided to do was postpone the launch.
+团队决定做的是推迟发布。
+
+7
+00:00:27,216 --> 00:00:30,356
+what从句里，不能用疑问语序。
+
+8
+00:00:30,506 --> 00:00:34,367
+要用陈述语序：What we need is more time.
+我们需要的是更多时间。
+
+9
+00:00:34,817 --> 00:00:38,957
+先说重点：It was the timing that caused the problem.
+是时机造成了问题。
+
+10
+00:00:39,157 --> 00:00:43,154
+后说重点：What caused the problem was the timing.
+造成问题的是时机。
+
+11
+00:00:43,604 --> 00:00:47,532
+The test failed. What ... to do is run it again.
+
+12
+00:00:47,682 --> 00:00:48,882
+该选哪一个？
+
+13
+00:00:51,182 --> 00:00:54,604
+答案是B，what从句用陈述语序
+
+14
+00:00:54,754 --> 00:00:59,513
+The test failed. What we need to do is run it again.
+测试没通过，我们要做的是再测一次。
+
+15
+00:00:59,963 --> 00:01:03,346
+先提话题，再给答案，重点就清楚了。

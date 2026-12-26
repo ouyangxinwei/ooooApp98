@@ -1,0 +1,81 @@
+{
+  "key": "599146f498d6",
+  "total": 63.034,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.59,
+      "text": "C1语法：negative inversion"
+    },
+    {
+      "start": 2.94,
+      "end": 5.548,
+      "text": "Rarely we receive，这样说错在哪里？"
+    },
+    {
+      "start": 6.148,
+      "end": 10.37,
+      "text": "have提到主语前：Never have I seen such a consistent result."
+    },
+    {
+      "start": 11.57,
+      "end": 15.442,
+      "text": "should也一样：Under no circumstances should data be shared."
+    },
+    {
+      "start": 16.892,
+      "end": 19.942,
+      "text": "回到开头，不能直接说we receive。"
+    },
+    {
+      "start": 20.292,
+      "end": 24.321,
+      "text": "要加上do：Rarely do we receive feedback this detailed."
+    },
+    {
+      "start": 25.771,
+      "end": 29.053,
+      "text": "倒装在主句，不在until从句。"
+    },
+    {
+      "start": 29.403,
+      "end": 32.412,
+      "text": "Not until the tests ended did the team approve the release."
+    },
+    {
+      "start": 33.612,
+      "end": 36.71,
+      "text": "同样：Only after several checks did we publish it."
+    },
+    {
+      "start": 38.16,
+      "end": 42.33,
+      "text": "修饰主语时不倒装：Only the director can approve this request."
+    },
+    {
+      "start": 43.78,
+      "end": 45.722,
+      "text": "Only after lunch ... the news."
+    },
+    {
+      "start": 46.072,
+      "end": 47.072,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 49.572,
+      "end": 53.528,
+      "text": "答案是B，only after放句首，主句要倒装"
+    },
+    {
+      "start": 53.878,
+      "end": 56.03,
+      "text": "Only after lunch did we hear the news."
+    },
+    {
+      "start": 57.48,
+      "end": 62.434,
+      "text": "否定词放句首，主句要倒装。only修饰主语时除外。"
+    }
+  ]
+}

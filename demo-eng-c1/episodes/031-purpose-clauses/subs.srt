@@ -1,0 +1,62 @@
+1
+00:00:00,300 --> 00:00:02,655
+C1语法：purpose clauses
+
+2
+00:00:02,805 --> 00:00:06,273
+表示为了，除了to还能怎么说？
+
+3
+00:00:06,673 --> 00:00:11,437
+主语相同：We revised the form in order to reduce errors.
+为了减少错误，我们改了表格。
+
+4
+00:00:11,637 --> 00:00:16,637
+主语不同：We revised the form so that users could finish faster.
+我们改了表格，好让用户填得更快。
+
+5
+00:00:17,087 --> 00:00:21,388
+以免：She spoke quietly so as not to wake the baby.
+她小声说话，以免吵醒宝宝。
+
+6
+00:00:21,588 --> 00:00:25,950
+也可以说：We checked twice in order not to miss anything.
+我们检查了两遍，以免遗漏。
+
+7
+00:00:26,400 --> 00:00:30,297
+这里的to是介词，不接动词原形。
+
+8
+00:00:30,447 --> 00:00:35,197
+要接improving：They met with a view to improving safety.
+他们开会，目的是改善安全。
+
+9
+00:00:35,647 --> 00:00:40,311
+较正式：The city closed the bridge with a view to repairing it.
+市里封闭了那座桥，准备维修。
+
+10
+00:00:40,761 --> 00:00:43,279
+I labelled the boxes ... you could find them.
+
+11
+00:00:43,429 --> 00:00:44,633
+该选哪一个？
+
+12
+00:00:46,933 --> 00:00:51,365
+答案是B，后面是完整的句子，用so that
+
+13
+00:00:51,515 --> 00:00:54,883
+I labelled the boxes so that you could find them.
+我给箱子贴了标签，好让你找得到。
+
+14
+00:00:55,333 --> 00:00:58,353
+先看主语是否相同，再选说法。

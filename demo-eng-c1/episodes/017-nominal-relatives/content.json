@@ -1,0 +1,24 @@
+{
+  "title": "Nominal Relative Clauses",
+  "meaning": "what 自己就包含名词",
+  "hero": ["**what** = the thing that", "前面不要再加名词", "nominal relative clauses"],
+  "chips": "what|whoever|whatever|whichever",
+  "say": "[the thing what I need]，错在哪里？",
+  "slides": [
+    ["易错点：what 前面不加名词",
+      ["w", "This is **the thing what** I need.", "[what]已经包含了[the thing]。"],
+      ["r", "This is **what** I need.", "这正是我需要的东西。", "前面不用再加名词：[]"]],
+    ["任何……的人，任何……的东西",
+      ["p", "**Whoever** arrives first can open the office.", "谁先到，谁就开办公室的门。", "任何人：[]"],
+      ["p", "Take **whatever** you need and choose **whichever** seat you like.", "需要什么就拿，座位随便挑一个。", "[whatever]是任何东西，[whichever]有选择范围。"],
+      {"say": "[Take whatever you need and choose whichever seat you like.]", "tr": "需要什么就拿，座位随便挑一个。"}],
+    ["指东西，还是间接疑问？",
+      ["p", "**What she proposed** was practical.", "她提出的方案很实用。", "指东西：[]"],
+      ["p", "I don't know **what she proposed**.", "我不知道她提了什么。", "间接疑问：[]"]],
+    ["作主语时，单数动词最稳妥",
+      ["p", "**What we need is** a reliable estimate of the total cost.", "我们需要的是可靠的总成本估算。", "用[is]：[]"]]
+  ],
+  "quiz": ["（） has a valid ticket may enter the hall.", "任何持有效票的人都可以进入大厅。", "Who", "Whoever", "B", "意思是任何有票的人，用[whoever]"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["what = the thing(s) that", "whoever：任何人", "whatever / whichever：任何东西 / 选一个"], "say": "[what]自己就包含名词，前面不用再加。"}]
+}

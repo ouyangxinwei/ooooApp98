@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.14,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}reduced relative clauses
+Dialogue: 0,0:00:03.29,0:00:05.84,Main,,0,0,0,,{\fnMicrosoft YaHei}定语从句太长，怎样缩短？
+Dialogue: 0,0:00:06.24,0:00:10.71,Main,,0,0,0,,{\fnMicrosoft YaHei}主动：{\fnSegoe UI}Employees working remotely need a secure network.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}远程办公的员工需要安全的网络。
+Dialogue: 0,0:00:10.91,0:00:15.20,Main,,0,0,0,,{\fnMicrosoft YaHei}被动：{\fnSegoe UI}Documents submitted yesterday are being reviewed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}昨天提交的文件正在审核。
+Dialogue: 0,0:00:15.65,0:00:19.92,Main,,0,0,0,,{\fnSegoe UI}first{\fnMicrosoft YaHei}后面：{\fnSegoe UI}She was the first person to arrive.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她是第一个到的人。
+Dialogue: 0,0:00:20.12,0:00:24.76,Main,,0,0,0,,{\fnSegoe UI}only{\fnMicrosoft YaHei}后面：{\fnSegoe UI}He was the only student to finish the course.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他是唯一完成课程的学生。
+Dialogue: 0,0:00:25.21,0:00:28.44,Main,,0,0,0,,{\fnMicrosoft YaHei}报告是被准备的，不能用{\fnSegoe UI}preparing。
+Dialogue: 0,0:00:28.59,0:00:33.30,Main,,0,0,0,,{\fnMicrosoft YaHei}要用过去分词：{\fnSegoe UI}The reports prepared for the audit are ready.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}为审计准备的报告已经好了。
+Dialogue: 0,0:00:33.75,0:00:36.29,Main,,0,0,0,,{\fnMicrosoft YaHei}这样缩短，看不出是谁见的。
+Dialogue: 0,0:00:36.44,0:00:40.26,Main,,0,0,0,,{\fnMicrosoft YaHei}说清楚：{\fnSegoe UI}That's the person I met yesterday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}那就是我昨天见到的人。
+Dialogue: 0,0:00:40.71,0:00:43.63,Main,,0,0,0,,{\fnSegoe UI}Anyone ... to apply should email us by Friday.
+Dialogue: 0,0:00:43.78,0:00:44.98,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:47.28,0:00:51.50,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，是申请人自己想，主动用{\fnSegoe UI}wishing
+Dialogue: 0,0:00:51.65,0:00:55.38,Main,,0,0,0,,{\fnSegoe UI}Anyone wishing to apply should email us by Friday.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}想申请的人，请在周五前发邮件给我们。
+Dialogue: 0,0:00:55.83,0:00:59.16,Main,,0,0,0,,{\fnMicrosoft YaHei}分清主动和被动，不清楚就别缩短。

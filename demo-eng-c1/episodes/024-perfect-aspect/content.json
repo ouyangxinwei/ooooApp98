@@ -1,0 +1,23 @@
+{
+  "title": "Perfect Simple or Continuous",
+  "meaning": "完成时：看结果，还是看过程？",
+  "hero": ["done / **been doing**", "简单式看结果，进行式看过程", "perfect simple or continuous"],
+  "chips": "结果|数量|过程|时长",
+  "say": "写了五份报告，和写了一上午，时态一样吗？",
+  "slides": [
+    ["结果数量，还是过程时长？",
+      ["p", "I **have written** five reports this week.", "我这周写了五份报告。", "看结果和数量：[]"],
+      ["p", "I **have been writing** reports all morning.", "我写了一上午报告。", "看过程和时长：[]"]],
+    ["放到工作里看",
+      ["p", "The team **has been working** on this issue since March.", "团队从三月起一直在处理这个问题。", "一直在做：[]"],
+      ["p", "So far, they **have fixed** most of the errors.", "到目前为止，他们已修正大部分错误。", "目前的结果：[]"]],
+    ["易错点：状态动词一般不用进行式",
+      ["w", "I **have been knowing** her for years.", "[know]表示状态，一般不用进行式。"],
+      ["r", "I **have known** her for years.", "我认识她很多年了。", "要用简单式：[]"]],
+    ["注意：简单式不一定表示已结束",
+      ["p", "I**'ve lived** here for ten years.", "我在这里住了十年。", "现在可能还住着：[]"]]
+  ],
+  "quiz": ["I'm finished. I （） all three emails.", "我忙完了，三封邮件都写好了。", "have been writing", "have written", "B", "已经写完，看的是结果"],
+  "ending": ["先问：想突出什么？",
+    {"show": "list", "items": ["结果、数量：have done", "过程、时长：have been doing"], "say": "先想清楚，要突出结果还是过程。"}]
+}

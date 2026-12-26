@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:02.92,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}no sooner and hardly
+Dialogue: 0,0:00:03.07,0:00:06.47,Main,,0,0,0,,{\fnMicrosoft YaHei}我们刚坐下，警报就响了，英语怎么说？
+Dialogue: 0,0:00:06.87,0:00:11.91,Main,,0,0,0,,{\fnMicrosoft YaHei}搭配{\fnSegoe UI}than：{\fnSegoe UI}No sooner had we sat down than the alarm rang.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们刚坐下，警报就响了。
+Dialogue: 0,0:00:12.11,0:00:16.96,Main,,0,0,0,,{\fnMicrosoft YaHei}搭配{\fnSegoe UI}when：{\fnSegoe UI}Hardly had the meeting begun when the power failed.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}会议刚开始，就停电了。
+Dialogue: 0,0:00:17.16,0:00:22.04,Main,,0,0,0,,{\fnSegoe UI}hardly{\fnMicrosoft YaHei}也可以换成{\fnSegoe UI}scarcely{\fnMicrosoft YaHei}，后面也能接{\fnSegoe UI}before。
+Dialogue: 0,0:00:22.44,0:00:27.31,Main,,0,0,0,,{\fnMicrosoft YaHei}先到，后响：{\fnSegoe UI}Scarcely had she arrived when the phone rang.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她刚到，电话就响了。
+Dialogue: 0,0:00:27.76,0:00:31.08,Main,,0,0,0,,{\fnSegoe UI}no sooner{\fnMicrosoft YaHei}放句首，不能用正常语序。
+Dialogue: 0,0:00:31.24,0:00:36.04,Main,,0,0,0,,{\fnSegoe UI}had{\fnMicrosoft YaHei}要提前：{\fnSegoe UI}No sooner had we arrived than it rained.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们刚到，就下雨了。
+Dialogue: 0,0:00:36.49,0:00:41.02,Main,,0,0,0,,{\fnMicrosoft YaHei}日常说法：{\fnSegoe UI}As soon as we sat down, the alarm rang.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我们一坐下，警报就响了。
+Dialogue: 0,0:00:41.47,0:00:44.35,Main,,0,0,0,,{\fnSegoe UI}No sooner had I left ... it started to rain.
+Dialogue: 0,0:00:44.50,0:00:45.70,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:48.00,0:00:51.37,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是A，{\fnSegoe UI}no sooner{\fnMicrosoft YaHei}搭配{\fnSegoe UI}than
+Dialogue: 0,0:00:51.52,0:00:55.09,Main,,0,0,0,,{\fnSegoe UI}No sooner had I left than it started to rain.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}我刚离开，就下起雨来。
+Dialogue: 0,0:00:55.54,0:00:59.27,Main,,0,0,0,,{\fnMicrosoft YaHei}正式场合注意搭配，日常用{\fnSegoe UI}as soon as。

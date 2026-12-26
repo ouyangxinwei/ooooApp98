@@ -1,0 +1,81 @@
+{
+  "key": "cb6b1fe9950d",
+  "total": 58.39,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.958,
+      "text": "C1语法：nominal relative clauses"
+    },
+    {
+      "start": 3.308,
+      "end": 5.421,
+      "text": "the thing what I need，错在哪里？"
+    },
+    {
+      "start": 6.021,
+      "end": 8.455,
+      "text": "what已经包含了the thing。"
+    },
+    {
+      "start": 8.805,
+      "end": 11.898,
+      "text": "前面不用再加名词：This is what I need."
+    },
+    {
+      "start": 13.348,
+      "end": 16.537,
+      "text": "任何人：Whoever arrives first can open the office."
+    },
+    {
+      "start": 17.736,
+      "end": 21.815,
+      "text": "whatever是任何东西，whichever有选择范围。"
+    },
+    {
+      "start": 22.165,
+      "end": 24.962,
+      "text": "Take whatever you need and choose whichever seat you like."
+    },
+    {
+      "start": 26.412,
+      "end": 29.083,
+      "text": "指东西：What she proposed was practical."
+    },
+    {
+      "start": 30.283,
+      "end": 32.897,
+      "text": "间接疑问：I don't know what she proposed."
+    },
+    {
+      "start": 34.347,
+      "end": 38.443,
+      "text": "用is：What we need is a reliable estimate of the total cost."
+    },
+    {
+      "start": 39.893,
+      "end": 41.948,
+      "text": "... has a valid ticket may enter the hall."
+    },
+    {
+      "start": 42.298,
+      "end": 43.302,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.802,
+      "end": 50.084,
+      "text": "答案是B，意思是任何有票的人，用whoever"
+    },
+    {
+      "start": 50.434,
+      "end": 52.921,
+      "text": "Whoever has a valid ticket may enter the hall."
+    },
+    {
+      "start": 54.371,
+      "end": 57.79,
+      "text": "what自己就包含名词，前面不用再加。"
+    }
+  ]
+}

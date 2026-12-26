@@ -1,0 +1,23 @@
+{
+  "title": "Narrative Tenses",
+  "meaning": "讲过去的事，时态怎么配合",
+  "hero": ["left / **had left**", "分清背景、情节和更早的事", "narrative tenses"],
+  "chips": "背景|情节|更早的事",
+  "say": "[she left]和[she had left]，差别在哪里？",
+  "slides": [
+    ["背景和情节",
+      ["p", "It **was raining** when she left the station.", "她离开车站时正下着雨。", "背景用进行时：[]"],
+      ["p", "She **opened** the door and **stepped** inside.", "她打开门，走了进去。", "情节用简单时：[]"]],
+    ["更早发生的事",
+      ["p", "When we reached the platform, the train **had already left**.", "我们到站台时，火车已经开走了。", "更早：[]"]],
+    ["时态不同，先后就不同",
+      ["p", "When I arrived, she **left**.", "我到了，她就走了。", "我先到：[]"],
+      ["p", "When I arrived, she **had left**.", "我到的时候，她已经走了。", "她先走：[]"]],
+    ["不必每句都用过去完成时",
+      ["p", "They **had met** in Paris. They **worked** together and **became** friends.", "他们早年在巴黎认识，一起工作，成了朋友。", "时间交代清楚后，用简单时就行。"],
+      {"say": "[They had met in Paris. They worked together and became friends.]", "tr": "他们早年在巴黎认识，一起工作，成了朋友。"}]
+  ],
+  "quiz": ["The film （） by the time I got there.", "我到的时候，电影已经开始了。", "had begun", "has begun", "A", "比过去的[got]更早，用[had begun]"],
+  "ending": ["三种时态，各管一件事",
+    {"show": "list", "items": ["背景：过去进行时", "情节：过去简单时", "更早的事：过去完成时"], "say": "背景、情节、更早的事，各用一种时态。"}]
+}

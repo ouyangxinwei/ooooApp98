@@ -1,0 +1,24 @@
+{
+  "title": "Perfect Gerunds and Infinitives",
+  "meaning": "动词后面的完成式：更早发生",
+  "hero": ["**having done** / **to have done**", "都表示动作发生得更早", "perfect gerunds and infinitives"],
+  "chips": "deny|resent|seem|claim",
+  "say": "他之前好像病过，用[seems to be ill]对吗？",
+  "slides": [
+    ["完成式：说的是更早的事",
+      ["p", "He seems **to be** ill.", "他好像病了。", "说现在：[]"],
+      ["p", "He seems **to have been** ill.", "他之前好像病过。", "说更早：[]"]],
+    ["用哪一种，由前面的动词决定",
+      ["p", "She **denied having seen** the document.", "她否认看过那份文件。", "[deny]接[having]：[]"],
+      ["p", "He **seems to have misunderstood** the instructions.", "他好像误解了说明。", "[seem]接[to]：[]"]],
+    ["易错点：deny 后面不接 to",
+      ["w", "They **denied to have copied** the design.", "[deny]后面，不能接[to have]。"],
+      ["r", "They **denied having copied** the design.", "他们否认抄袭了设计。", "要接[having]：[]"]],
+    ["被动：多一个 been",
+      ["p", "He resented **having been excluded** from the meeting.", "他对被排除在会议之外很不满。", "被排除：[]"],
+      ["p", "The files seem **to have been deleted** by mistake.", "文件好像被误删了。", "被删除：[]"]]
+  ],
+  "quiz": ["They seem （） a key detail.", "他们好像漏看了一个关键细节。", "having missed", "to have missed", "B", "[seem]后面接[to have done]"],
+  "ending": ["先看前面的动词",
+    {"show": "list", "items": ["deny having done", "seem to have done", "被动：加 been"], "say": "完成式表示更早，形式由前面的动词决定。"}]
+}

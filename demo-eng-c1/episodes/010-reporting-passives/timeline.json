@@ -1,0 +1,76 @@
+{
+  "key": "fe1db33fd5cc",
+  "total": 57.463,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.558,
+      "text": "C1语法：reporting passives"
+    },
+    {
+      "start": 2.908,
+      "end": 6.037,
+      "text": "新闻里的据说、据信，英语怎么表达？"
+    },
+    {
+      "start": 6.637,
+      "end": 10.841,
+      "text": "突出整件事：It is believed that the bridge was built in 1850."
+    },
+    {
+      "start": 12.041,
+      "end": 16.255,
+      "text": "以桥为话题：The bridge is believed to have been built in 1850."
+    },
+    {
+      "start": 17.705,
+      "end": 19.866,
+      "text": "主动：She is said to have resigned."
+    },
+    {
+      "start": 21.066,
+      "end": 24.065,
+      "text": "被动：Several roads are reported to have been closed."
+    },
+    {
+      "start": 25.515,
+      "end": 29.223,
+      "text": "人作主语时，后面不能接that从句。"
+    },
+    {
+      "start": 29.573,
+      "end": 32.125,
+      "text": "要接to：He is said to be rich."
+    },
+    {
+      "start": 33.575,
+      "end": 37.944,
+      "text": "suggest一般只用：It is suggested that the policy should change."
+    },
+    {
+      "start": 39.394,
+      "end": 41.578,
+      "text": "The tower is said ... in 1900."
+    },
+    {
+      "start": 41.928,
+      "end": 42.929,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 45.429,
+      "end": 48.987,
+      "text": "答案是B，过去已经发生，而且是被动"
+    },
+    {
+      "start": 49.337,
+      "end": 51.958,
+      "text": "The tower is said to have been built in 1900."
+    },
+    {
+      "start": 53.408,
+      "end": 56.863,
+      "text": "先选话题，再看事情是不是更早发生。"
+    }
+  ]
+}

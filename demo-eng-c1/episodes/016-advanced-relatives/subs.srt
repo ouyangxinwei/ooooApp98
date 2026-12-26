@@ -1,0 +1,66 @@
+1
+00:00:00,300 --> 00:00:03,213
+C1语法：advanced relative clauses
+
+2
+00:00:03,363 --> 00:00:06,471
+定语从句加不加逗号，有什么区别？
+
+3
+00:00:06,871 --> 00:00:11,318
+只删过期的：The files that are out of date will be deleted.
+过期的那些文件会被删除。
+
+4
+00:00:11,518 --> 00:00:16,779
+补充，全都删：The files, which are out of date, will be deleted.
+这些文件都会被删除，它们已经过期。
+
+5
+00:00:17,229 --> 00:00:21,884
+指整句：The system failed twice, which delayed the launch.
+系统出了两次故障，导致发布推迟。
+
+6
+00:00:22,334 --> 00:00:25,796
+加逗号时不能用that，也不能省略。
+
+7
+00:00:25,946 --> 00:00:31,254
+要用which：My report, which I sent yesterday, is attached.
+附上我的报告，昨天已经发过。
+
+8
+00:00:31,704 --> 00:00:36,090
+较正式：The colleague to whom I spoke was very helpful.
+和我谈话的那位同事很热心。
+
+9
+00:00:36,290 --> 00:00:40,493
+较日常：The colleague who I spoke to was very helpful.
+和我谈话的那位同事很热心。
+
+10
+00:00:40,693 --> 00:00:43,901
+介词提前时，后面不能用that。
+
+11
+00:00:44,301 --> 00:00:46,891
+Our office, ... opened in May, is full.
+
+12
+00:00:47,041 --> 00:00:48,241
+该选哪一个？
+
+13
+00:00:50,541 --> 00:00:54,829
+答案是A，有逗号，是补充说明，用which
+
+14
+00:00:54,979 --> 00:00:58,598
+Our office, which opened in May, is full.
+我们的办公室五月启用，已经坐满了。
+
+15
+00:00:59,048 --> 00:01:02,470
+先看是限定还是补充，再选关系词。

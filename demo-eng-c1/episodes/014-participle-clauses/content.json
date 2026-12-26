@@ -1,0 +1,21 @@
+{
+  "title": "Participle Clauses",
+  "meaning": "用分词短语，让句子更紧凑",
+  "hero": ["**Knowing** the risks, she…", "先问：是谁在做这个动作？", "participle clauses"],
+  "chips": "主动 doing|被动 done|先完成 having done",
+  "say": "怎样把两个短句合成一句？",
+  "slides": [
+    ["主动还是被动？",
+      ["p", "**Knowing** the risks, she proceeded carefully.", "她知道风险，所以行事谨慎。", "她知道，是主动：[]"],
+      ["p", "**Written** in plain English, the guide is easy to follow.", "指南用简明的英语写成，很好懂。", "被动：[]"]],
+    ["强调先完成：having done",
+      ["p", "**Having checked** the figures, we approved the report.", "核对完数据后，我们批准了报告。", "先核对：[]"]],
+    ["易错点：主语对不上",
+      ["p", "△ **Walking** through the gallery, **the painting** caught my eye.", "不推荐：像是画在走路", "注意，这样说，像是画在走路。"],
+      ["r", "**Walking** through the gallery, **I** noticed the painting.", "走过画廊时，我注意到了那幅画。", "我在走：[]"],
+      {"say": "分词的主语，通常要和主句的主语一致。"}]
+  ],
+  "quiz": ["（） the report, Maya went home.", "写完报告后，Maya 就回家了。", "Finished", "Having finished", "B", "是她主动完成的，而且先完成"],
+  "ending": ["记住这三点",
+    {"show": "list", "items": ["主动 doing，被动 done", "强调先完成：having done", "主语通常和主句一致"], "say": "用之前先问自己，是谁在做这个动作？"}]
+}

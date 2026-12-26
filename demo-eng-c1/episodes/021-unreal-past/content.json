@@ -1,0 +1,21 @@
+{
+  "title": "Unreal Past",
+  "meaning": "过去形式，不一定指过去",
+  "hero": ["I wish I **knew**", "用过去形式，表示和现实有距离", "unreal past"],
+  "chips": "wish|would rather|it's time",
+  "say": "[I wish I knew]，说的是过去吗？",
+  "slides": [
+    ["wish：说现在，还是说过去？",
+      ["p", "I wish I **knew** the answer.", "要是我知道答案就好了。", "说现在，其实不知道：[]"],
+      ["p", "I wish I **had known** about the problem before the launch.", "要是发布前就知道这个问题就好了。", "说过去：[]"]],
+    ["这两种，说的都是现在或将来",
+      ["p", "I'd rather you **didn't share** this draft with anyone.", "我希望你先别把草稿给别人看。", "希望对方：[]"],
+      ["p", "This policy is outdated. It's time we **reviewed** it.", "这项政策过时了，我们该重新审查了。", "现在该做：[]"]],
+    ["易错点：说自己知道，不用 would",
+      ["w", "I wish I **would know** her name.", "想说现在的状态，一般不用[would]。"],
+      ["r", "I wish I **knew** her name.", "要是我知道她的名字就好了。", "直接用过去式：[]"]]
+  ],
+  "quiz": ["I wish I （） a backup yesterday. It's all gone.", "要是昨天备份就好了，现在全没了。", "would make", "had made", "B", "后悔的是昨天，用[had made]"],
+  "ending": ["先问：说的是什么时候？",
+    {"show": "list", "items": ["现在：I wish I knew", "过去：I wish I had known", "现在或将来：I'd rather / It's time"], "say": "看到过去形式，先想想它说的是什么时候。"}]
+}

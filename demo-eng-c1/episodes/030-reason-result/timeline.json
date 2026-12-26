@@ -1,0 +1,81 @@
+{
+  "key": "4962678c2386",
+  "total": 64.482,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.484,
+      "text": "C1语法：reason and result"
+    },
+    {
+      "start": 2.834,
+      "end": 6.17,
+      "text": "写报告时，因果关系怎么说才准确？"
+    },
+    {
+      "start": 6.77,
+      "end": 10.418,
+      "text": "接句子：The launch was delayed because testing was incomplete."
+    },
+    {
+      "start": 11.618,
+      "end": 15.17,
+      "text": "接名词：The launch was delayed due to incomplete testing."
+    },
+    {
+      "start": 16.62,
+      "end": 19.551,
+      "text": "due to后面，不能直接接句子。"
+    },
+    {
+      "start": 19.901,
+      "end": 23.995,
+      "text": "要用because：Because the system failed, we lost the data."
+    },
+    {
+      "start": 25.445,
+      "end": 29.221,
+      "text": "连接两个句子：The tests failed, so we delayed the launch."
+    },
+    {
+      "start": 30.421,
+      "end": 34.636,
+      "text": "前面用分号：The tests failed; therefore, we delayed the launch."
+    },
+    {
+      "start": 36.086,
+      "end": 40.021,
+      "text": "接形容词：The issue was so complex that we needed more time."
+    },
+    {
+      "start": 41.221,
+      "end": 44.976,
+      "text": "接名词：It was such a complex issue that we needed more time."
+    },
+    {
+      "start": 46.426,
+      "end": 48.787,
+      "text": "The test failed; ..., we changed the design."
+    },
+    {
+      "start": 49.137,
+      "end": 50.137,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 52.637,
+      "end": 55.848,
+      "text": "答案是A，前面有分号，后面有逗号"
+    },
+    {
+      "start": 56.198,
+      "end": 59.279,
+      "text": "The test failed; therefore, we changed the design."
+    },
+    {
+      "start": 60.729,
+      "end": 63.882,
+      "text": "先看接句子还是名词，再检查标点。"
+    }
+  ]
+}

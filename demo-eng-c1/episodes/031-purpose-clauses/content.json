@@ -1,0 +1,23 @@
+{
+  "title": "Purpose Clauses",
+  "meaning": "“为了”的几种说法",
+  "hero": ["in order to / **so that**", "先看两个动作是不是同一主语", "purpose clauses"],
+  "chips": "in order to|so as to|so that|with a view to",
+  "say": "表示为了，除了[to]还能怎么说？",
+  "slides": [
+    ["主语相同，还是不同？",
+      ["p", "We revised the form **in order to** reduce errors.", "为了减少错误，我们改了表格。", "主语相同：[]"],
+      ["p", "We revised the form **so that** users could finish faster.", "我们改了表格，好让用户填得更快。", "主语不同：[]"]],
+    ["否定：以免",
+      ["p", "She spoke quietly **so as not to** wake the baby.", "她小声说话，以免吵醒宝宝。", "以免：[]"],
+      ["p", "We checked twice **in order not to** miss anything.", "我们检查了两遍，以免遗漏。", "也可以说：[]"]],
+    ["易错点：with a view to 接 -ing",
+      ["w", "They met **with a view to improve** safety.", "这里的[to]是介词，不接动词原形。"],
+      ["r", "They met **with a view to improving** safety.", "他们开会，目的是改善安全。", "要接[improving]：[]"]],
+    ["放到新闻里看",
+      ["p", "The city closed the bridge **with a view to repairing** it.", "市里封闭了那座桥，准备维修。", "较正式：[]"]]
+  ],
+  "quiz": ["I labelled the boxes （） you could find them.", "我给箱子贴了标签，好让你找得到。", "in order to", "so that", "B", "后面是完整的句子，用[so that]"],
+  "ending": ["先看主语",
+    {"show": "list", "items": ["主语相同：to / in order to", "主语不同：so that + 句子", "正式：with a view to doing"], "say": "先看主语是否相同，再选说法。"}]
+}

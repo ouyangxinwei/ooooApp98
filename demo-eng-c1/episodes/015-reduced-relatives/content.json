@@ -1,0 +1,24 @@
+{
+  "title": "Reduced Relative Clauses",
+  "meaning": "把定语从句缩短",
+  "hero": ["people **working** here", "去掉 who / that，说得更短", "reduced relative clauses"],
+  "chips": "doing|done|to do",
+  "say": "定语从句太长，怎样缩短？",
+  "slides": [
+    ["主动用 -ing，被动用过去分词",
+      ["p", "Employees **working** remotely need a secure network.", "远程办公的员工需要安全的网络。", "主动：[]"],
+      ["p", "Documents **submitted** yesterday are being reviewed.", "昨天提交的文件正在审核。", "被动：[]"]],
+    ["the first / only / last 后面常用 to do",
+      ["p", "She was **the first person to arrive**.", "她是第一个到的人。", "[first]后面：[]"],
+      ["p", "He was **the only student to finish** the course.", "他是唯一完成课程的学生。", "[only]后面：[]"]],
+    ["易错点：分清主动和被动",
+      ["w", "The reports **preparing** for the audit are ready.", "报告是被准备的，不能用[preparing]。"],
+      ["r", "The reports **prepared** for the audit are ready.", "为审计准备的报告已经好了。", "要用过去分词：[]"]],
+    ["缩短后不清楚，就保留从句",
+      ["p", "△ That's the person **met** yesterday.", "不推荐：不自然，也看不出是谁见的", "这样缩短，看不出是谁见的。"],
+      ["r", "That's the person **I met** yesterday.", "那就是我昨天见到的人。", "说清楚：[]"]]
+  ],
+  "quiz": ["Anyone （） to apply should email us by Friday.", "想申请的人，请在周五前发邮件给我们。", "wishing", "wished", "A", "是申请人自己想，主动用[wishing]"],
+  "ending": ["记住这三种形式",
+    {"show": "list", "items": ["主动：doing", "被动：过去分词", "the first / only / last：to do"], "say": "分清主动和被动，不清楚就别缩短。"}]
+}

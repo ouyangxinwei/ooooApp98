@@ -1,0 +1,27 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00202020,&H78000000,1,0,0,0,100,100,0,0,1,3,0,8,90,90,890,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.30,0:00:03.54,Main,,0,0,0,,{\fnMicrosoft YaHei}C1语法：{\fnSegoe UI}perfect gerunds and infinitives
+Dialogue: 0,0:00:03.69,0:00:07.62,Main,,0,0,0,,{\fnMicrosoft YaHei}他之前好像病过，用{\fnSegoe UI}seems to be ill{\fnMicrosoft YaHei}对吗？
+Dialogue: 0,0:00:08.02,0:00:11.05,Main,,0,0,0,,{\fnMicrosoft YaHei}说现在：{\fnSegoe UI}He seems to be ill.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他好像病了。
+Dialogue: 0,0:00:11.25,0:00:14.47,Main,,0,0,0,,{\fnMicrosoft YaHei}说更早：{\fnSegoe UI}He seems to have been ill.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他之前好像病过。
+Dialogue: 0,0:00:14.92,0:00:19.92,Main,,0,0,0,,{\fnSegoe UI}deny{\fnMicrosoft YaHei}接{\fnSegoe UI}having：{\fnSegoe UI}She denied having seen the document.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}她否认看过那份文件。
+Dialogue: 0,0:00:20.12,0:00:25.48,Main,,0,0,0,,{\fnSegoe UI}seem{\fnMicrosoft YaHei}接{\fnSegoe UI}to：{\fnSegoe UI}He seems to have misunderstood the instructions.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他好像误解了说明。
+Dialogue: 0,0:00:25.93,0:00:28.99,Main,,0,0,0,,{\fnSegoe UI}deny{\fnMicrosoft YaHei}后面，不能接{\fnSegoe UI}to have。
+Dialogue: 0,0:00:29.14,0:00:33.65,Main,,0,0,0,,{\fnMicrosoft YaHei}要接{\fnSegoe UI}having：{\fnSegoe UI}They denied having copied the design.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们否认抄袭了设计。
+Dialogue: 0,0:00:34.10,0:00:38.48,Main,,0,0,0,,{\fnMicrosoft YaHei}被排除：{\fnSegoe UI}He resented having been excluded from the meeting.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他对被排除在会议之外很不满。
+Dialogue: 0,0:00:38.68,0:00:43.10,Main,,0,0,0,,{\fnMicrosoft YaHei}被删除：{\fnSegoe UI}The files seem to have been deleted by mistake.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}文件好像被误删了。
+Dialogue: 0,0:00:43.55,0:00:45.43,Main,,0,0,0,,{\fnSegoe UI}They seem ... a key detail.
+Dialogue: 0,0:00:45.58,0:00:46.78,Main,,0,0,0,,{\fnMicrosoft YaHei}该选哪一个？
+Dialogue: 0,0:00:49.08,0:00:52.79,Main,,0,0,0,,{\fnMicrosoft YaHei}答案是B，{\fnSegoe UI}seem{\fnMicrosoft YaHei}后面接{\fnSegoe UI}to have done
+Dialogue: 0,0:00:52.94,0:00:55.86,Main,,0,0,0,,{\fnSegoe UI}They seem to have missed a key detail.\N{\fnMicrosoft YaHei\fs40\b0\c&HD8E2F4&}他们好像漏看了一个关键细节。
+Dialogue: 0,0:00:56.32,0:01:00.21,Main,,0,0,0,,{\fnMicrosoft YaHei}完成式表示更早，形式由前面的动词决定。

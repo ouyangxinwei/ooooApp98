@@ -1,0 +1,67 @@
+1
+00:00:00,300 --> 00:00:03,537
+C1语法：perfect gerunds and infinitives
+
+2
+00:00:03,687 --> 00:00:07,622
+他之前好像病过，用seems to be ill对吗？
+
+3
+00:00:08,022 --> 00:00:11,050
+说现在：He seems to be ill.
+他好像病了。
+
+4
+00:00:11,250 --> 00:00:14,469
+说更早：He seems to have been ill.
+他之前好像病过。
+
+5
+00:00:14,919 --> 00:00:19,921
+deny接having：She denied having seen the document.
+她否认看过那份文件。
+
+6
+00:00:20,121 --> 00:00:25,483
+seem接to：He seems to have misunderstood the instructions.
+他好像误解了说明。
+
+7
+00:00:25,933 --> 00:00:28,992
+deny后面，不能接to have。
+
+8
+00:00:29,142 --> 00:00:33,653
+要接having：They denied having copied the design.
+他们否认抄袭了设计。
+
+9
+00:00:34,103 --> 00:00:38,478
+被排除：He resented having been excluded from the meeting.
+他对被排除在会议之外很不满。
+
+10
+00:00:38,678 --> 00:00:43,099
+被删除：The files seem to have been deleted by mistake.
+文件好像被误删了。
+
+11
+00:00:43,549 --> 00:00:45,433
+They seem ... a key detail.
+
+12
+00:00:45,583 --> 00:00:46,783
+该选哪一个？
+
+13
+00:00:49,083 --> 00:00:52,791
+答案是B，seem后面接to have done
+
+14
+00:00:52,941 --> 00:00:55,865
+They seem to have missed a key detail.
+他们好像漏看了一个关键细节。
+
+15
+00:00:56,315 --> 00:01:00,207
+完成式表示更早，形式由前面的动词决定。

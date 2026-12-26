@@ -1,0 +1,23 @@
+{
+  "title": "No Sooner and Hardly",
+  "meaning": "“刚……就……”的正式说法",
+  "hero": ["**No sooner** had we…", "记住固定搭配：than 还是 when", "no sooner and hardly"],
+  "chips": "no sooner … than|hardly … when",
+  "say": "我们刚坐下，警报就响了，英语怎么说？",
+  "slides": [
+    ["than 还是 when？",
+      ["p", "**No sooner** had we sat down **than** the alarm rang.", "我们刚坐下，警报就响了。", "搭配[than]：[]"],
+      ["p", "**Hardly** had the meeting begun **when** the power failed.", "会议刚开始，就停电了。", "搭配[when]：[]"],
+      {"say": "[hardly]也可以换成[scarcely]，后面也能接[before]。"}],
+    ["时态：前面过去完成，后面过去简单",
+      ["p", "Scarcely **had** she **arrived** when the phone **rang**.", "她刚到，电话就响了。", "先到，后响：[]"]],
+    ["易错点：放句首要倒装",
+      ["w", "No sooner **we had arrived** than it rained.", "[no sooner]放句首，不能用正常语序。"],
+      ["r", "No sooner **had we arrived** than it rained.", "我们刚到，就下雨了。", "[had]要提前：[]"]],
+    ["日常说话，用 as soon as",
+      ["p", "**As soon as** we sat down, the alarm rang.", "我们一坐下，警报就响了。", "日常说法：[]"]]
+  ],
+  "quiz": ["No sooner had I left （） it started to rain.", "我刚离开，就下起雨来。", "than", "when", "A", "[no sooner]搭配[than]"],
+  "ending": ["记住固定搭配",
+    {"show": "list", "items": ["no sooner … than", "hardly / scarcely … when", "日常：as soon as"], "say": "正式场合注意搭配，日常用[as soon as]。"}]
+}

@@ -1,0 +1,76 @@
+{
+  "key": "caaef53917cd",
+  "total": 56.147,
+  "cues": [
+    {
+      "start": 0.3,
+      "end": 2.7,
+      "text": "C1语法：it-cleft sentences"
+    },
+    {
+      "start": 3.05,
+      "end": 5.708,
+      "text": "同一句话，怎样突出不同的重点？"
+    },
+    {
+      "start": 6.308,
+      "end": 8.956,
+      "text": "强调人：It was Maya who found the error."
+    },
+    {
+      "start": 10.156,
+      "end": 13.004,
+      "text": "强调事物：It was the error that Maya found."
+    },
+    {
+      "start": 14.454,
+      "end": 17.779,
+      "text": "强调时间：It was on Monday that Maya found the error."
+    },
+    {
+      "start": 18.979,
+      "end": 22.29,
+      "text": "常用来纠正或对比，不只是加重语气。"
+    },
+    {
+      "start": 22.64,
+      "end": 25.674,
+      "text": "They blamed the software, but it was the data that was wrong."
+    },
+    {
+      "start": 27.124,
+      "end": 30.015,
+      "text": "that在从句里作主语，不能省。"
+    },
+    {
+      "start": 30.365,
+      "end": 33.987,
+      "text": "要保留that：It was the supplier that caused the delay."
+    },
+    {
+      "start": 35.437,
+      "end": 38.391,
+      "text": "Not Tom! It was ... the report."
+    },
+    {
+      "start": 38.741,
+      "end": 39.741,
+      "text": "该选哪一个？"
+    },
+    {
+      "start": 42.241,
+      "end": 46.022,
+      "text": "答案是A，who在从句里作主语，不能省"
+    },
+    {
+      "start": 46.372,
+      "end": 49.888,
+      "text": "Not Tom! It was Sara who wrote the report."
+    },
+    {
+      "start": 51.338,
+      "end": 55.547,
+      "text": "想纠正或对比，就把重点放到it was后面。"
+    }
+  ]
+}
